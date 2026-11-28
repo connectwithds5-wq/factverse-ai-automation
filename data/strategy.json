@@ -1,47 +1,41 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplicated analysis of the latest 34 unique YouTube Shorts reveals that space-based 'What If' scenarios and extreme planetary anomalies (such as diamond planets and extreme atmospheric conditions) dominate both raw views and high engagement metrics (likes-per-view and comments-per-view). Videos published within the last 7 days focusing on counterintuitive planetary physics (e.g., Venus day vs. year, liquid diamond worlds, and dark exoplanets) significantly outperform standard science facts or historical mysteries.",
+  "overall_summary": "Deduplication and recency weighting of the provided dataset reveal that planetary 'What If' scenarios and extreme space environments generate the highest engagement velocities (likes-per-view and daily velocity), notably exemplified by titles such as 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes). Conversely, standard psychological tricks and older biological facts show stagnant performance and low engagement. FACTVERSE should double down on high-stakes, visually immersive cosmic hypotheticals with strong curiosity loops.",
   "winning_patterns": [
     {
-      "pattern": "Hypothetical Planetary Immersion ('What If You Fell Into...')",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Darkest Planet?' (YlDuGu1vzAg) generated over 800 to 1,000+ views rapidly with high like ratios (38 likes on 1,029 views).",
-      "action": "Double down on visceral, high-stakes 'What If' physical scenarios involving extreme astronomical objects."
+      "pattern": "Extreme Planetary 'What If' Scenarios",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' achieved 1,029 views with 38 likes and multiple comments, significantly outperforming standard encyclopedic facts.",
+      "action": "Produce more high-stakes hypothetical survival scenarios set on bizarre exoplanets or extreme cosmic environments."
     },
     {
-      "pattern": "Extreme Exoplanet Weather & Anomalies",
-      "evidence": "Titles detailing bizarre planetary conditions, such as 'The Planet Darker Than Coal: TrES-2b' (v1rrcZLdp4U) and 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0), drove top-tier viewership (980–1,032 views).",
-      "action": "Produce more short-form deep dives into bizarre, visually striking exoplanets with counterintuitive properties."
+      "pattern": "Bizarre Astronomical Paradoxes",
+      "evidence": "'Venus Has a Day Longer Than Its Year' secured 981 views and 21 likes rapidly after publication.",
+      "action": "Leverage counter-intuitive physics and planetary time/space anomalies as primary hooks."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Overdone Animal Facts and Standard Biology Trivia",
-      "evidence": "Shorts covering basic animal facts like 'Octopuses Have THREE Hearts' (AXAfwrzzEdU) or general brain/memory tricks stagnant at lower velocity (50–183 views) compared to astronomical anomalies.",
-      "action": "Deprioritize standalone animal trivia unless paired with a high-stakes cinematic survival or extreme evolutionary paradox."
-    },
-    {
-      "pattern": "Low-Stakes Historical or Psychological Factoids",
-      "evidence": "Content regarding psychological tricks for earworms (ef3ND4qiRHc) or 2,000-year-old mysteries (yLm-FjYH6-k) plateau quickly below 150 views with minimal comment interaction.",
-      "action": "Avoid generic psychological tips and shift history/mystery into deep, cinematic micro-narratives or country mysteries."
+      "pattern": "Psychological Micro-Tips & Static Facts",
+      "evidence": "Videos like 'Your Brain Can Create Fake Memories' and 'The Psychological Trick to Stop Songs Stuck in Your Head' lingered at low view counts (<75 views) and minimal likes.",
+      "action": "Deprioritize abstract psychological life-hacks in favor of tangible, visual, and high-scale cosmic or physical phenomena."
     }
   ],
   "next_video": {
-    "category": "Space",
-    "hook_style": "High-stakes speculative sensory immersion",
-    "concept": "Stepping onto the surface of the rogue planet OGLE-TR-56b where iron rains constantly",
-    "opening_direction": "Start mid-action with the sound of burning metal screeching against a pressurized visor.",
-    "twist_direction": "Reveal that the planet is tidally locked, meaning one side experiences eternal atomic fire while the other is a frozen void of liquid nitrogen.",
-    "duration_seconds": 21,
-    "posting_window": "12:00 PM - 2:00 PM EST",
-    "reason": "Leverages the proven high performance of extreme planetary weather and 'What If' immersion formats, while introducing a completely fresh celestial body not present in historical uploads.",
+    "category": "Space & Astronomy What-If",
+    "hook_style": "Hypothetical catastrophic immersion or sensory paradox",
+    "concept": "What if you stepped onto a rogue planet floating through deep interstellar space with no star?",
+    "opening_direction": "Start with total, suffocating darkness and absolute zero temperatures, then ask what happens to the human body in seconds.",
+    "twist_direction": "Reveal that despite being frozen solid, geothermal heat deep inside the core might sustain an entire subterranean ocean of liquid nitrogen or water.",
+    "duration_seconds": 15,
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Capitalizes on the proven high-performing 'What If' space format while exploring a completely fresh astronomical concept (rogue planets) absent from the published history.",
     "fresh_topic_constraints": [
-      "Must focus exclusively on rogue exoplanet OGLE-TR-56b",
-      "Do not repeat diamond, glass, or ruby rain themes",
-      "Ensure factual accuracy regarding rogue planetary dynamics"
+      "Must not feature diamonds, rain phenomena, black holes, or Saturn/Jupiter comparisons.",
+      "Must focus strictly on rogue planets and interstellar wandering bodies."
     ]
   },
-  "experiment": "Test a 21-second speculative space immersion video featuring a newly discovered rogue planet to verify if high-engagement 'What If' narrative framing maintains superior retention compared to standard declarative fact delivery.",
+  "experiment": "Test a faster hook pacing (under 2 seconds to first visual reveal) on a space hypothetical to measure if initial drop-off improves compared to the baseline 21-second structure.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-28T12:03:58.798965+00:00"
+  "generated_at": "2026-11-28T20:25:13.384022+00:00"
 }
