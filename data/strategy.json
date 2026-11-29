@@ -1,41 +1,42 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplication and recency weighting of the provided dataset reveal that planetary 'What If' scenarios and extreme space environments generate the highest engagement velocities (likes-per-view and daily velocity), notably exemplified by titles such as 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes). Conversely, standard psychological tricks and older biological facts show stagnant performance and low engagement. FACTVERSE should double down on high-stakes, visually immersive cosmic hypotheticals with strong curiosity loops.",
+  "overall_summary": "Deduplicated performance analysis shows that astronomical what-if scenarios and extreme planetary anomalies (specifically involving diamond planets, extreme weather like glass/ruby rain, and unique orbital mechanics) drive the highest engagement velocity, likes-per-view, and comment rates for FACTVERSE. Conversely, standard psychology or basic biology facts older than 7 days show minimal velocity.",
   "winning_patterns": [
     {
-      "pattern": "Extreme Planetary 'What If' Scenarios",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' achieved 1,029 views with 38 likes and multiple comments, significantly outperforming standard encyclopedic facts.",
-      "action": "Produce more high-stakes hypothetical survival scenarios set on bizarre exoplanets or extreme cosmic environments."
+      "pattern": "Hypothetical Planetary Immersions ('What If You Fell Into...')",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' and 'What If You Fell Into the Planet of Burning Ice?' accumulated over 900-1,000+ views rapidly with high like-to-view ratios (38+ likes).",
+      "action": "Produce more high-concept space physics hypothetical scenarios involving extreme environments."
     },
     {
-      "pattern": "Bizarre Astronomical Paradoxes",
-      "evidence": "'Venus Has a Day Longer Than Its Year' secured 981 views and 21 likes rapidly after publication.",
-      "action": "Leverage counter-intuitive physics and planetary time/space anomalies as primary hooks."
+      "pattern": "Bizarre Extraterrestrial Weather & Material Anomalies",
+      "evidence": "Titles detailing unique planetary conditions ('This Planet Rains Supersonic Rubies!', 'The Planet Darker Than Coal') consistently capture top-tier traction (>1,000 views, strong engagement).",
+      "action": "Focus on lesser-known exoplanet phenomena with vivid visual hooks."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Psychological Micro-Tips & Static Facts",
-      "evidence": "Videos like 'Your Brain Can Create Fake Memories' and 'The Psychological Trick to Stop Songs Stuck in Your Head' lingered at low view counts (<75 views) and minimal likes.",
-      "action": "Deprioritize abstract psychological life-hacks in favor of tangible, visual, and high-scale cosmic or physical phenomena."
+      "pattern": "Generic Psychology & Memory Tricks",
+      "evidence": "Videos regarding fake memories or earworms ('Your Brain Can Create Fake Memories') stalled out under 60 views with zero engagement.",
+      "action": "Pause standard cognitive psychology shorts unless framed through an extreme, high-stakes hypothetical lens."
     }
   ],
   "next_video": {
-    "category": "Space & Astronomy What-If",
-    "hook_style": "Hypothetical catastrophic immersion or sensory paradox",
-    "concept": "What if you stepped onto a rogue planet floating through deep interstellar space with no star?",
-    "opening_direction": "Start with total, suffocating darkness and absolute zero temperatures, then ask what happens to the human body in seconds.",
-    "twist_direction": "Reveal that despite being frozen solid, geothermal heat deep inside the core might sustain an entire subterranean ocean of liquid nitrogen or water.",
+    "category": "Space / Astronomy",
+    "hook_style": "Hypothetical Scenario with Extreme Stakes",
+    "concept": "What happens if you step onto a planet that is entirely covered by a boiling ocean of liquid nitrogen?",
+    "opening_direction": "Start instantly with the visceral paradox of boiling while freezing, using rapid visual cuts of a freezing spacesuit.",
+    "twist_direction": "Reveal that the atmosphere is so dense you would technically 'swim' through the air before reaching the surface.",
     "duration_seconds": 15,
     "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high-performing 'What If' space format while exploring a completely fresh astronomical concept (rogue planets) absent from the published history.",
+    "reason": "Capitalizes on the proven high-performing 'What If You Fell Into...' space physics format which yields peak engagement velocity.",
     "fresh_topic_constraints": [
-      "Must not feature diamonds, rain phenomena, black holes, or Saturn/Jupiter comparisons.",
-      "Must focus strictly on rogue planets and interstellar wandering bodies."
+      "Must not feature diamond planets",
+      "Must not feature glass rain or ruby rain",
+      "Must not feature black holes or standard gas giants"
     ]
   },
-  "experiment": "Test a faster hook pacing (under 2 seconds to first visual reveal) on a space hypothetical to measure if initial drop-off improves compared to the baseline 21-second structure.",
+  "experiment": "Test a 15-second duration cap strictly on a brand-new planetary physics anomaly to measure if completion rate spikes compared to 21-second variants.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-28T20:25:13.384022+00:00"
+  "generated_at": "2026-11-29T01:28:15.286315+00:00"
 }
