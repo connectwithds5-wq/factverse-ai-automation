@@ -1,42 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplicated performance analysis shows that astronomical what-if scenarios and extreme planetary anomalies (specifically involving diamond planets, extreme weather like glass/ruby rain, and unique orbital mechanics) drive the highest engagement velocity, likes-per-view, and comment rates for FACTVERSE. Conversely, standard psychology or basic biology facts older than 7 days show minimal velocity.",
+  "overall_summary": "Deduplicated performance analysis reveals that 'What If' scenarios and extreme planetary anomalies (specifically involving diamond/exotic matter and planetary conditions) are generating the highest views-per-day and engagement metrics (likes-per-view), heavily outperforming standard biographical or generic trivia formats. Recent 7-day uploads demonstrate that exploratory hypothetical hooks combined with high-value planetary concepts (e.g., liquid diamond, dark planets, extreme weather) secure superior algorithmic velocity.",
   "winning_patterns": [
     {
-      "pattern": "Hypothetical Planetary Immersions ('What If You Fell Into...')",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' and 'What If You Fell Into the Planet of Burning Ice?' accumulated over 900-1,000+ views rapidly with high like-to-view ratios (38+ likes).",
-      "action": "Produce more high-concept space physics hypothetical scenarios involving extreme environments."
+      "pattern": "What If Planetary Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Darkest Planet?' (829 views, 15 likes) show exceptionally high engagement and strong velocity for recent uploads.",
+      "action": "Double down on 'What If' hypothetical destruction or survival scenarios involving extreme cosmic environments."
     },
     {
-      "pattern": "Bizarre Extraterrestrial Weather & Material Anomalies",
-      "evidence": "Titles detailing unique planetary conditions ('This Planet Rains Supersonic Rubies!', 'The Planet Darker Than Coal') consistently capture top-tier traction (>1,000 views, strong engagement).",
-      "action": "Focus on lesser-known exoplanet phenomena with vivid visual hooks."
+      "pattern": "Extreme Exoplanet Weather/Properties",
+      "evidence": "Titles detailing bizarre planetary conditions such as 'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) drive strong view accumulation and comment interaction.",
+      "action": "Produce more micro-narratives focused on bizarre, visually distinct exoplanets with extreme physical phenomena."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Psychology & Memory Tricks",
-      "evidence": "Videos regarding fake memories or earworms ('Your Brain Can Create Fake Memories') stalled out under 60 views with zero engagement.",
-      "action": "Pause standard cognitive psychology shorts unless framed through an extreme, high-stakes hypothetical lens."
+      "pattern": "Abstract Psychological Trivia without Stakes",
+      "evidence": "Shorts addressing internal psychological tricks or memory creation like 'Your Brain Can Create Fake Memories' (5-53 views) and generic sleep/song tips display very low view-through and flat engagement.",
+      "action": "Pivot away from abstract internal psychology unless tied to high-stakes physiological or survival dilemmas."
+    },
+    {
+      "pattern": "Under-formatted Historical/Scientific Mysteries",
+      "evidence": "Dated or purely conceptual historical hooks like 'The 2,000-Year-Old Mystery Science Can't Solve' (139 views) show stagnant growth compared to dynamic space and physics anomalies.",
+      "action": "Relegate abstract mysteries to secondary priority; focus primary production on high-visual-potential space scenarios."
     }
   ],
   "next_video": {
-    "category": "Space / Astronomy",
-    "hook_style": "Hypothetical Scenario with Extreme Stakes",
-    "concept": "What happens if you step onto a planet that is entirely covered by a boiling ocean of liquid nitrogen?",
-    "opening_direction": "Start instantly with the visceral paradox of boiling while freezing, using rapid visual cuts of a freezing spacesuit.",
-    "twist_direction": "Reveal that the atmosphere is so dense you would technically 'swim' through the air before reaching the surface.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high-performing 'What If You Fell Into...' space physics format which yields peak engagement velocity.",
+    "category": "Space & What-If Scenarios",
+    "hook_style": "High-Stakes Hypothetical Danger",
+    "concept": "What If You Fell Into a Rogue Planet Moving at Near Light-Speed Through Deep Interstellar Space?",
+    "opening_direction": "Start mid-fall in total pitch darkness with an alarming drop in temperature, forcing immediate visual and auditory curiosity.",
+    "twist_direction": "Reveal that the ground beneath you isn't rock, but a solid mantle of frozen nitrogen crashing through absolute zero.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 PM - 2:00 PM EST",
+    "reason": "Capitalizes on the proven high performance of 'What If' planetary immersion formats while introducing a completely fresh astronomical phenomenon (rogue planets moving at relativistic speeds).",
     "fresh_topic_constraints": [
-      "Must not feature diamond planets",
-      "Must not feature glass rain or ruby rain",
-      "Must not feature black holes or standard gas giants"
+      "Must not use diamonds, rain, sharks, or octopuses",
+      "Must feature a completely new celestial object type (Rogue Planet / Interstellar Wanderer)",
+      "Must maintain high narrative tension within the first 3 seconds"
     ]
   },
-  "experiment": "Test a 15-second duration cap strictly on a brand-new planetary physics anomaly to measure if completion rate spikes compared to 21-second variants.",
+  "experiment": "Test a 21-second 'What If' spatial immersion scenario against standard trivia to verify if high-stakes physical sensory deprivation hooks outperform visual anomaly lists in 7-day velocity.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-29T01:28:15.286315+00:00"
+  "generated_at": "2026-11-29T09:01:56.398820+00:00"
 }
