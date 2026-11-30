@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance metrics shows a massive viewer preference for high-concept space phenomena and planetary 'What If' scenarios published in late September 2026. Videos focusing on extreme planetary properties (diamond planets, dark planets, extreme day/year ratios) achieved the highest views and engagement rates (e.g., IYuce8vaU3Y, A9Qa-RmuOr0, 8KEl0_pJ_68, v1rrcZLdp4U), significantly outperforming older general science or psychology facts from early September. Engagement (likes-per-view) spikes notably when titles use speculative 'What If You Fell Into...' framing combined with high-value or extreme descriptive hooks.",
+  "overall_summary": "Analysis of the deduplicated performance metrics highlights that high-concept space and astrophysics curiosity hooks—specifically extreme planetary conditions ('What If You Fell Into a Liquid Diamond Planet?', 'Venus Has a Day Longer Than Its Year')—generate the highest views-per-day, likes-per-view, and engagement velocity. Conversely, standard psychological facts and older historical trivia with lower engagement velocities are underperforming. Growth strategy should double down on visual, high-scale space 'What If' scenarios with strong comparison-based curiosity gaps.",
   "winning_patterns": [
     {
-      "pattern": "Planetary What-If Scenarios & Extreme Environments",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) with 1,029 views / 38 likes and 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0) with 981 views / 21 likes outperform generic space facts.",
-      "action": "Double down on speculative, immersive planetary 'What If' scenarios focusing on bizarre physical laws and extreme cosmic materials."
+      "pattern": "Hypothetical Planetary 'What If' Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views) and 'What If You Fell Into the Planet of Burning Ice?' (974 views) outperform standard descriptive facts by significant margins.",
+      "action": "Produce more short-form immersive 'What If' scenarios involving extreme planetary environments with tangible, mind-bending physical consequences."
     },
     {
-      "pattern": "High-Contrast Visual Superlatives",
-      "evidence": "Titles featuring extreme visual paradoxes like 'The Planet Darker Than Coal' (v1rrcZLdp4U) with 1,032 views and 36 likes drive exceptional curiosity clicks.",
-      "action": "Use stark visual contrasts (e.g., blindingly bright vs. pitch black, immense scale, impossible weather) in the hook."
+      "pattern": "Extreme Cosmic Extremes & Anomalies",
+      "evidence": "Titles featuring bizarre planetary conditions such as 'Venus Has a Day Longer Than Its Year' (981 views) and 'The Planet Darker Than Coal: TrES-2b' (1,032 views) demonstrate high view counts and strong like ratios.",
+      "action": "Focus future scripts on rare, counter-intuitive celestial objects and bizarre astronomical phenomena that challenge everyday logic."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-Engagement Abstract Psychology Facts",
-      "evidence": "Older videos like 'Your Brain Can Create Fake Memories' (2fqaGqfsR4A) and 'The Real Reason Songs Get Stuck In Your Head' (Jc04LVKNd2s) stagnated heavily with under 20-50 views and zero likes.",
-      "action": "Deprioritize abstract internal psychology facts unless framed through a high-stakes, bizarre biological survival lens."
+      "pattern": "Low-Engagement Psychological Micro-Facts",
+      "evidence": "Topics like 'Your Brain Can Create Fake Memories' and 'Your Brain Is Hiding This From You' consistently stall out with minimal views (5-53 views) and zero engagement.",
+      "action": "Deprioritize standalone psychological trick facts unless tied to high-stakes survival or extreme sci-fi experiments."
     },
     {
-      "pattern": "Under-formatted Animal Trivia",
-      "evidence": "Simple declarative animal facts (e.g., F1kXwuXuNgo, 5AN7LUgqarc) show low velocity compared to interactive cosmic destruction scenarios.",
-      "action": "Pivot animal content into cinematic animal survival or extreme evolutionary paradoxes rather than basic trivia."
+      "pattern": "Recycled Simple Animal Facts",
+      "evidence": "Simple declarative statements like 'Octopuses Have THREE Hearts' show flattened growth compared to dynamic cosmic topics.",
+      "action": "Avoid straightforward trivia statements without a high-stakes narrative or dangerous 'What If' framing."
     }
   ],
   "next_video": {
-    "category": "Space & Astronomy What-If Scenarios",
-    "hook_style": "Sensory-immersive physical danger paired with an impossible cosmic scale",
-    "concept": "What If You Fell Into the Coldest Known Planet in the Universe (OGLE-TR-56b or similar rogue exoplanet)? Exploring instant cryo-freezing and the physics of wind moving faster than sound.",
-    "opening_direction": "Start mid-action falling through an alien atmosphere with flashing sub-zero visual effects and an immediate sound-design cue.",
-    "twist_direction": "Reveal that the planet doesn't have a solid surface, turning the fall into an endless descent toward crushing metallic hydrogen.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 2:00 PM EST",
-    "reason": "Leverages the proven high-performing 'What If You Fell Into...' planetary narrative structure which generated top views and high like-ratios in the recent 7-day dataset.",
+    "category": "space",
+    "hook_style": "Hypothetical survival curiosity gap",
+    "concept": "What Happens If You Step Foot on the Hottest Known Planet?",
+    "opening_direction": "Start mid-action with the sound of armor melting instantly as you step onto a world hotter than most stars.",
+    "twist_direction": "Reveal that the planet's atmosphere vaporizes metals so fast that clouds of literal stone rain are instantly evaporated back into the sky.",
+    "duration_seconds": 20,
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Capitalizes on the proven high-performing 'What If' planetary immersion format while introducing a fresh astrophysical subject (KELT-9b equivalent extreme ultra-hot Jupiter) absent from the published history.",
     "fresh_topic_constraints": [
-      "Do not reuse diamonds, liquid metal, rain, or coal planets.",
-      "Must feature a newly introduced exoplanet not present in published history.",
-      "Ensure absolute factual accuracy regarding exoplanet physics."
+      "Must not use diamond, glass, iron, or ice rain planets.",
+      "Must feature an ultra-hot exoplanet not previously mentioned.",
+      "Must avoid re-using Venus, Saturn, or TrES-2b."
     ]
   },
-  "experiment": "A/B test a pure sensory-horror space physics scenario ('What happens to your body instantly on a rogue planet with no sun') against our standard 'What If You Fell Into...' format to test if mortality-driven hooks outperform pure material curiosity.",
+  "experiment": "A/B test a high-production space 'What If' scenario against a cinematic animal survival micro-story to evaluate if audience retention transfers smoothly into the newly expanded story-first categories.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-30T10:04:13.093188+00:00"
+  "generated_at": "2026-11-30T23:29:44.333110+00:00"
 }
