@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance metrics highlights that high-concept space and astrophysics curiosity hooks—specifically extreme planetary conditions ('What If You Fell Into a Liquid Diamond Planet?', 'Venus Has a Day Longer Than Its Year')—generate the highest views-per-day, likes-per-view, and engagement velocity. Conversely, standard psychological facts and older historical trivia with lower engagement velocities are underperforming. Growth strategy should double down on visual, high-scale space 'What If' scenarios with strong comparison-based curiosity gaps.",
+  "overall_summary": "Analysis of the deduplicated performance dataset shows that space phenomena—particularly extreme exoplanet scenarios framed through 'What If' hooks or bizarre physical properties (like diamond rain, dark planets, and burning ice)—significantly outperform general science, biology, and psychological trivia in both absolute views and engagement rates (likes-per-view). Videos published in late September and early October (e.g., 'What If You Fell Into a Liquid Diamond Planet?', 'The Planet Darker Than Coal: TrES-2b', and 'Venus Has a Day Longer Than Its Year') are driving the highest momentum, proving that high-concept cosmic extremes combined with speculative visualization yield optimal traction for FACTVERSE.",
   "winning_patterns": [
     {
-      "pattern": "Hypothetical Planetary 'What If' Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views) and 'What If You Fell Into the Planet of Burning Ice?' (974 views) outperform standard descriptive facts by significant margins.",
-      "action": "Produce more short-form immersive 'What If' scenarios involving extreme planetary environments with tangible, mind-bending physical consequences."
+      "pattern": "Speculative 'What If' Extreme Planet Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) show exceptional engagement relative to channel age.",
+      "action": "Double down on high-friction hypothetical planetary survival scenarios focusing on impossible physical environments."
     },
     {
-      "pattern": "Extreme Cosmic Extremes & Anomalies",
-      "evidence": "Titles featuring bizarre planetary conditions such as 'Venus Has a Day Longer Than Its Year' (981 views) and 'The Planet Darker Than Coal: TrES-2b' (1,032 views) demonstrate high view counts and strong like ratios.",
-      "action": "Focus future scripts on rare, counter-intuitive celestial objects and bizarre astronomical phenomena that challenge everyday logic."
+      "pattern": "Bizarre Astronomical Extremes",
+      "evidence": "Titles detailing extreme planetary traits such as 'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) consistently capture high watch-time and interaction.",
+      "action": "Continue sourcing lesser-known, highly counter-intuitive astronomical anomalies and exotic celestial bodies."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-Engagement Psychological Micro-Facts",
-      "evidence": "Topics like 'Your Brain Can Create Fake Memories' and 'Your Brain Is Hiding This From You' consistently stall out with minimal views (5-53 views) and zero engagement.",
-      "action": "Deprioritize standalone psychological trick facts unless tied to high-stakes survival or extreme sci-fi experiments."
+      "pattern": "Abstract Psychological Trivia & Brain Hacks",
+      "evidence": "Videos like 'Your Brain Can Create Fake Memories' (5-53 views, 0 likes) and 'The Psychological Trick to Stop Songs Stuck in Your Head' (71 views) underperform significantly compared to space content.",
+      "action": "Deprioritize psychological trivia and mental hack shorts unless paired with a high-stakes, cinematic visual narrative."
     },
     {
-      "pattern": "Recycled Simple Animal Facts",
-      "evidence": "Simple declarative statements like 'Octopuses Have THREE Hearts' show flattened growth compared to dynamic cosmic topics.",
-      "action": "Avoid straightforward trivia statements without a high-stakes narrative or dangerous 'What If' framing."
+      "pattern": "Low-Stakes Animal Facts",
+      "evidence": "Standard animal facts such as 'Your Brain Is Hiding This From You' (38 views) or basic invertebrate trivia show low velocity and stagnant engagement.",
+      "action": "Shift animal-related content away from static facts toward cinematic animal survival micro-stories or extreme evolutionary anomalies."
     }
   ],
   "next_video": {
-    "category": "space",
-    "hook_style": "Hypothetical survival curiosity gap",
-    "concept": "What Happens If You Step Foot on the Hottest Known Planet?",
-    "opening_direction": "Start mid-action with the sound of armor melting instantly as you step onto a world hotter than most stars.",
-    "twist_direction": "Reveal that the planet's atmosphere vaporizes metals so fast that clouds of literal stone rain are instantly evaporated back into the sky.",
-    "duration_seconds": 20,
+    "category": "Space & Science",
+    "hook_style": "What If Speculative Scenario",
+    "concept": "What If You Stepped Foot on a Rogue Planet Floating Through Intergalactic Space?",
+    "opening_direction": "Start in absolute, pitch-black silence with a lone astronaut's flashlight beam cutting through an atmosphere completely devoid of starlight.",
+    "twist_direction": "Reveal that the planet isn't cold—it's boiling alive from the inside out due to perpetual core friction, turning the ground beneath them into liquid magma oceans under a frozen crust.",
+    "duration_seconds": 21,
     "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high-performing 'What If' planetary immersion format while introducing a fresh astrophysical subject (KELT-9b equivalent extreme ultra-hot Jupiter) absent from the published history.",
+    "reason": "Capitalizes on the proven high-performing 'What If' space and extreme exoplanet format while introducing a fresh, unexplored celestial entity (rogue planets).",
     "fresh_topic_constraints": [
-      "Must not use diamond, glass, iron, or ice rain planets.",
-      "Must feature an ultra-hot exoplanet not previously mentioned.",
-      "Must avoid re-using Venus, Saturn, or TrES-2b."
+      "Do not mention diamond planets, TrES-2b, or Saturn.",
+      "Ensure all physical descriptions of rogue planets remain scientifically plausible.",
+      "Avoid re-using the exact phrasing of previous titles."
     ]
   },
-  "experiment": "A/B test a high-production space 'What If' scenario against a cinematic animal survival micro-story to evaluate if audience retention transfers smoothly into the newly expanded story-first categories.",
+  "experiment": "Test a 21-second narrative structure that opens with an immediate sensory contradiction (a frozen world that is boiling underneath) to measure whether increased narrative tension improves average view duration over standard declarative fact hooks.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-30T23:29:44.333110+00:00"
+  "generated_at": "2026-12-01T12:00:38.520356+00:00"
 }
