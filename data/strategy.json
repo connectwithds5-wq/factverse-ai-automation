@@ -1,47 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Exoplanet extremes and visceral 'What If You Fell Into...' immersive scenarios dominate channel performance, consistently driving 700 to 1,000+ views and 20-38 likes (led by TrES-2b, liquid diamond planets, and burning ice). Conversely, repeated psychology factoids (fake memories, songs stuck in head) and duplicate space facts (silent space) severely underperform, often stalling under 100 views with zero engagement.",
-  "winning_patterns": [
-    {
-      "pattern": "First-person speculative descent ('What If You Fell Into...') combined with extreme celestial environments",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) vastly outperform standard trivia.",
-      "action": "Frame cosmic and extreme science phenomena through immediate second-person sensory survival simulations."
-    },
-    {
-      "pattern": "Sensory and physical paradoxes in deep space exoplanets",
-      "evidence": "Titles featuring 'Darker Than Coal' (1,032 views), 'Burning Ice' (1,057 views), and 'Supersonic Rubies' (725 views) capture outlier click-through and engagement.",
-      "action": "Select exoplanets or cosmic entities defined by impossible-sounding physical contradictions (e.g., solid vapor, magnetic spaghettification)."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Recycled psychology and brain trivia with generic question hooks",
-      "evidence": "'Your Brain Can Create Fake Memories' achieved as low as 5 to 53 views across multiple re-uploads; 'The Real Reason Songs Get Stuck In Your Head' stalled at 17 views.",
-      "action": "Retire passive brain trivia unless presented through high-stakes psychological horror micro-narratives."
-    },
-    {
-      "pattern": "Repetitive reposting of static trivia hooks without structural evolution",
-      "evidence": "'Why Space Is Completely Silent' posted three times generated stagnant views (34 to 220) with sub-3% engagement.",
-      "action": "Enforce strict deduplication; avoid reiterating basic introductory science facts already covered."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "Second-person sensory peril / visceral physics simulation",
-    "concept": "What would happen to your human body if you drifted within 1,000 kilometers of a Magnetar (SGR 1806-20).",
-    "opening_direction": "Start mid-descent with immediate sensory threat: 'If you dropped out of hyperspace 1,000 miles from this dead star, you wouldn't burn—your atoms would literally unravel.'",
-    "twist_direction": "Before gravity can even crush you, the trillion-Gauss magnetic field rips electrons off your nervous system, turning your bio-electric field into instant static.",
-    "duration_seconds": 21,
-    "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Leverages the proven high-CTR 'What If' descent hook combined with extreme cosmic horror physics, maintaining the 21-second retention sweet spot while exploring an unvisited cosmic object.",
-    "fresh_topic_constraints": [
-      "Must not feature TrES-2b, Gliese 436b, 55 Cancri e, WASP-76b, HD 189733b, Venus, or J1407b",
-      "Must avoid diamond rain, burning ice, glass rain, or ruby rain",
-      "Must focus on atomic/magnetic field deconstruction rather than atmospheric crushing"
-    ]
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
+    "duration_seconds": 15,
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test whether introducing a high-stakes countdown audio cue alongside precise biometric devastation timestamps in the first 3 seconds increases average view duration beyond 85%.",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-04T08:42:00.003883+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-04T18:12:26.744356+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-04T18:12:26.744380+00:00"
 }
