@@ -1,21 +1,47 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a stark performance divide: second-person visceral exoplanet/space 'What If You Fell Into...' survival scenarios and extreme planetary anomalies dominate engagement (consistently generating 700-1,000+ views and 20-38 likes per video), whereas psychology/brain trivia, repeated re-uploads, and low-stakes astronomy questions severely stall under 100 views.",
+  "winning_patterns": [
+    {
+      "pattern": "Second-Person Extreme Environment 'What If' Hooks",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) outperformed channel benchmarks by over 400%.",
+      "action": "Package high-concept space and survival phenomena into immediate second-person sensory survival scenarios."
+    },
+    {
+      "pattern": "Superlative & Counter-Intuitive Planetary Extremes",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) generated the highest organic viewer interest.",
+      "action": "Focus on cosmic entities with violent, physics-defying physical traits rather than passive observational astronomy."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Generic Psychology & Cognitive Trivia",
+      "evidence": "'Your Brain Can Create Fake Memories' flatlined across 3 separate uploads (5, 10, and 53 views); 'Your Brain Is Hiding This From You' reached only 38 views.",
+      "action": "Halt generic psychology and memory-curiosity shorts unless anchored to a cinematic thriller or dramatic historical narrative."
+    },
+    {
+      "pattern": "Topic Duplication & Static Scientific Trivia",
+      "evidence": "Repeated uploads of 'Why Space Is Completely Silent' dropped from 220 to 34 views; 'This Star Is Older Than the Universe' generated only 11 views.",
+      "action": "Eliminate identical topic recycled scripts; every video must tackle a brand new subject with physical jeopardy or high stakes."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
-    "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "category": "what-if scenarios",
+    "hook_style": "Visceral Second-Person Danger Hook",
+    "concept": "What would happen to your human body if you drifted within 1,000 kilometers of a Magnetar (the universe's strongest magnetic dead star).",
+    "opening_direction": "Start with a direct sensory shock: 'If you ever drifted within 1,000 kilometers of a magnetar, you wouldn't burn or freeze—you would literally dissolve.'",
+    "twist_direction": "Reveal that the magnetic field is so violently strong (a quadrillion Gauss) that it compresses every electron in your body into microscopic needles, unraveling your molecular chemistry in a fraction of a second.",
+    "duration_seconds": 21,
+    "posting_window": "12:30 - 13:30 UTC",
+    "reason": "Leverages the channel's proven 1,000+ view formula ('What If' + cosmic extremity + 21s pacing) while introducing an unvisited celestial nightmare entity.",
+    "fresh_topic_constraints": [
+      "Must not feature TrES-2b, 55 Cancri e, Gliese 436b, Venus rotation, or HD 189733b",
+      "Do not mention diamond rain, molten glass, or burning ice",
+      "Must focus on atomic dissolution and magnetic physics, not black hole spaghettification"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-04T18:12:26.744356+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-04T18:12:26.744380+00:00"
+  "experiment": "A/B test opening text contrast: Test an aggressive biological jeopardy hook ('Your atoms get stretched into needles') versus environmental scale ('The dead star with a quadrillion Gauss field') to measure 3-second swipe-away rate.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-05T01:08:58.621297+00:00"
 }
