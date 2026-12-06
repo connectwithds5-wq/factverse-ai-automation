@@ -1,47 +1,48 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts reveals that high-stakes, first-person hypothetical space scenarios ('What If You Fell Into...') and extreme planetary environments generate the highest reach (700 to 1,050+ views) and highest engagement (up to 3.7% like rate). In contrast, generic psychology factoids ('Your Brain Can Create Fake Memories') and repeated identical uploads underperform drastically (<10-50 views, 0% engagement).",
+  "overall_summary": "Exoplanet extremes and first-person hypothetical survival scenarios ('What If You Fell Into...') massively outperform all other categories, regularly achieving 700–1,050 views with high like-to-view ratios (~3.5%). In contrast, abstract psychology facts, repeated memory trivia, and short animal facts under 16 seconds consistently plateau below 100 views with negligible engagement.",
   "winning_patterns": [
     {
-      "pattern": "First-Person 'What If You Fell Into...' Extreme Planetary Environments",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) outperformed channel averages by 4x to 8x.",
-      "action": "Anchor space and science content in visceral first-person survival questions that explore bizarre physical conditions."
+      "pattern": "First-Person 'What If You Fell Into...' Extreme Space Scenarios",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) lead channel engagement and watch time.",
+      "action": "Use visceral first-person immersion combining catastrophic physics and extreme cosmic environments, aiming for 20–21 seconds duration."
     },
     {
-      "pattern": "Sensory & Physical Paradox Hooks in Astroscience",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) drove top-tier retention and engagement.",
-      "action": "Highlight mind-bending, tangible paradoxes (darker than coal, supersonic rubies, day longer than year) in the title and opening 2 seconds."
+      "pattern": "Hyper-Visual Extreme Exoplanet Conditions & Counter-Intuitive Physics",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) drastically beat standard space facts.",
+      "action": "Highlight terrifying, tangible sensory details (e.g., razor-sharp weather, crushing atmospheric pressure, bizarre elemental states)."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Psychology & Repetitive Brain Facts",
-      "evidence": "Titles like 'Your Brain Can Create Fake Memories' (5–53 views, 0 likes) and 'Your Brain Is Hiding This From You' (38 views, 0 likes) consistently stall.",
-      "action": "Phase out passive, abstract psychology statements unless framed around a high-stakes survival micro-story."
+      "pattern": "Generic Brain & Psychology Trivia",
+      "evidence": "Multiple iterations of 'Your Brain Can Create Fake Memories' (5–53 views, 0 likes) and 'Songs Stuck in Your Head' (17–71 views) consistently hit channel lows.",
+      "action": "Pause generic psychology facts unless tied to high-stakes survival psychology or eerie unsolved phenomena."
     },
     {
-      "pattern": "Duplicate Video Uploads with Identical Hooks",
-      "evidence": "Reposting 'Why Space Is Completely Silent' (dropped to 34 views) and 'Octopuses Have THREE Hearts' resulted in diminishing returns.",
-      "action": "Never repost identical scripts/topics; pivot to unaddressed extreme phenomena."
+      "pattern": "Under-16s Factoids Without Narrative Tension",
+      "evidence": "Short factual statements under 16 seconds ('Your Brain Is Hiding This', 'Octopuses Have THREE Hearts' at 12s) suffer from weak retention and low algorithmic push.",
+      "action": "Commit to 20–22 second cinematic micro-narratives with multi-stage progression rather than isolated single-fact punchlines."
     }
   ],
   "next_video": {
     "category": "what-if scenarios",
-    "hook_style": "Visceral first-person survival hook combined with an extreme geological paradox",
-    "concept": "What If You Fell Onto K2-141b, The Planet Where Rock Evaporates and Rains Boulders?",
-    "opening_direction": "Instant high-velocity POV drop through an orange-black sky: 'If you fell onto exoplanet K2-141b, you wouldn't drown in water—you would splash into a boiling ocean of liquid rock at 5,000 degrees.'",
-    "twist_direction": "Show that atmospheric winds exceed supersonic speed (Mach 4), meaning towering vaporized stone condenses and pelts your descent as solid 100-pound molten boulders before you ever touch the lava surface.",
-    "duration_seconds": 20,
-    "posting_window": "12:00 PM - 02:00 PM UTC",
-    "reason": "Leverages the proven high-performing 'What If You Fell Into' hook structure while introducing an untouched exoplanet (K2-141b) to prevent audience fatigue.",
+    "hook_style": "First-person visceral sensory immersion",
+    "concept": "What if you free-fell into WASP-76b, the tidally locked hellscape where vaporized iron condenses into molten iron hurricane rain?",
+    "opening_direction": "Start immediately mid-fall inside a thermal pressure suit descending through an orange-black sky split into eternal day and nightmare night.",
+    "twist_direction": "Reveal that before the 4,000°F atmospheric heat vaporizes your hull, the supersonic winds blast liquid iron straight through you at 10,000 miles per hour.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 - 13:30 UTC",
+    "reason": "Leverages the proven high-converting 'What If You Fell Into' framework and extreme planetary weather while covering a fresh exoplanet (WASP-76b's dual-hemisphere iron storm) distinct from previously covered diamond/ice/coal planets.",
     "fresh_topic_constraints": [
-      "Do NOT reuse diamond planets (55 Cancri e), burning ice (Gliese 436 b), TrES-2b, or WASP-76b molten iron.",
-      "Do NOT use brain/memory psychology angles or shark age comparisons.",
-      "Focus exclusively on K2-141b's rock vapor cycle and supersonic magma ocean dynamics."
+      "Do not reuse Gliese 436b (Burning Ice)",
+      "Do not reuse 55 Cancri e (Diamond Planet)",
+      "Do not reuse TrES-2b (Darkest Planet)",
+      "Do not repeat the phrase 'older than your feet'"
     ]
   },
-  "experiment": "Test whether framing an exoplanet as a 'Cinematic Survival Simulator' (specifying how many seconds a human suit survives) beats standard passive descriptive astronomical facts.",
+  "experiment": "Test shifting from exoplanet what-ifs to cinematic animal survival micro-stories framed around extreme physiological adaptations (e.g., deep-sea hydrothermal vent creatures) to build category diversity while retaining the high-stakes survival hook structure.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-06T17:20:44.815427+00:00"
+  "generated_at": "2026-12-06T23:32:41.438325+00:00"
 }
