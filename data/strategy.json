@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "First-person speculative survival scenarios ('What If You Fell Into...') and extreme cosmic anomaly profiles are clear top drivers, consistently hitting 800-1,050 views with high like engagement (3.5%-3.7% like ratios). Conversely, abstract psychology trivia ('brain fake memories', 'songs stuck in head') and repetitive re-uploads underperform drastically, often stalling below 50 views.",
+  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a massive divergence between content styles: first-person hypothetical survival scenarios ('What If You Fell Into...') and extreme cosmic phenomena regularly break into top performance tiers (700 to 1,050+ views, 20-38 likes), whereas generic bite-sized psychology facts and repeated tropes ('Fake Memories', 'Octopus Hearts', 'Silent Space') stagnate below 100 views. Pacing between 19-21 seconds delivers significantly higher engagement and retention signals than ultra-short 12-16 second clips.",
   "winning_patterns": [
     {
-      "pattern": "First-person physical peril hooks ('What If You Fell Into...') centered on extreme exoplanet environments",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' gained 1,029 views, 38 likes; 'What If You Fell Into the Planet of Burning Ice?' achieved 974 views; 'What If You Fell Into the Darkest Planet?' hit 829 views.",
-      "action": "Produce high-stakes immersive 'What If You Stood / Fell / Entered' cinematic survival shorts set in terrifying cosmic environments, maintaining 19-21s runtimes."
+      "pattern": "First-Person Hazard What-If Framing ('What If You Fell Into...')",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet' generated 1,029 views and 38 likes; 'What If You Fell Into the Planet of Burning Ice' earned 974 views; 'What If You Fell Into the Darkest Planet' hit 829 views.",
+      "action": "Use immersive second-person hypothetical hooks placing the viewer inside extreme, hostile cosmic environments with sensory danger."
     },
     {
-      "pattern": "High-contrast sensory anomalies in space with specific tangible descriptors ('Darker Than Coal', 'Supersonic Rubies', 'Day Longer Than Its Year')",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' reached 1,032 views and 36 likes; 'Venus Has a Day Longer Than Its Year' hit 981 views and 21 likes; 'Supersonic Rubies' hit 725 views.",
-      "action": "Frame cosmic bodies around one mind-bending, sensory contrast that defies common earth physics in the first 2 seconds."
+      "pattern": "Extended 19-21 Second Micro-Narrative Arc",
+      "evidence": "Videos running 19-21 seconds average over 550 views and dominate the top quartile (e.g., TrES-2b with 1,032 views at 21s, Venus day/year with 981 views at 19s), outperforming 12-16s videos which average under 140 views.",
+      "action": "Standardize video runtimes to 19-21 seconds to allow proper three-beat escalation: visceral hook, scientific escalation, and mind-bending resolution."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract psychology/memory trivia with vague phrasing",
-      "evidence": "'Your Brain Can Create Fake Memories' generated only 5-10 views across multiple uploads; 'Your Brain Is Hiding This From You' received 38 views.",
-      "action": "Pause generic psychology tips unless tied to high-stakes physiological survival or dramatic micro-narratives."
+      "pattern": "Recycled Trivia and Duplicate Video Uploads",
+      "evidence": "Multiple redundant uploads of 'Your Brain Can Create Fake Memories' scraped just 5 to 53 views; duplicate uploads of 'Why Space Is Completely Silent' collapsed from 220 to 34 views.",
+      "action": "Strictly retire re-uploaded scripts and avoid textbook trivia; mandate completely novel subjects and real scientific tension."
     },
     {
-      "pattern": "Repetitive topic recycling and near-identical re-uploads",
-      "evidence": "Duplicate uploads of 'Why Space Is Completely Silent' and 'Octopuses Have THREE Hearts' showed diminishing returns and low engagement velocity.",
-      "action": "Enforce strict fresh-entity constraints; explore unvisited phenomena instead of reshuffling existing video topics."
+      "pattern": "Abstract Psychological and Neuro-Trivia Hooks",
+      "evidence": "'The Real Reason Songs Get Stuck In Your Head' (17 views) and 'Your Brain Is Hiding This From You' (38 views) failed to retain viewers.",
+      "action": "Deprecate passive psychology advice in favor of cinematic survival, cosmic horror, or high-stakes physics scenarios."
     }
   ],
   "next_video": {
     "category": "what-if scenarios",
-    "hook_style": "High-stakes first-person physiological survival hook",
-    "concept": "What would happen to the human body within 1,000 kilometers of a Magnetar (the universe's strongest magnetic monster).",
-    "opening_direction": "Visual: Rapid plunge toward an ultra-dense, pulsing neutron star warping surrounding light into violet rings. Audio Hook: 'If you drifted within 1,000 kilometers of a Magnetar, you wouldn't crash—your body would instantly dissolve.'",
-    "twist_direction": "The magnetic field is so violent (trillions of Gauss) that it stretches the electrons in your atoms into needles, tearing your DNA and dissolving your cellular bonds before you even touch the surface.",
+    "hook_style": "Visceral first-person existential jeopardy",
+    "concept": "What would happen to the human body if you stood within 1,000 miles of a Magnetar (SGR 1806-20)",
+    "opening_direction": "Instant macro shot of a star spinning in utter darkness with magnetic field lines ripping through space, opening with: 'If you drifted within 1,000 miles of a magnetar, you wouldn't be crushed—your atoms would literally dissolve.'",
+    "twist_direction": "Reveal that before physical heat or radiation ever reached you, the magnetic field is so violent it stretches your electron clouds into needles, snapping all chemical bonds and vaporizing you into bio-molecular fog in less than a microsecond.",
     "duration_seconds": 20,
-    "posting_window": "12:00 - 13:30 UTC",
-    "reason": "Directly harnesses the proven winning 'What If' survival framework on a brand-new, lethal cosmic entity not yet covered on the channel.",
+    "posting_window": "12:00 - 14:00 UTC",
+    "reason": "Leverages the proven high-engagement 'What-If / Extreme Cosmic Hazard' framework that drives FACTVERSE's top-performing content, while maintaining fresh IP by introducing magnetars rather than repeating exoplanets.",
     "fresh_topic_constraints": [
-      "Must not feature diamond planets, TrES-2b, Gliese 436b, WASP-76b, or HD 189733b",
-      "Must avoid repeat brain/memory or octopus trivia",
-      "Must focus on the Magnetar's magnetic dissolution of atomic bonds"
+      "Do not mention exoplanets, diamond rain, or burning ice",
+      "Do not reuse brain/memory tropes",
+      "Focus exclusively on Magnetar SGR 1806-20 and atomic deconstruction physics"
     ]
   },
-  "experiment": "Test a 20-second immersive 'body horror / physics survival' pacing format where the viewer's point-of-view countdowns seconds until atomic breakdown, measuring average view percentage (AVD) against past narrative planet tours.",
+  "experiment": "Test whether framing extreme cosmic physics as an instantaneous bodily survival hazard (Magnetar atomic dissolution) generates equal or higher comment velocity and like ratios compared to planetary free-fall scenarios.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-05T18:16:53.737004+00:00"
+  "generated_at": "2026-12-06T00:22:42.413190+00:00"
 }
