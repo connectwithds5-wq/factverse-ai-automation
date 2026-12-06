@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance data reveals that space and extreme planetary scenarios—particularly 'What If' hypothetical formats featuring bizarre worlds, extreme environments, and high-value or surreal materials (diamonds, dark matter, burning ice)—overwhelmingly drive the highest view counts and engagement ratios (likes/comments per view). Older or purely informational science and biology facts show steady baseline interest, but speculative, highly visual space scenarios capture superior audience retention and engagement traction.",
+  "overall_summary": "Analysis of 47 deduplicated Shorts reveals that high-stakes, first-person hypothetical space scenarios ('What If You Fell Into...') and extreme planetary environments generate the highest reach (700 to 1,050+ views) and highest engagement (up to 3.7% like rate). In contrast, generic psychology factoids ('Your Brain Can Create Fake Memories') and repeated identical uploads underperform drastically (<10-50 views, 0% engagement).",
   "winning_patterns": [
     {
-      "pattern": "Speculative 'What If' Space & Extreme Planet Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Planet of Burning Ice?' (974 views), and 'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) outperform standard static facts by 3x to 5x.",
-      "action": "Double down on hypothetical space disaster/immersion scenarios involving extreme planetary physics, rare elements, and visual transformations."
+      "pattern": "First-Person 'What If You Fell Into...' Extreme Planetary Environments",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) outperformed channel averages by 4x to 8x.",
+      "action": "Anchor space and science content in visceral first-person survival questions that explore bizarre physical conditions."
     },
     {
-      "pattern": "High-Contrast Curiosity Hooks with Mind-Blowing Scale",
-      "evidence": "Titles featuring counter-intuitive comparisons or extreme rarities like 'Venus Has a Day Longer Than Its Year' (981 views) and 'This Planet Rains Supersonic Rubies!' (725 views) generate immediate high-velocity click-through and engagement.",
-      "action": "Open scripts with an immediate cognitive paradox or impossible-sounding scale comparison within the first 3 seconds."
+      "pattern": "Sensory & Physical Paradox Hooks in Astroscience",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) drove top-tier retention and engagement.",
+      "action": "Highlight mind-bending, tangible paradoxes (darker than coal, supersonic rubies, day longer than year) in the title and opening 2 seconds."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-Stakes Psychological or Memory Trivia Without Visual Spectacle",
-      "evidence": "Videos like 'Your Brain Can Create Fake Memories' (5 views) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) showed minimal traction compared to cosmic or planetary topics.",
-      "action": "Deprioritize abstract internal psychology facts unless they can be paired with an intense, high-concept cinematic visual metaphor or a shocking 'What If' experiment."
+      "pattern": "Generic Psychology & Repetitive Brain Facts",
+      "evidence": "Titles like 'Your Brain Can Create Fake Memories' (5–53 views, 0 likes) and 'Your Brain Is Hiding This From You' (38 views, 0 likes) consistently stall.",
+      "action": "Phase out passive, abstract psychology statements unless framed around a high-stakes survival micro-story."
     },
     {
-      "pattern": "Overused or Repeated Basic Animal Facts",
-      "evidence": "Standard repetition of biology trivia like 'Octopuses Have THREE Hearts' yields moderate mid-tier views (118-363) but lacks the breakout velocity of unique space phenomena.",
-      "action": "Pivot animal survival concepts toward cinematic, high-stakes extreme environments rather than basic anatomical trivia."
+      "pattern": "Duplicate Video Uploads with Identical Hooks",
+      "evidence": "Reposting 'Why Space Is Completely Silent' (dropped to 34 views) and 'Octopuses Have THREE Hearts' resulted in diminishing returns.",
+      "action": "Never repost identical scripts/topics; pivot to unaddressed extreme phenomena."
     }
   ],
   "next_video": {
-    "category": "Space & Extreme Physics",
-    "hook_style": "High-stakes 'What If' sensory immersion with an impossible survival paradox",
-    "concept": "What happens to the human body if you stood on a rogue planet hurtling through interstellar space with no star?",
-    "opening_direction": "Start in pitch blackness with the sound of cracking ice, immediately asking: 'What if you were abandoned on a rogue planet wandering the freezing void between galaxies?'",
-    "twist_direction": "Reveal that despite being millions of miles from the nearest sun, the planet's core is boiling hot due to crushing atmospheric pressure, creating a literal subterranean ocean beneath miles of solid nitrogen ice.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST (Peak engagement window for high-retention space shorts)",
-    "reason": "Combines the proven high-performing 'What If' planetary framework with extreme sensory contrast (absolute cold vs. boiling core) which drives high watch-time and loop rates.",
+    "category": "what-if scenarios",
+    "hook_style": "Visceral first-person survival hook combined with an extreme geological paradox",
+    "concept": "What If You Fell Onto K2-141b, The Planet Where Rock Evaporates and Rains Boulders?",
+    "opening_direction": "Instant high-velocity POV drop through an orange-black sky: 'If you fell onto exoplanet K2-141b, you wouldn't drown in water—you would splash into a boiling ocean of liquid rock at 5,000 degrees.'",
+    "twist_direction": "Show that atmospheric winds exceed supersonic speed (Mach 4), meaning towering vaporized stone condenses and pelts your descent as solid 100-pound molten boulders before you ever touch the lava surface.",
+    "duration_seconds": 20,
+    "posting_window": "12:00 PM - 02:00 PM UTC",
+    "reason": "Leverages the proven high-performing 'What If You Fell Into' hook structure while introducing an untouched exoplanet (K2-141b) to prevent audience fatigue.",
     "fresh_topic_constraints": [
-      "Must not feature diamonds, black holes, Saturn, Venus, or space silence.",
-      "Must introduce a newly researched astronomical phenomenon (Rogue planets / Interstellar orphans).",
-      "Strictly maintain scientific accuracy while utilizing cinematic visual descriptions."
+      "Do NOT reuse diamond planets (55 Cancri e), burning ice (Gliese 436 b), TrES-2b, or WASP-76b molten iron.",
+      "Do NOT use brain/memory psychology angles or shark age comparisons.",
+      "Focus exclusively on K2-141b's rock vapor cycle and supersonic magma ocean dynamics."
     ]
   },
-  "experiment": "Test a 15-second high-pacing 'What If' rogue planet survival scenario against our baseline planetary weather facts to verify if immersive survival framing outpaces purely descriptive planetary phenomena in comment velocity.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-06T07:55:29.573639+00:00"
+  "experiment": "Test whether framing an exoplanet as a 'Cinematic Survival Simulator' (specifying how many seconds a human suit survives) beats standard passive descriptive astronomical facts.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-06T17:20:44.815427+00:00"
 }
