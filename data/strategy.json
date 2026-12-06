@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a massive divergence between content styles: first-person hypothetical survival scenarios ('What If You Fell Into...') and extreme cosmic phenomena regularly break into top performance tiers (700 to 1,050+ views, 20-38 likes), whereas generic bite-sized psychology facts and repeated tropes ('Fake Memories', 'Octopus Hearts', 'Silent Space') stagnate below 100 views. Pacing between 19-21 seconds delivers significantly higher engagement and retention signals than ultra-short 12-16 second clips.",
+  "overall_summary": "Analysis of the deduplicated performance data reveals that space and extreme planetary scenarios—particularly 'What If' hypothetical formats featuring bizarre worlds, extreme environments, and high-value or surreal materials (diamonds, dark matter, burning ice)—overwhelmingly drive the highest view counts and engagement ratios (likes/comments per view). Older or purely informational science and biology facts show steady baseline interest, but speculative, highly visual space scenarios capture superior audience retention and engagement traction.",
   "winning_patterns": [
     {
-      "pattern": "First-Person Hazard What-If Framing ('What If You Fell Into...')",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet' generated 1,029 views and 38 likes; 'What If You Fell Into the Planet of Burning Ice' earned 974 views; 'What If You Fell Into the Darkest Planet' hit 829 views.",
-      "action": "Use immersive second-person hypothetical hooks placing the viewer inside extreme, hostile cosmic environments with sensory danger."
+      "pattern": "Speculative 'What If' Space & Extreme Planet Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Planet of Burning Ice?' (974 views), and 'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) outperform standard static facts by 3x to 5x.",
+      "action": "Double down on hypothetical space disaster/immersion scenarios involving extreme planetary physics, rare elements, and visual transformations."
     },
     {
-      "pattern": "Extended 19-21 Second Micro-Narrative Arc",
-      "evidence": "Videos running 19-21 seconds average over 550 views and dominate the top quartile (e.g., TrES-2b with 1,032 views at 21s, Venus day/year with 981 views at 19s), outperforming 12-16s videos which average under 140 views.",
-      "action": "Standardize video runtimes to 19-21 seconds to allow proper three-beat escalation: visceral hook, scientific escalation, and mind-bending resolution."
+      "pattern": "High-Contrast Curiosity Hooks with Mind-Blowing Scale",
+      "evidence": "Titles featuring counter-intuitive comparisons or extreme rarities like 'Venus Has a Day Longer Than Its Year' (981 views) and 'This Planet Rains Supersonic Rubies!' (725 views) generate immediate high-velocity click-through and engagement.",
+      "action": "Open scripts with an immediate cognitive paradox or impossible-sounding scale comparison within the first 3 seconds."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Recycled Trivia and Duplicate Video Uploads",
-      "evidence": "Multiple redundant uploads of 'Your Brain Can Create Fake Memories' scraped just 5 to 53 views; duplicate uploads of 'Why Space Is Completely Silent' collapsed from 220 to 34 views.",
-      "action": "Strictly retire re-uploaded scripts and avoid textbook trivia; mandate completely novel subjects and real scientific tension."
+      "pattern": "Low-Stakes Psychological or Memory Trivia Without Visual Spectacle",
+      "evidence": "Videos like 'Your Brain Can Create Fake Memories' (5 views) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) showed minimal traction compared to cosmic or planetary topics.",
+      "action": "Deprioritize abstract internal psychology facts unless they can be paired with an intense, high-concept cinematic visual metaphor or a shocking 'What If' experiment."
     },
     {
-      "pattern": "Abstract Psychological and Neuro-Trivia Hooks",
-      "evidence": "'The Real Reason Songs Get Stuck In Your Head' (17 views) and 'Your Brain Is Hiding This From You' (38 views) failed to retain viewers.",
-      "action": "Deprecate passive psychology advice in favor of cinematic survival, cosmic horror, or high-stakes physics scenarios."
+      "pattern": "Overused or Repeated Basic Animal Facts",
+      "evidence": "Standard repetition of biology trivia like 'Octopuses Have THREE Hearts' yields moderate mid-tier views (118-363) but lacks the breakout velocity of unique space phenomena.",
+      "action": "Pivot animal survival concepts toward cinematic, high-stakes extreme environments rather than basic anatomical trivia."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "Visceral first-person existential jeopardy",
-    "concept": "What would happen to the human body if you stood within 1,000 miles of a Magnetar (SGR 1806-20)",
-    "opening_direction": "Instant macro shot of a star spinning in utter darkness with magnetic field lines ripping through space, opening with: 'If you drifted within 1,000 miles of a magnetar, you wouldn't be crushed—your atoms would literally dissolve.'",
-    "twist_direction": "Reveal that before physical heat or radiation ever reached you, the magnetic field is so violent it stretches your electron clouds into needles, snapping all chemical bonds and vaporizing you into bio-molecular fog in less than a microsecond.",
-    "duration_seconds": 20,
-    "posting_window": "12:00 - 14:00 UTC",
-    "reason": "Leverages the proven high-engagement 'What-If / Extreme Cosmic Hazard' framework that drives FACTVERSE's top-performing content, while maintaining fresh IP by introducing magnetars rather than repeating exoplanets.",
+    "category": "Space & Extreme Physics",
+    "hook_style": "High-stakes 'What If' sensory immersion with an impossible survival paradox",
+    "concept": "What happens to the human body if you stood on a rogue planet hurtling through interstellar space with no star?",
+    "opening_direction": "Start in pitch blackness with the sound of cracking ice, immediately asking: 'What if you were abandoned on a rogue planet wandering the freezing void between galaxies?'",
+    "twist_direction": "Reveal that despite being millions of miles from the nearest sun, the planet's core is boiling hot due to crushing atmospheric pressure, creating a literal subterranean ocean beneath miles of solid nitrogen ice.",
+    "duration_seconds": 15,
+    "posting_window": "12:00 PM - 3:00 PM EST (Peak engagement window for high-retention space shorts)",
+    "reason": "Combines the proven high-performing 'What If' planetary framework with extreme sensory contrast (absolute cold vs. boiling core) which drives high watch-time and loop rates.",
     "fresh_topic_constraints": [
-      "Do not mention exoplanets, diamond rain, or burning ice",
-      "Do not reuse brain/memory tropes",
-      "Focus exclusively on Magnetar SGR 1806-20 and atomic deconstruction physics"
+      "Must not feature diamonds, black holes, Saturn, Venus, or space silence.",
+      "Must introduce a newly researched astronomical phenomenon (Rogue planets / Interstellar orphans).",
+      "Strictly maintain scientific accuracy while utilizing cinematic visual descriptions."
     ]
   },
-  "experiment": "Test whether framing extreme cosmic physics as an instantaneous bodily survival hazard (Magnetar atomic dissolution) generates equal or higher comment velocity and like ratios compared to planetary free-fall scenarios.",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-06T00:22:42.413190+00:00"
+  "experiment": "Test a 15-second high-pacing 'What If' rogue planet survival scenario against our baseline planetary weather facts to verify if immersive survival framing outpaces purely descriptive planetary phenomena in comment velocity.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-06T07:55:29.573639+00:00"
 }
