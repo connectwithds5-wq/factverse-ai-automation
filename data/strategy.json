@@ -1,46 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance data reveals clear audience preference for space, extreme planetary conditions, and 'What If' hypothetical scenarios. Content centered around bizarre cosmic phenomena and extreme planetary environments (e.g., liquid diamond planets, dark planets, extreme weather on other worlds) consistently generates the highest views-per-day and engagement metrics (likes/comments per view). Conversely, standard biological facts and psychological tricks published earlier show lower velocity and engagement. Growth should double down on high-performing space-based 'What If' scenarios with punchy visual hooks.",
-  "winning_patterns": [
-    {
-      "pattern": "Extreme Planetary & Cosmic 'What If' Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views), 'The Planet Darker Than Coal' (1,032 views), and 'Venus Has a Day Longer Than Its Year' (981 views) outperform standard space facts by a wide margin.",
-      "action": "Produce more hypothetical planetary survival and extreme cosmic physics scenarios using high-contrast visual imagery."
-    },
-    {
-      "pattern": "Bizarre Weather/Physics on Alien Worlds",
-      "evidence": "Titles detailing extreme conditions like 'This Planet Rains Supersonic Rubies!' (725 views) and 'The Planet of Burning Ice' (1,057 views) capture high initial velocity and solid engagement.",
-      "action": "Focus hooks on counter-intuitive physical phenomena happening in outer space, specifically focusing on bizarre weather types."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Standard Psychological and Brain Trick Shorts",
-      "evidence": "Older psychology shorts like 'Your Brain Can Create Fake Memories' (5 views) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) show severely decayed performance and low engagement.",
-      "action": "Deprioritize psychological trivia and focus efforts entirely on high-performing space and science mechanics."
-    },
-    {
-      "pattern": "Basic Animal Facts Without Extreme Stakes",
-      "evidence": "Standard animal facts such as 'Octopuses Have THREE Hearts' (low recent velocity compared to space content) show flat engagement after initial distribution.",
-      "action": "Avoid straightforward biological lists unless framed within a cinematic survival or extreme evolutionary context."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "Space & Science",
-    "hook_style": "Hypothetical Survival Scenario",
-    "concept": "What If You Fell Into a Superfluid Helium Ocean?",
-    "opening_direction": "Start with a direct, mind-bending visual question about sinking through an ocean that defies gravity and climbs up the walls.",
-    "twist_direction": "Reveal that the liquid has zero viscosity, meaning you would slip right through solid matter and never actually feel wet.",
-    "duration_seconds": 21,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high performance of 'What If' planetary and extreme physics scenarios which drive the highest view counts and comment ratios in the dataset.",
-    "fresh_topic_constraints": [
-      "Must not use diamonds, glass rain, iron rain, or dark planets.",
-      "Must explore superfluid quantum mechanics rather than standard planetary geology."
-    ]
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
+    "duration_seconds": 15,
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test a 21-second superfluid space physics scenario against standard rocky planet facts to see if quantum bizarre-physics hooks drive higher retention than extreme weather hooks.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-07T04:26:28.775319+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-07T15:55:03.365791+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-07T15:55:03.365812+00:00"
 }
