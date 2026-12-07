@@ -1,48 +1,46 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Exoplanet extremes and first-person hypothetical survival scenarios ('What If You Fell Into...') massively outperform all other categories, regularly achieving 700–1,050 views with high like-to-view ratios (~3.5%). In contrast, abstract psychology facts, repeated memory trivia, and short animal facts under 16 seconds consistently plateau below 100 views with negligible engagement.",
+  "overall_summary": "Analysis of the deduplicated performance data reveals clear audience preference for space, extreme planetary conditions, and 'What If' hypothetical scenarios. Content centered around bizarre cosmic phenomena and extreme planetary environments (e.g., liquid diamond planets, dark planets, extreme weather on other worlds) consistently generates the highest views-per-day and engagement metrics (likes/comments per view). Conversely, standard biological facts and psychological tricks published earlier show lower velocity and engagement. Growth should double down on high-performing space-based 'What If' scenarios with punchy visual hooks.",
   "winning_patterns": [
     {
-      "pattern": "First-Person 'What If You Fell Into...' Extreme Space Scenarios",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) lead channel engagement and watch time.",
-      "action": "Use visceral first-person immersion combining catastrophic physics and extreme cosmic environments, aiming for 20–21 seconds duration."
+      "pattern": "Extreme Planetary & Cosmic 'What If' Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views), 'The Planet Darker Than Coal' (1,032 views), and 'Venus Has a Day Longer Than Its Year' (981 views) outperform standard space facts by a wide margin.",
+      "action": "Produce more hypothetical planetary survival and extreme cosmic physics scenarios using high-contrast visual imagery."
     },
     {
-      "pattern": "Hyper-Visual Extreme Exoplanet Conditions & Counter-Intuitive Physics",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,032 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) drastically beat standard space facts.",
-      "action": "Highlight terrifying, tangible sensory details (e.g., razor-sharp weather, crushing atmospheric pressure, bizarre elemental states)."
+      "pattern": "Bizarre Weather/Physics on Alien Worlds",
+      "evidence": "Titles detailing extreme conditions like 'This Planet Rains Supersonic Rubies!' (725 views) and 'The Planet of Burning Ice' (1,057 views) capture high initial velocity and solid engagement.",
+      "action": "Focus hooks on counter-intuitive physical phenomena happening in outer space, specifically focusing on bizarre weather types."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Brain & Psychology Trivia",
-      "evidence": "Multiple iterations of 'Your Brain Can Create Fake Memories' (5–53 views, 0 likes) and 'Songs Stuck in Your Head' (17–71 views) consistently hit channel lows.",
-      "action": "Pause generic psychology facts unless tied to high-stakes survival psychology or eerie unsolved phenomena."
+      "pattern": "Standard Psychological and Brain Trick Shorts",
+      "evidence": "Older psychology shorts like 'Your Brain Can Create Fake Memories' (5 views) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) show severely decayed performance and low engagement.",
+      "action": "Deprioritize psychological trivia and focus efforts entirely on high-performing space and science mechanics."
     },
     {
-      "pattern": "Under-16s Factoids Without Narrative Tension",
-      "evidence": "Short factual statements under 16 seconds ('Your Brain Is Hiding This', 'Octopuses Have THREE Hearts' at 12s) suffer from weak retention and low algorithmic push.",
-      "action": "Commit to 20–22 second cinematic micro-narratives with multi-stage progression rather than isolated single-fact punchlines."
+      "pattern": "Basic Animal Facts Without Extreme Stakes",
+      "evidence": "Standard animal facts such as 'Octopuses Have THREE Hearts' (low recent velocity compared to space content) show flat engagement after initial distribution.",
+      "action": "Avoid straightforward biological lists unless framed within a cinematic survival or extreme evolutionary context."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "First-person visceral sensory immersion",
-    "concept": "What if you free-fell into WASP-76b, the tidally locked hellscape where vaporized iron condenses into molten iron hurricane rain?",
-    "opening_direction": "Start immediately mid-fall inside a thermal pressure suit descending through an orange-black sky split into eternal day and nightmare night.",
-    "twist_direction": "Reveal that before the 4,000°F atmospheric heat vaporizes your hull, the supersonic winds blast liquid iron straight through you at 10,000 miles per hour.",
+    "category": "Space & Science",
+    "hook_style": "Hypothetical Survival Scenario",
+    "concept": "What If You Fell Into a Superfluid Helium Ocean?",
+    "opening_direction": "Start with a direct, mind-bending visual question about sinking through an ocean that defies gravity and climbs up the walls.",
+    "twist_direction": "Reveal that the liquid has zero viscosity, meaning you would slip right through solid matter and never actually feel wet.",
     "duration_seconds": 21,
-    "posting_window": "12:00 - 13:30 UTC",
-    "reason": "Leverages the proven high-converting 'What If You Fell Into' framework and extreme planetary weather while covering a fresh exoplanet (WASP-76b's dual-hemisphere iron storm) distinct from previously covered diamond/ice/coal planets.",
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Capitalizes on the proven high performance of 'What If' planetary and extreme physics scenarios which drive the highest view counts and comment ratios in the dataset.",
     "fresh_topic_constraints": [
-      "Do not reuse Gliese 436b (Burning Ice)",
-      "Do not reuse 55 Cancri e (Diamond Planet)",
-      "Do not reuse TrES-2b (Darkest Planet)",
-      "Do not repeat the phrase 'older than your feet'"
+      "Must not use diamonds, glass rain, iron rain, or dark planets.",
+      "Must explore superfluid quantum mechanics rather than standard planetary geology."
     ]
   },
-  "experiment": "Test shifting from exoplanet what-ifs to cinematic animal survival micro-stories framed around extreme physiological adaptations (e.g., deep-sea hydrothermal vent creatures) to build category diversity while retaining the high-stakes survival hook structure.",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-06T23:32:41.438325+00:00"
+  "experiment": "Test a 21-second superfluid space physics scenario against standard rocky planet facts to see if quantum bizarre-physics hooks drive higher retention than extreme weather hooks.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-07T04:26:28.775319+00:00"
 }
