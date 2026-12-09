@@ -1,21 +1,47 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "After deduplicating 47 unique uploads, a clear divergence emerges: hypothetical first-person survival scenarios ('What If You Fell Into...') and extreme planetary anomaly hooks dominate both total volume and engagement velocity (reaching 800-1,050+ views with 3.5%+ like rates). Conversely, repeated psychology factoids ('fake memories', 'songs stuck in head') and generic space trivia ('silent space', 'cloud tastes like raspberries') severely underperform, frequently stagnating under 100 views.",
+  "winning_patterns": [
+    {
+      "pattern": "First-Person Hazard Scenarios ('What If You Fell Into...')",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) dramatically outperform third-person factual statements.",
+      "action": "Frame extreme astronomical and physical environments as visceral POV survival scenarios with sensory stakes."
+    },
+    {
+      "pattern": "High-Contrast Planetary Superlatives & Sensorial Extremes",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) generated the highest organic traction among recent uploads.",
+      "action": "Target planets or celestial objects featuring sharp physical contradictions (e.g., solid vapor, magnetic shredding, perpetual storms) using definitive contrast hooks."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Repetitive Static Psychology & Brain Factoids",
+      "evidence": "Multiple re-uploads of 'Your Brain Can Create Fake Memories' flatlined at 5, 10, and 53 views; 'Songs Stuck in Your Head' lingered at 17-71 views with zero comments.",
+      "action": "Cease low-stakes cognitive trivia; pivot psychological concepts into dark psychological mysteries or extreme survival psychology."
+    },
+    {
+      "pattern": "Passive Abstract Science Trivia",
+      "evidence": "'Why Space Is Completely Silent' repeatedly stalled (34 to 220 views), and 'Star Colder Than Ice' gained only 83 views.",
+      "action": "Eliminate well-trodden elementary science facts that lack immediate kinetic or sensory threats."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
-    "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "category": "what-if scenarios",
+    "hook_style": "Visceral POV Threat / Impossible Physical Hazard",
+    "concept": "What would happen to the human body within 1,000 miles of a Magnetar (the universe's deadliest magnetic zombie star)?",
+    "opening_direction": "Open with an ultra-close cinematic shot of an astronaut's visor reflecting a pulsating, crackling magnetic core: 'If you drifted within 1,000 miles of a magnetar, you wouldn't be crushed by gravity—your atoms would literally be stretched into needle-thin fibers.'",
+    "twist_direction": "Reveal that before the radiation touches you, your bio-electric nervous system would short-circuit, causing all nerve impulses to vanish instantly while blood iron is ripped on a subatomic level.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 PM - 02:00 PM UTC",
+    "reason": "Leverages the proven high-converting 'What If POV' framework on a terrifying, untouched astronomical entity (SGR 1806-20/Magnetars) avoiding the saturated diamond/ice/burning exoplanet catalog.",
+    "fresh_topic_constraints": [
+      "Do NOT use TrES-2b, 55 Cancri e, Gliese 436b, J1407b, or HD 189733b",
+      "Do NOT mention diamond rain, molten glass, or burning ice",
+      "Do NOT reuse shark, octopus, or false-memory tropes"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-08T16:58:14.977226+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-08T16:58:14.977253+00:00"
+  "experiment": "Test whether introducing extreme bio-physical consequences (atomic spaghettification via magnetic force) inside a cosmic 'What If' hook yields higher comment debate rates (>0.5% comment-to-view ratio) compared to passive planetary description videos.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-09T02:50:32.336040+00:00"
 }
