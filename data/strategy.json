@@ -1,21 +1,47 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Analysis of 47 deduplicated videos reveals that extreme exoplanet physics and first-person 'What If You Fell Into...' immersive scenarios dominate channel reach and engagement (averaging 800-1,000+ views and 2-4% like-to-view ratios). Conversely, generic psychology/neuroscience shorts ('Fake Memories', 'Earworms') and duplicated static facts ('Space is silent', 'Octopus hearts') consistently stagnate under 100 views.",
+  "winning_patterns": [
+    {
+      "pattern": "First-Person 'What If You Fell Into...' Extreme Planetary Scenarios",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) outperform channel baseline by 400%+.",
+      "action": "Double down on second-person visceral exploration hooks ('What happens to your body if...') exploring terrifying cosmological environments."
+    },
+    {
+      "pattern": "Extreme Tangible Sensory Contrast in Cosmic Phenomena",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) drive high retention and engagement.",
+      "action": "Pair bizarre astrophysical entities with visceral physical sensations (crushing pressure, absolute darkness, razor-sharp precipitation)."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Neuroscience & Generic Psychology Trivia",
+      "evidence": "'Your Brain Can Create Fake Memories' achieved only 5 to 53 views across multiple uploads; song earworm videos plateaued at 17-71 views.",
+      "action": "Pause standard cognitive psychology trivia unless reframed as high-stakes physiological survival or dark human mysteries."
+    },
+    {
+      "pattern": "Direct Reposting / Repetitive Concept Re-runs",
+      "evidence": "Duplicate concepts ('Why Space Is Completely Silent' tested 3 times: 34, 87, 220 views; 'Your Brain Can Create Fake Memories' tested 3 times: 5, 10, 53 views) show flatlining algorithmic push.",
+      "action": "Enforce strict fresh-entity constraints; explore unvisited phenomena rather than recycling low-performing hooks."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
-    "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "category": "what-if scenarios",
+    "hook_style": "Visceral High-Stakes Immersion",
+    "concept": "What If You Got Within 1,000 Miles of a Magnetar?",
+    "opening_direction": "Instant hook: 'If you drifted within 1,000 miles of a magnetar, you wouldn't get crushed—your atoms would literally dissolve.' Show a cinematic POV drifting toward a pulsating hyper-dense stellar core.",
+    "twist_direction": "Reveal that before physical contact occurs, the magnetic field is so violently intense that it stretches every electron and cell in your body into needle-thin cylinders, erasing your bio-chemistry silently.",
+    "duration_seconds": 21,
+    "posting_window": "12:30 - 13:30 UTC",
+    "reason": "Leverages the proven 'What If / hostile cosmic survival' architecture with an extreme celestial phenomenon never covered on the channel, avoiding overused diamond/ice exoplanets.",
+    "fresh_topic_constraints": [
+      "Do not reuse TrES-2b, 55 Cancri e, Gliese 436b, or diamond/burning ice tropes",
+      "Must focus on the Magnetar's magnetic dissolution of matter",
+      "Keep pacing crisp under 22 seconds to maximize Short completion rate"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-09T17:07:10.013053+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-09T17:07:10.013076+00:00"
+  "experiment": "Test whether lethal celestial physics framed around extreme human bodily impact ('dissolving atomic bonds') generates higher comment debate and share velocity than inanimate exoplanet climate facts.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-10T07:02:03.649668+00:00"
 }
