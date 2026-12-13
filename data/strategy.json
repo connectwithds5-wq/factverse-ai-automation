@@ -1,47 +1,52 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "After deduplicating 47 distinct Shorts, space and planetary 'What If' scenarios dominate channel engagement and reach. Extreme exoplanet concepts paired with first-person experiential hooks ('What If You Fell Into...') consistently break 800-1,000+ views and drive the highest like-to-view ratios and comment activity. Conversely, repetitive brain/psychology facts and verbatim duplicate uploads suffer from extreme viewer fatigue and negligible engagement (<100 views, 0-1 likes).",
+  "overall_summary": "Analysis of 47 unique Shorts reveals an overwhelming viewer preference for extreme exoplanet physics and first-person immersive 'What If' scenarios. Videos utilizing the 'What If You Fell Into [Extreme Planet]' framing consistently crossed 800-1,000+ views with high engagement (likes >30, comments present). Conversely, human psychology/brain trivia ('fake memories', 'songs stuck in head') and repetitive re-uploads consistently underperformed (<100 views, near-zero engagement). Videos paced at 19-21 seconds significantly outperformed 12-16 second videos.",
   "winning_patterns": [
     {
-      "pattern": "First-Person Survival / 'What If You Fell Into...' Extreme Planetary Environments",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments), 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes), and 'What If You Fell Into the Darkest Planet?' (832 views, 16 likes) outperform the channel median by over 400%.",
-      "action": "Standardize the experiential 'What If You Fell Into...' scenario framework for extreme celestial bodies, pairing high-contrast visual hazards with kinetic pacing."
+      "pattern": "First-Person 'What If You Fell Into...' Extreme Space Hooks",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Darkest Planet?' (832 views, 16 likes), and 'What If You Fell Into the Planet of Burning Ice?' (974 views) dominate channel performance.",
+      "action": "Maintain the experiential 'What If' survival/exploration framing when introducing extreme planetary or cosmic environments."
     },
     {
-      "pattern": "Bizarre Sensory Contrast in Cosmic Phenomena",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) significantly outperform passive space trivia like 'The Star Colder Than Ice' (83 views).",
-      "action": "Highlight tactile, sensory extremes (lethal temperatures, razor weather, exotic material states) directly in the opening hook."
+      "pattern": "Extreme Exoplanet Weather & Exotic Materials",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) outperform general nature or psychology topics by 5x-10x.",
+      "action": "Focus on unique, visually striking cosmic anomalies that defy terrestrial physics and feature extreme tactile elements (metal, gems, intense reflection, crushing forces)."
+    },
+    {
+      "pattern": "Optimal Retention Duration of 19–21 Seconds",
+      "evidence": "All videos breaking 700+ views had runtimes between 19 and 21 seconds, while ultra-short 12–15 second clips averaged under 150 views.",
+      "action": "Script Shorts strictly between 19 and 21 seconds to allow proper setup, tension build, and twist payoff without viewer drop-off."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Brain & Cognitive Trivia / Repeated Re-uploads",
-      "evidence": "'Your Brain Can Create Fake Memories' was posted multiple times with views stalling between 5 and 53 views, earning 0 likes. 'Your Brain Is Hiding This From You' gained only 38 views.",
-      "action": "Halt generic psychology and memory trivia Shorts; eliminate verbatim title/concept recycling across identical assets."
+      "pattern": "Generic Brain and Psychology Micro-Facts",
+      "evidence": "'Your Brain Can Create Fake Memories' flatlined across multiple attempts (5, 10, 53 views), as did 'Your Brain Is Hiding This From You' (38 views) and 'Songs Stuck In Your Head' (17 views).",
+      "action": "Pause standard cognitive psychology fact shorts until a stronger story-driven or visual micro-mystery angle is developed."
     },
     {
-      "pattern": "Passive One-Sentence Animal Facts",
-      "evidence": "Repeated uploads of 'Octopuses Have THREE Hearts' yielded flat performance (118 to 363 views, 0 to 19 likes) compared to high-concept narrative Shorts.",
-      "action": "Avoid isolated animal factoids unless framed within high-stakes cinematic survival storytelling."
+      "pattern": "Near-Duplicate Re-uploading of Unaltered Concepts",
+      "evidence": "Repeatedly publishing 'Why Space Is Completely Silent' (34, 87, 220 views) and 'Octopuses Have THREE Hearts' (118, 183, 363 views) yielded diminishing returns.",
+      "action": "Enforce strict uniqueness: never re-upload identical concepts without completely transforming the visual hook and narrative premise."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "First-person physical peril / High-stakes scenario",
-    "concept": "What If You Fell Onto KELT-9b, the Planet Hotter Than Most Stars?",
-    "opening_direction": "Instant immersive hook: 'What if you fell onto a planet so terrifyingly hot that its atmosphere literally vaporizes iron and rips molecules to shreds?'",
-    "twist_direction": "Reveal that despite being a planet, your descent would be hotter than the surface of our Sun, causing the dayside atmosphere to bleed into space like a comet's tail before you ever reach solid ground.",
+    "category": "space",
+    "hook_style": "What If / Immersive Second-Person Survival",
+    "concept": "What would happen to your body if you dropped onto LTT 9779 b, the ultra-hot Neptune wrapped in glowing metallic clouds of vaporized titanium that turns the entire planet into a cosmic mirror.",
+    "opening_direction": "High-contrast visual of a blinding, silver celestial sphere reflecting an entire star: 'What if you fell onto the universe's giant mirror planet?'",
+    "twist_direction": "Reveal that the reflective surface isn't polished glass or ice, but clouds of boiling liquid titanium raining molten metal at 3,000°F before your spacecraft can even touch down.",
     "duration_seconds": 21,
-    "posting_window": "12:00 PM - 01:30 PM UTC",
-    "reason": "Aligns directly with the proven 1,000+ view 'What If You Fell Into...' exoplanet format while introducing an unvisited celestial anomaly (KELT-9b) featuring extreme thermal physics.",
+    "posting_window": "12:00 PM - 1:30 PM UTC",
+    "reason": "Capitalizes on the channel's top-performing formula ('What If You Fell Into...' + exotic exoplanet), adheres to the winning 21-second duration, and introduces a completely fresh celestial body (LTT 9779 b) never previously covered on the channel.",
     "fresh_topic_constraints": [
-      "Do not reference TrES-2b, Gliese 436b (burning ice), 55 Cancri e (diamond planet), or WASP-76b (iron rain).",
-      "Do not use generic brain/memory facts or octopus heart trivia.",
-      "Maintain 19-21 second duration to preserve the pacing of the channel's top tier retention."
+      "Must feature LTT 9779 b (the titanium mirror exoplanet), not TrES-2b, 55 Cancri e, WASP-76b, Gliese 436b, or J1407b",
+      "Must maintain experiential survival narrative",
+      "Strictly 21 seconds pacing"
     ]
   },
-  "experiment": "Test opening with immediate visceral physical sensation ('The moment you enter KELT-9b's orbit, your heat shield turns into vapor') versus the standard question hook ('What if you fell into...?') to test whether immediate immersion improves 3-second retention.",
+  "experiment": "Test whether framing exoplanet exploration as a visual survival journey (focusing on titanium rain and blinding reflection) drives higher comment rates (>5 comments) by ending with an open question asking viewers how many seconds they think an astronaut suit could last.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-13T00:20:38.949517+00:00"
+  "generated_at": "2026-12-13T13:41:07.967103+00:00"
 }
