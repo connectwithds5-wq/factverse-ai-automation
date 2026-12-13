@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a clear divergence in audience retention and reach: extreme exoplanet mysteries combined with first-person 'What If You Fell Into...' immersive scenario hooks drive FACTVERSE's top-tier performance (averaging 800-1,050+ views and 20-38 likes). Conversely, recycled short psychology trivia (e.g., fake memories, earworms) and duplicated animal factoids consistently flatline below 60 views with near-zero engagement. Optimizing around 19-21 second immersive what-if physical survival narratives on extreme cosmic phenomena yields maximum velocity.",
+  "overall_summary": "After deduplicating 47 distinct Shorts, space and planetary 'What If' scenarios dominate channel engagement and reach. Extreme exoplanet concepts paired with first-person experiential hooks ('What If You Fell Into...') consistently break 800-1,000+ views and drive the highest like-to-view ratios and comment activity. Conversely, repetitive brain/psychology facts and verbatim duplicate uploads suffer from extreme viewer fatigue and negligible engagement (<100 views, 0-1 likes).",
   "winning_patterns": [
     {
-      "pattern": "First-Person 'What If You Fell Into...' Extreme Planetary Immersion",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes), and 'What If You Fell Into the Darkest Planet?' (832 views, 16 likes) represent the channel's highest view counts and like ratios.",
-      "action": "Adopt the visceral, second-person survival framing ('What happens if you drop into...') exploring extreme physics environments with sensory stakes."
+      "pattern": "First-Person Survival / 'What If You Fell Into...' Extreme Planetary Environments",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments), 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes), and 'What If You Fell Into the Darkest Planet?' (832 views, 16 likes) outperform the channel median by over 400%.",
+      "action": "Standardize the experiential 'What If You Fell Into...' scenario framework for extreme celestial bodies, pairing high-contrast visual hazards with kinetic pacing."
     },
     {
-      "pattern": "Bizarre Astronomical Extremes with Vivid Sensory Anchors",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) dramatically outperformed abstract facts like 'This Star Is Older Than the Universe' (11 views).",
-      "action": "Pair exotic astronomical phenomena with concrete tactile anchors (e.g., razor storms, crushing pressure, molten surfaces) rather than abstract cosmic dates."
+      "pattern": "Bizarre Sensory Contrast in Cosmic Phenomena",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) significantly outperform passive space trivia like 'The Star Colder Than Ice' (83 views).",
+      "action": "Highlight tactile, sensory extremes (lethal temperatures, razor weather, exotic material states) directly in the opening hook."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Repetitive Psychology Micro-Facts & Duplicated Uploads",
-      "evidence": "Multiple uploads of 'Your Brain Can Create Fake Memories' achieved only 5, 10, and 53 views with 0 likes and 0 comments; 'The Real Reason Songs Get Stuck In Your Head' produced only 17 views.",
-      "action": "Cease low-effort re-uploads and pivot psychology content into dramatic micro-narratives or active psychological experiments rather than static trivia."
+      "pattern": "Generic Brain & Cognitive Trivia / Repeated Re-uploads",
+      "evidence": "'Your Brain Can Create Fake Memories' was posted multiple times with views stalling between 5 and 53 views, earning 0 likes. 'Your Brain Is Hiding This From You' gained only 38 views.",
+      "action": "Halt generic psychology and memory trivia Shorts; eliminate verbatim title/concept recycling across identical assets."
     },
     {
-      "pattern": "Generic Biology Factoids Under 16 Seconds",
-      "evidence": "12-16s snippets such as 'The Only Animal That Can Live Forever' (69 views) and repeated octopus uploads underperformed the 19-21s structured survival/mystery formats.",
-      "action": "Avoid sub-16s shallow trivia cards; maintain 18-21s runtime to allow a hook-escalation-climax storytelling arc."
+      "pattern": "Passive One-Sentence Animal Facts",
+      "evidence": "Repeated uploads of 'Octopuses Have THREE Hearts' yielded flat performance (118 to 363 views, 0 to 19 likes) compared to high-concept narrative Shorts.",
+      "action": "Avoid isolated animal factoids unless framed within high-stakes cinematic survival storytelling."
     }
   ],
   "next_video": {
     "category": "what-if scenarios",
-    "hook_style": "Visceral first-person survival dilemma",
-    "concept": "What If You Stepped Onto a Magnetar?",
-    "opening_direction": "Visual macro-shot of a human spacesuit boot hovering millimeters above a crackling, ultra-dense neutron crust while alarms flare.",
-    "twist_direction": "Reveal that you would never even touch the ground: from 1,000 kilometers away, the magnetic field instantly dissolves your atoms into pencil-thin needles.",
+    "hook_style": "First-person physical peril / High-stakes scenario",
+    "concept": "What If You Fell Onto KELT-9b, the Planet Hotter Than Most Stars?",
+    "opening_direction": "Instant immersive hook: 'What if you fell onto a planet so terrifyingly hot that its atmosphere literally vaporizes iron and rips molecules to shreds?'",
+    "twist_direction": "Reveal that despite being a planet, your descent would be hotter than the surface of our Sun, causing the dayside atmosphere to bleed into space like a comet's tail before you ever reach solid ground.",
     "duration_seconds": 21,
-    "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Capitalizes on the proven 'What If You Fell/Stepped Into' high-engagement mechanic while branching into a fresh cosmic entity (Magnetars/SGR 1806-20) not yet featured in the channel's library.",
+    "posting_window": "12:00 PM - 01:30 PM UTC",
+    "reason": "Aligns directly with the proven 1,000+ view 'What If You Fell Into...' exoplanet format while introducing an unvisited celestial anomaly (KELT-9b) featuring extreme thermal physics.",
     "fresh_topic_constraints": [
-      "Do not reuse TrES-2b, 55 Cancri e, Gliese 436 b, WASP-76b, or Kepler-13Ab",
-      "Do not reuse diamond rain, molten glass, or burning ice tropes",
-      "Keep facts scientifically grounded regarding magnetar radiation and atomic distortion"
+      "Do not reference TrES-2b, Gliese 436b (burning ice), 55 Cancri e (diamond planet), or WASP-76b (iron rain).",
+      "Do not use generic brain/memory facts or octopus heart trivia.",
+      "Maintain 19-21 second duration to preserve the pacing of the channel's top tier retention."
     ]
   },
-  "experiment": "Test whether introducing a high-stakes magnetic horror countdown ('At 1,000 miles... At 100 miles... Surface contact') lifts the comments-per-view ratio above the current baseline of 0.2%.",
+  "experiment": "Test opening with immediate visceral physical sensation ('The moment you enter KELT-9b's orbit, your heat shield turns into vapor') versus the standard question hook ('What if you fell into...?') to test whether immediate immersion improves 3-second retention.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-12T08:19:33.054250+00:00"
+  "generated_at": "2026-12-13T00:20:38.949517+00:00"
 }
