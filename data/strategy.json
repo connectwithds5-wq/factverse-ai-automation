@@ -1,52 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 unique Shorts reveals an overwhelming viewer preference for extreme exoplanet physics and first-person immersive 'What If' scenarios. Videos utilizing the 'What If You Fell Into [Extreme Planet]' framing consistently crossed 800-1,000+ views with high engagement (likes >30, comments present). Conversely, human psychology/brain trivia ('fake memories', 'songs stuck in head') and repetitive re-uploads consistently underperformed (<100 views, near-zero engagement). Videos paced at 19-21 seconds significantly outperformed 12-16 second videos.",
+  "overall_summary": "Deduplication reveals 47 unique Shorts. Extreme cosmic phenomena paired with immersive first-person hypothetical hooks ('What If You Fell Into...') massively outperform all other categories, averaging 800-1,050+ views and 20-38 likes per video (up to 3.7% like rate). In contrast, generic psychology and brain facts ('Your Brain Can Create Fake Memories', 'Songs Stuck In Your Head') consistently stall below 80 views with near-zero engagement. Reposting identical titles also caused sharp diminishing returns.",
   "winning_patterns": [
     {
-      "pattern": "First-Person 'What If You Fell Into...' Extreme Space Hooks",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Darkest Planet?' (832 views, 16 likes), and 'What If You Fell Into the Planet of Burning Ice?' (974 views) dominate channel performance.",
-      "action": "Maintain the experiential 'What If' survival/exploration framing when introducing extreme planetary or cosmic environments."
+      "pattern": "First-Person Hazard Scenarios on Hostile Celestial Bodies ('What If You Fell Into...')",
+      "evidence": "Videos using this exact framing reached the channel peak tiers: 'What If You Fell Into a Liquid Diamond Planet' (1,029 views, 38 likes, 2 comments), 'What If You Fell Into the Planet of Burning Ice' (974 views, 18 likes), and 'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes).",
+      "action": "Standardize the experiential 'What If You Fell Into / Landed On...' hook format for bizarre astrophysical environments with visceral sensory descriptions."
     },
     {
-      "pattern": "Extreme Exoplanet Weather & Exotic Materials",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) outperform general nature or psychology topics by 5x-10x.",
-      "action": "Focus on unique, visually striking cosmic anomalies that defy terrestrial physics and feature extreme tactile elements (metal, gems, intense reflection, crushing forces)."
-    },
-    {
-      "pattern": "Optimal Retention Duration of 19–21 Seconds",
-      "evidence": "All videos breaking 700+ views had runtimes between 19 and 21 seconds, while ultra-short 12–15 second clips averaged under 150 views.",
-      "action": "Script Shorts strictly between 19 and 21 seconds to allow proper setup, tension build, and twist payoff without viewer drop-off."
+      "pattern": "21-Second High-Information Cosmic Micro-Stories",
+      "evidence": "21-second Shorts captured 8 of the top 9 highest-viewed spots, maintaining higher like-to-view ratios compared to shorter 12-16s animal/mind clips.",
+      "action": "Structure high-stakes space exploration narratives tightly within the 20-21 second duration window."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Brain and Psychology Micro-Facts",
-      "evidence": "'Your Brain Can Create Fake Memories' flatlined across multiple attempts (5, 10, 53 views), as did 'Your Brain Is Hiding This From You' (38 views) and 'Songs Stuck In Your Head' (17 views).",
-      "action": "Pause standard cognitive psychology fact shorts until a stronger story-driven or visual micro-mystery angle is developed."
+      "pattern": "Abstract Neuroscience and Repetitive Psychology Trivia",
+      "evidence": "'Your Brain Can Create Fake Memories' flatlined across 3 duplicate uploads (5, 10, and 53 views; 0 likes). 'Your Brain Is Hiding This From You' got 38 views, and earworm songs got 17 views.",
+      "action": "Cease low-stakes abstract memory/brain trivia unless embedded into an urgent survival or horror micro-drama."
     },
     {
-      "pattern": "Near-Duplicate Re-uploading of Unaltered Concepts",
-      "evidence": "Repeatedly publishing 'Why Space Is Completely Silent' (34, 87, 220 views) and 'Octopuses Have THREE Hearts' (118, 183, 363 views) yielded diminishing returns.",
-      "action": "Enforce strict uniqueness: never re-upload identical concepts without completely transforming the visual hook and narrative premise."
+      "pattern": "Exact Video Re-uploading Without Creative Iteration",
+      "evidence": "'Octopuses Have THREE Hearts' was posted three separate times (118, 183, 363 views) and 'Why Space Is Completely Silent' three times (34, 87, 220 views), cluttering the catalog with redundant metadata.",
+      "action": "Enforce strict fresh-topic gates; never re-upload verbatim scripts or identical premise hooks."
     }
   ],
   "next_video": {
-    "category": "space",
-    "hook_style": "What If / Immersive Second-Person Survival",
-    "concept": "What would happen to your body if you dropped onto LTT 9779 b, the ultra-hot Neptune wrapped in glowing metallic clouds of vaporized titanium that turns the entire planet into a cosmic mirror.",
-    "opening_direction": "High-contrast visual of a blinding, silver celestial sphere reflecting an entire star: 'What if you fell onto the universe's giant mirror planet?'",
-    "twist_direction": "Reveal that the reflective surface isn't polished glass or ice, but clouds of boiling liquid titanium raining molten metal at 3,000°F before your spacecraft can even touch down.",
+    "category": "what-if scenarios",
+    "hook_style": "Second-person visceral survival plunge",
+    "concept": "What If You Fell Into Jupiter's Liquid Metallic Hydrogen Ocean?",
+    "opening_direction": "Immediate POV drop through crushing ammonia storms straight into a glowing, supercritical ocean of liquid metal where electricity runs wild.",
+    "twist_direction": "Reveal that the extreme pressure turns hydrogen into a shiny liquid mirror metal that conducts electricity like copper and would crush a submarine instantly.",
     "duration_seconds": 21,
-    "posting_window": "12:00 PM - 1:30 PM UTC",
-    "reason": "Capitalizes on the channel's top-performing formula ('What If You Fell Into...' + exotic exoplanet), adheres to the winning 21-second duration, and introduces a completely fresh celestial body (LTT 9779 b) never previously covered on the channel.",
+    "posting_window": "12:00 PM - 01:00 PM UTC",
+    "reason": "Leverages the proven 'What If You Fell Into...' high-retention mechanic on a familiar yet terrifying planetary anomaly never before covered on the channel.",
     "fresh_topic_constraints": [
-      "Must feature LTT 9779 b (the titanium mirror exoplanet), not TrES-2b, 55 Cancri e, WASP-76b, Gliese 436b, or J1407b",
-      "Must maintain experiential survival narrative",
-      "Strictly 21 seconds pacing"
+      "Do NOT reuse TrES-2b, Gliese 436b, 55 Cancri e, diamond rain, supersonic rubies, or molten iron exoplanets",
+      "Focus strictly on Jupiter's deep interior metallic hydrogen ocean",
+      "Ensure exact duration is 21 seconds to align with peak-performing video specs"
     ]
   },
-  "experiment": "Test whether framing exoplanet exploration as a visual survival journey (focusing on titanium rain and blinding reflection) drives higher comment rates (>5 comments) by ending with an open question asking viewers how many seconds they think an astronaut suit could last.",
+  "experiment": "Test whether framing Jupiter's liquid metallic interior as a direct descent survival scenario achieves the channel's first >1,200 view milestone with over 40 likes.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-13T13:41:07.967103+00:00"
+  "generated_at": "2026-12-14T05:11:16.797170+00:00"
 }
