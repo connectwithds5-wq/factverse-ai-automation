@@ -1,48 +1,21 @@
 {
   "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts shows clear divergence between content pillars. Extreme space phenomena and first-person 'What If You Fell Into...' immersive scenarios heavily dominate channel reach and engagement, consistently generating 800 to 1,000+ views and 20-38 likes (led by 'Liquid Diamond Planet', 'Burning Ice', and 'TrES-2b'). In contrast, psychology and brain trivia ('fake memories', 'earworms', 'brain tricks') collapse completely, averaging under 70 views with near-zero engagement. Repeatedly reposting near-identical videos (e.g., Octopus hearts, space silence, fake memories) yields steep diminishing returns. To scale, FACTVERSE must double down on high-stakes, first-person what-if survival scenarios and extreme celestial anomalies with fresh, unexplored subjects.",
-  "winning_patterns": [
-    {
-      "pattern": "First-Person 'What If You Fell Into...' Hook Structure",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Darkest Planet?' (832 views, 16 likes) outperformed standard informational formats by up to 10x.",
-      "action": "Frame extreme science and mystery topics as second-person immersive survival simulations ('What happens to your body if you step foot on...')."
-    },
-    {
-      "pattern": "Extreme Exoplanet & Cosmic Paradox Facts",
-      "evidence": "Titles featuring paradoxical celestial physics ('The Planet of Burning Ice' - 1,057 views; 'Venus Has a Day Longer Than Its Year' - 981 views; 'Planet Darker Than Coal' - 1,035 views) drive the highest organic views on the channel.",
-      "action": "Focus subject selection on counter-intuitive, terrifying cosmic environments with high visual contrast for CGI/motion graphics."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Generic Psychology & Cognitive Trivia",
-      "evidence": "'Your Brain Can Create Fake Memories' (5 and 10 views), 'Your Brain Is Hiding This From You' (38 views), and 'The Real Reason Songs Get Stuck In Your Head' (17 views) are the channel's worst performers.",
-      "action": "Shelve abstract neurology/psychology listicle concepts until baseline viewership grows; pivot curiosity hooks toward high-stakes visceral mysteries."
-    },
-    {
-      "pattern": "Cannibalistic Reposting of Identical Concepts",
-      "evidence": "Re-uploading 'Why Space Is Completely Silent' (220 vs 87 vs 34 views) and 'Octopuses Have THREE Hearts' (183 vs 118 views) saw viewer fatigue and declining traction.",
-      "action": "Enforce strict deduplication; always introduce a new entity, entity name, or unprecedented paradox rather than recycling titles."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "Second-person visceral survival hook with immediate existential jeopardy",
-    "concept": "What happens if an astronaut falls into GJ 1214 b, an ocean planet hundreds of miles deep with no surface to land on, where boiling water is compressed into solid exotic ice.",
-    "opening_direction": "Close-up cinematic shot of a spacesuit visor reflecting endless boiling cyan mist, opening line: 'If you fell into GJ 1214 b, you wouldn't drown... you’d be crushed by boiling ice.'",
-    "twist_direction": "Reveal that miles beneath the superheated ocean, atmospheric pressure is so extreme that water defies the laws of room-temperature physics and turns into Hot Ice VII, sealing you in an underwater prison.",
-    "duration_seconds": 21,
-    "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Leverages the proven >1,000-view 'What If You Fell Into' formula while introducing a brand new, visually stunning water-world entity that has never been covered on the channel.",
-    "fresh_topic_constraints": [
-      "Do not cover burning ice Gliese 436b (already covered)",
-      "Do not cover diamond planets or 55 Cancri e (already covered)",
-      "Do not cover TrES-2b or molten iron/glass rain (already covered)",
-      "Must focus specifically on the endless ocean planet GJ 1214 b and Hot Ice VII"
-    ]
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
+    "duration_seconds": 15,
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test whether framing a celestial what-if scenario as a visceral physiological survival timeline ('0 seconds: your suit boils; 30 seconds: the pressure turns water solid') lifts completion rate above the current 21-second average.",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-14T23:03:45.351962+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-15T16:53:43.974873+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-15T16:53:43.974894+00:00"
 }
