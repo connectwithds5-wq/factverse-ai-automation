@@ -1,21 +1,47 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Analysis of 47 deduplicated Shorts indicates extreme exoplanet anomalies and first-person 'What If You Fell Into...' scenario hooks drive the channel's highest view counts (700-1,050+ views) and strongest engagement (likes-to-views ratio >3.5%). In contrast, repeated psychology micro-facts (fake memories, earworms) and low-stakes biological trivia (octopus hearts, silent space) consistently stall under 100 views.",
+  "winning_patterns": [
+    {
+      "pattern": "First-Person Survival / 'What If You Fell Into...' Extreme Space Hooks",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' gained 1,029 views and 38 likes; 'What If You Fell Into the Planet of Burning Ice?' reached 974 views; 'What If You Fell Into the Darkest Planet?' reached 832 views.",
+      "action": "Use visceral second-person point-of-view hooks plunging the viewer directly into extreme cosmic or planetary environments."
+    },
+    {
+      "pattern": "High-Value / Bizarre Cosmic Superlatives",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) sharply outperform standard factual statements.",
+      "action": "Focus hooks on tangible, mind-bending superlatives (extreme heat, vaporized metals, lethal magnetic fields, gemstone weather)."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Passive Psychology & Brain Function Facts",
+      "evidence": "Multiple iterations of 'Your Brain Can Create Fake Memories' achieved only 5-53 views; 'The Real Reason Songs Get Stuck In Your Head' achieved 17 views.",
+      "action": "Pause generic psychology trivia unless reframed as high-stakes cognitive survival or dark psychological anomalies."
+    },
+    {
+      "pattern": "Repeated Uploads of Basic Fact Reposts",
+      "evidence": "Republishing identical concepts ('Why Space Is Completely Silent' and 'Octopuses Have THREE Hearts') saw steep drop-offs in traction and 0 comments.",
+      "action": "Eliminate direct re-uploads of overdone elementary trivia; mandate 100% novel phenomena in every script."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
-    "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "category": "what-if scenarios",
+    "hook_style": "Visceral Second-Person Danger Hook",
+    "concept": "What happens to the human body when approaching a Magnetar (the deadliest magnetic field in the universe)",
+    "opening_direction": "Instant macro shot of a compass needle spinning frantically until it snaps, opening with: 'If you got within 600 miles of this dead star, your body would dissolve into pure atomic mist.'",
+    "twist_direction": "Reveal that the magnetic field is so violent that atomic electron clouds distort into thin needles, breaking down DNA bonds and cellular chemistry before you even make physical contact.",
+    "duration_seconds": 21,
+    "posting_window": "12:30 - 13:30 UTC",
+    "reason": "Leverages the proven 'What If / Fatal Cosmic Encounter' formula that generated FACTVERSE's top-performing Shorts, but introduces a completely fresh entity (Magnetar / SGR 1806-20) instead of recycling exoplanet rain or diamond worlds.",
+    "fresh_topic_constraints": [
+      "Must not mention diamond rain, burning ice, TrES-2b, J1407b, or glass rain",
+      "Must keep duration between 19 and 21 seconds for optimal retention",
+      "Must focus on physical physiological destruction caused by extreme cosmic physics"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-15T16:53:43.974873+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-15T16:53:43.974894+00:00"
+  "experiment": "Test whether introducing a high-stakes stellar corpse threat (Magnetar) matches the high conversion rates of exoplanet survival shorts while unlocking higher audience comment debates around physics limits.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-16T08:09:48.416637+00:00"
 }
