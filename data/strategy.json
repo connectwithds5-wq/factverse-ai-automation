@@ -1,47 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance data reveals that space and planetary 'what-if' scenarios, extreme cosmic anomalies, and high-stakes planetary comparison hooks generate the highest engagement velocities and view counts within recent publishing windows (late September to early October 2026). Specifically, hypothetical scenario hooks formatted as 'What If You Fell Into...' combined with extreme planetary anomalies (diamonds, dark matter, extreme weather) outperform standard informational facts by a wide margin in likes-per-view and daily velocity. Conversely, standard psychology and standard animal fact clips from early September show lower velocity.",
-  "winning_patterns": [
-    {
-      "pattern": "Hypothetical Planetary 'What If' Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Planet of Burning Ice?' (8KEl0_pJ_68) garnered over 1,000 and 974 views respectively with significantly higher like counts (up to 38 likes) compared to static facts.",
-      "action": "Double down on hypothetical immersion formats where the viewer is placed directly into an extreme, lethal, or mind-bending environment."
-    },
-    {
-      "pattern": "Extreme Cosmic & Planetary Anomalies",
-      "evidence": "Titles detailing extreme planetary conditions such as Venus having a day longer than its year (A9Qa-RmuOr0 - 981 views) and dark/diamond exoplanets (v1rrcZLdp4U - 1,035 views) rapidly outperform standard space facts.",
-      "action": "Focus future space scripts on lesser-known, bizarre exoplanet weather, physics defying properties, and scale comparisons."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Repetitive Static Animal Facts",
-      "evidence": "Clips focusing on basic animal trivia (e.g., 'Octopuses Have THREE Hearts', multiple iterations) plateau quickly in views and show near-zero comment engagement.",
-      "action": "Deprioritize standalone basic animal facts unless framed inside a high-stakes cinematic survival or extreme evolutionary mystery narrative."
-    },
-    {
-      "pattern": "Low-Engagement Psychology Micro-Tips",
-      "evidence": "Content centered on minor psychological tricks (e.g., songs stuck in your head, fake memories) yielded low view velocities (<100 views) and zero comments.",
-      "action": "Pivot away from simple psychological life-hacks unless tied to deep, unsettling mysteries of human perception."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "Space & Extreme Physics",
-    "hook_style": "High-stakes hypothetical survival question",
-    "concept": "What happens if you fall into the coldest known place in the universe—the Boomerang Nebula, where temperatures drop lower than background cosmic radiation?",
-    "opening_direction": "Start mid-action with the sound of cracking frost and an immediate spatial drop into absolute sub-zero void.",
-    "twist_direction": "Reveal that the nebula is actually colder than the natural expansion of the universe should allow, defying thermodynamic expectations.",
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
     "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high-performing 'What If' and extreme temperature/planetary anomaly patterns identified in recent top-performing data.",
-    "fresh_topic_constraints": [
-      "Must not use previously covered planets (Venus, TrES-2b, Diamond planets)",
-      "Must not reuse 'What If Space Is Silent' or 'Head vs Feet'",
-      "Must feature a brand new cosmic entity: The Boomerang Nebula"
-    ]
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test a 15-second hyper-paced 'What If' space scenario featuring an unseen, extreme cosmic phenomenon with zero introductory fluff, measuring 7-day views-per-day against our baseline exoplanet content.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-17T07:29:07.953475+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-17T14:32:14.846985+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-17T14:32:14.847008+00:00"
 }
