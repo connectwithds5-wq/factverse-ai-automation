@@ -1,46 +1,46 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 unique shorts reveals a stark performance divide: first-person hypothetical space journeys ('What If You Fell Into...') and extreme cosmic anomaly facts consistently generate top-tier reach (700–1,050+ views, 20–38 likes). Conversely, psychology and neuroscience tropes ('Fake Memories', 'Song Stuck In Head') and repeated animal trivia ('Octopuses Have THREE Hearts') consistently fail under 100 views with negligible engagement.",
+  "overall_summary": "Analysis of 47 deduplicated videos reveals a clear performance divide: high-stakes first-person hypotheticals ('What If You Fell Into...') combined with extreme cosmic environments generate channel-leading views (800-1,000+ views) and high like ratios (3.5%-3.8%). In contrast, passive psychology facts ('Your Brain Can Create Fake Memories', earworms) and repetitive re-uploads consistently bottom out with fewer than 50 views and zero engagement.",
   "winning_patterns": [
     {
-      "pattern": "Second-Person 'What If You Fell Into...' Survival Scenarios",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) deliver channel-high view counts and engagement ratios.",
-      "action": "Use visceral, second-person exploratory hooks placing the viewer inside extreme astronomical or planetary environments."
+      "pattern": "First-Person Hazard 'What If You Fell Into...' Hooks",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Darkest Planet?' (832 views, 16 likes), and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) dramatically outperform third-person descriptive videos.",
+      "action": "Frame extreme astronomical and planetary extremes as immersive, immediate first-person survival scenarios."
     },
     {
-      "pattern": "Extreme Visually Intelligible Astronomical Oddities",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) show strong audience retention and high like velocity.",
-      "action": "Select bizarre celestial bodies with immediate, sensory-driven physical contradictions (hyper-dense, light-absorbing, ultra-magnetic)."
+      "pattern": "Extreme Physical Contrast & Tangible Planetary Terrors",
+      "evidence": "'The Planet Darker Than Coal' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) drive top-quartile retention and engagement compared to generic space concepts.",
+      "action": "Highlight sensory and lethal physical extremes (crushing pressures, razor-sharp weather, exotic matter destruction) within the first 2 seconds."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Psychology and Cognitive Tricks",
-      "evidence": "'Your Brain Can Create Fake Memories' (multiple uploads at 5–53 views, 0 likes) and 'Your Brain Is Hiding This From You' (38 views, 0 likes) completely stall.",
-      "action": "Halt generic pop-psychology and neuro-myth shorts until a high-stakes narrative or mystery angle is developed."
+      "pattern": "Generic Psychology & Repetitive Brain Facts",
+      "evidence": "Repeated uploads of 'Your Brain Can Create Fake Memories' generated merely 5, 10, and 53 views with 0 likes. 'Your Brain Is Hiding This From You' logged 38 views.",
+      "action": "Retire low-stakes cognitive trivia and generic memory facts unless paired with a high-stakes psychological mystery or survival frame."
     },
     {
-      "pattern": "Over-Recycled Elementary Trivia Re-uploads",
-      "evidence": "Repeated uploads of 'Octopuses Have THREE Hearts' (118–363 views) and 'Why Space Is Completely Silent' (34–220 views) exhibit declining returns and zero viral breakout.",
-      "action": "Never re-upload near-identical titles or widely known elementary facts; prioritize novel, lesser-known phenomena."
+      "pattern": "Identical Duplicate Concept Spacing",
+      "evidence": "Titles like 'Why Space Is Completely Silent' and 'Octopuses Have THREE Hearts' were re-uploaded up to three times with degrading or stagnant returns.",
+      "action": "Cease duplicate concept recycling; introduce completely untouched astronomical or survival phenomena for every release."
     }
   ],
   "next_video": {
     "category": "what-if scenarios",
-    "hook_style": "Visceral sensory stakes / What-If immersion",
-    "concept": "What If You Drifted Within 1,000 Kilometers of a Magnetar?",
-    "opening_direction": "Open on a hyper-detailed CGI rendering of a crackling magnetic neutron star with the hook: 'If you fell anywhere near a magnetar, gravity wouldn't kill you—its magnetic field would erase your atoms.'",
-    "twist_direction": "Reveal that before touching its surface, the magnetic field is so violently strong (trillions of times Earth's) that it pulls iron from your hemoglobin and warps your electron clouds into pencil-thin needles, dissolving you into an atomic mist.",
+    "hook_style": "First-person lethal hypothetical",
+    "concept": "What happens to the human body when approaching a Magnetar (SGR 1806-20), the most powerful magnet in the cosmos.",
+    "opening_direction": "Close-up cinematic visual of an astronaut drifting toward an ultra-dense, glowing blue-white star, with instant on-screen text: 'If you fell toward a Magnetar, you would dissolve before even touching it.'",
+    "twist_direction": "Reveal that at 1,000 kilometers away, the magnetic field is so violent that your atomic electron clouds distort into thin cylinders, unraveling your DNA and dissolving your body into an atomic mist.",
     "duration_seconds": 21,
     "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Leverages the proven high-engagement 'What If You Fell Into...' structure combined with a terrifying, visually striking cosmic object not yet covered on the channel.",
+    "reason": "Leverages the proven high-engagement 'What If You Fell Into...' immersive framework on a fresh, highly visual, and terrifying cosmic subject not yet featured on the channel.",
     "fresh_topic_constraints": [
-      "Must not feature diamond planets, TrES-2b, Gliese 436b burning ice, or raining glass/rubies",
-      "Focus strictly on magnetars and atomic dissolution rather than generic black hole spaghettification"
+      "Do not cover TrES-2b, Gliese 436b, 55 Cancri e, Venus, Saturn, or ruby/iron rain",
+      "Focus strictly on Magnetar atomic shredding physics and visual body dissolution"
     ]
   },
-  "experiment": "A/B test an immediate danger hook ('If you fell into...') versus an anatomical horror hook ('This star can dissolve your atoms from 1,000 miles away') to determine which premise yields higher 3-second retention on extreme space Shorts.",
+  "experiment": "Test whether framing an extreme astrophysical object through cellular/atomic body destruction ('What happens to your atoms') drives higher comment debate and completion rates than standard planetary weather scenarios.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-16T19:03:59.972003+00:00"
+  "generated_at": "2026-12-17T01:01:51.048184+00:00"
 }
