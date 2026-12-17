@@ -1,21 +1,46 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Exoplanet extremes and immersive second-person hypothetical hooks ('What If You Fell Into...') overwhelmingly drive FACTVERSE's top-tier viewership (800–1,050+ views and 20–38 likes), while abstract psychology micro-facts and repeated basic space trivia consistently flatline under 100 views with negligible engagement.",
+  "winning_patterns": [
+    {
+      "pattern": "Second-Person 'What If You Fell Into...' Extreme Planetary Descents",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) dramatically outpace channel averages.",
+      "action": "Frame high-concept exoplanets and cosmic anomalies through visceral, step-by-step hypothetical survival descents."
+    },
+    {
+      "pattern": "Sensory Paradoxes & Extreme Cosmic Superlatives",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) show strong audience retention and like-to-view ratios (>3.5%).",
+      "action": "Pair superlative exoplanet features (darkest, shiniest, sharpest) with vivid physical consequences."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Abstract Cognitive Psychology & Memory Trivia",
+      "evidence": "'Your Brain Can Create Fake Memories' (5–53 views, 0 likes across three attempts) and 'The Real Reason Songs Get Stuck In Your Head' (17 views).",
+      "action": "Halt generic brain/psychology facts lacking high visual stakes or narrative consequence."
+    },
+    {
+      "pattern": "Duplicate & Static Space Trivia Hooks",
+      "evidence": "'Why Space Is Completely Silent' posted multiple times garnered only 34–220 views with flat engagement.",
+      "action": "Avoid re-uploading basic elementary astronomy facts; prioritize dynamic celestial phenomena."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
-    "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "category": "what-if scenarios",
+    "hook_style": "Second-Person Immersive Descent",
+    "concept": "What would happen to a human body dropping through the atmosphere of LTT 9779 b, the ultra-hot 'Mirror Planet' covered in vaporized titanium clouds.",
+    "opening_direction": "POV dropping out of orbit toward a blinding, mirror-like chrome sphere that reflects 80% of its host star's glare.",
+    "twist_direction": "The gleaming silver exterior isn't reflective ice—it's boiling liquid titanium and silicate vapor raining molten metal horizontally at 4,000°F.",
+    "duration_seconds": 21,
+    "posting_window": "12:30 - 13:30 UTC",
+    "reason": "Leverages the proven high-retention 'What If You Fell Into...' format applied to an unexploited cosmic phenomenon (LTT 9779 b) combining extreme visuals and planetary physics.",
+    "fresh_topic_constraints": [
+      "Do not reuse TrES-2b, Gliese 436b (Burning Ice), 55 Cancri e (Diamond Planet), or WASP-76b (Molten Iron)",
+      "Focus exclusively on LTT 9779 b's titanium mirror clouds and thermal extremes"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-17T19:50:39.781913+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-17T19:50:39.781937+00:00"
+  "experiment": "Test whether introducing a sensory countdown (e.g., 'At 10,000 feet...', 'At 5,000 feet...') within the first 6 seconds increases average percentage viewed compared to single-statement setups.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-17T23:43:59.075897+00:00"
 }
