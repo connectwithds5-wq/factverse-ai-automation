@@ -1,21 +1,49 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Analysis of 47 deduplicated shorts shows a stark bifurcation in performance: first-person speculative survival scenarios ('What If You Fell Into...') and extreme cosmic exoplanet phenomena dominate reach and engagement (generating 700 to 1,050+ views and 2-4% like ratios). Conversely, generic psychology trivia ('fake memories', 'songs stuck in head') and repetitive re-uploads underperform heavily, stagnating below 100 views. Viewer retention favors high-stakes immersive space physics over abstract cognitive trivia.",
+  "winning_patterns": [
+    {
+      "pattern": "First-Person 'What If You Fell Into...' Extreme Space Scenarios",
+      "evidence": "IYuce8vaU3Y ('What If You Fell Into a Liquid Diamond Planet?') hit 1,029 views and 38 likes; 8KEl0_pJ_68 reached 974 views; YlDuGu1vzAg reached 833 views.",
+      "action": "Prioritize high-stakes, sensory-rich 'What If You Fell Into...' cosmic survival premises highlighting extreme planetary conditions."
+    },
+    {
+      "pattern": "Singular Extreme Exoplanetary Paradoxes",
+      "evidence": "v1rrcZLdp4U ('The Planet Darker Than Coal') hit 1,035 views and 36 likes; vWd0uYcEGh4 reached 1,057 views; QXuqYERlqSo ('Supersonic Rubies') earned 725 views.",
+      "action": "Center scripts on verifiable astronomical bodies with bizarre, paradoxical physical environments using vivid evocative imagery."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Generic Psychology & Cognitive Trivia",
+      "evidence": "r43-7nSn8SQ ('Your Brain Can Create Fake Memories') had 10 views; mGEgENcGcNE got 38 views; ef3ND4qiRHc got 71 views.",
+      "action": "Discontinue basic neuroscience/psychology trivia unless paired with an urgent survival hook or dramatic narrative tension."
+    },
+    {
+      "pattern": "Duplicate Concept Re-uploading Without Iteration",
+      "evidence": "Repeated uploads of 'Your Brain Can Create Fake Memories' (5 to 53 views) and 'Why Space Is Completely Silent' (34 to 220 views) yielded declining returns and zero engagement growth.",
+      "action": "Enforce a strict anti-cannibalization rule; never re-upload identical concepts or copy-pasted titles."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
-    "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "category": "what-if scenarios",
+    "hook_style": "First-Person Survival Curiosity Hook",
+    "concept": "What If You Fell Into KELT-9b, the Planet Hotter Than Most Stars?",
+    "opening_direction": "Visually plunge the camera into a blinding, cobalt-blue hellscape with the opening line: 'If you dropped into KELT-9b, you wouldn't just burn—your molecules would literally be ripped apart into individual atoms.'",
+    "twist_direction": "Reveal that the dayside temperature is hotter than 80% of all stars in the galaxy (4,300°C), meaning it literally has an iron vapor tail like a disintegrating comet.",
+    "duration_seconds": 21,
+    "posting_window": "12:30-13:30 UTC",
+    "reason": "Leverages the proven top-performing 'What If You Fell Into...' format paired with exoplanet physics, while introducing an entirely novel, unmentioned extreme exoplanet (KELT-9b).",
+    "fresh_topic_constraints": [
+      "Do NOT mention burning ice (Gliese 436b)",
+      "Do NOT feature diamond/liquid diamond planets (55 Cancri e)",
+      "Do NOT feature dark planets (TrES-2b)",
+      "Do NOT feature glass rain sideways (HD 189733b)",
+      "Focus exclusively on thermal dissociation and metallic atmospheres of ultra-hot Jupiters"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-18T13:07:44.889240+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-18T13:07:44.889262+00:00"
+  "experiment": "Test whether opening with a physical consequence on the human body ('your molecules get torn apart') improves the 5-second viewer retention rate compared to purely planetary descriptions.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-18T18:14:44.229928+00:00"
 }
