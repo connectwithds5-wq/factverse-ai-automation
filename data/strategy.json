@@ -1,46 +1,47 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Exoplanet extremes and immersive second-person hypothetical hooks ('What If You Fell Into...') overwhelmingly drive FACTVERSE's top-tier viewership (800–1,050+ views and 20–38 likes), while abstract psychology micro-facts and repeated basic space trivia consistently flatline under 100 views with negligible engagement.",
+  "overall_summary": "Analysis of 47 deduplicated FACTVERSE Shorts reveals a clear divergence in traction: first-person hypothetical survival scenarios ('What If You Fell Into...') and extreme cosmic anomalies dominate views (averaging 700-1,000+ views with 3-4% like ratios). Conversely, duplicate re-uploads and generic brain psychology trivia severely underperform (<50 views, near 0% engagement). Additionally, 19-21 second videos strongly outperform shorter 12-16 second formats in retention and algorithm pickup.",
   "winning_patterns": [
     {
-      "pattern": "Second-Person 'What If You Fell Into...' Extreme Planetary Descents",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) dramatically outpace channel averages.",
-      "action": "Frame high-concept exoplanets and cosmic anomalies through visceral, step-by-step hypothetical survival descents."
+      "pattern": "Second-Person 'What If You Fell Into...' Extreme Environmental Scenarios",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) deliver top-tier channel reach and engagement.",
+      "action": "Anchor space and science content in visceral, second-person immersive survival scenarios with tangible sensory consequences."
     },
     {
-      "pattern": "Sensory Paradoxes & Extreme Cosmic Superlatives",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) show strong audience retention and like-to-view ratios (>3.5%).",
-      "action": "Pair superlative exoplanet features (darkest, shiniest, sharpest) with vivid physical consequences."
+      "pattern": "High-Contrast Cosmic Paradoxes & Extreme Exoplanetary Physics",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) generated the highest absolute view counts.",
+      "action": "Focus on extreme, counter-intuitive astrophysical phenomena structured around a single visual paradox."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Cognitive Psychology & Memory Trivia",
-      "evidence": "'Your Brain Can Create Fake Memories' (5–53 views, 0 likes across three attempts) and 'The Real Reason Songs Get Stuck In Your Head' (17 views).",
-      "action": "Halt generic brain/psychology facts lacking high visual stakes or narrative consequence."
+      "pattern": "Low-Stakes Psychology Facts & Repetitive Re-uploads",
+      "evidence": "'Your Brain Can Create Fake Memories' was published 3 times, yielding only 5, 10, and 53 views with 0 likes. 'Your Brain Is Hiding This From You' gained only 38 views.",
+      "action": "Cease publishing flat psychology trivia without urgent narrative conflict, and eliminate direct duplicate uploads that trigger platform suppression."
     },
     {
-      "pattern": "Duplicate & Static Space Trivia Hooks",
-      "evidence": "'Why Space Is Completely Silent' posted multiple times garnered only 34–220 views with flat engagement.",
-      "action": "Avoid re-uploading basic elementary astronomy facts; prioritize dynamic celestial phenomena."
+      "pattern": "Short Sub-16s Rushed Formats",
+      "evidence": "Videos under 16 seconds (e.g., 12s-15s clips like 2fqaGqfsR4A and Jc04LVKNd2s) struggled below 200 views, failing to build adequate suspense.",
+      "action": "Maintain optimal runtime between 19 and 21 seconds to allow proper hook pacing and visceral payoff."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "Second-Person Immersive Descent",
-    "concept": "What would happen to a human body dropping through the atmosphere of LTT 9779 b, the ultra-hot 'Mirror Planet' covered in vaporized titanium clouds.",
-    "opening_direction": "POV dropping out of orbit toward a blinding, mirror-like chrome sphere that reflects 80% of its host star's glare.",
-    "twist_direction": "The gleaming silver exterior isn't reflective ice—it's boiling liquid titanium and silicate vapor raining molten metal horizontally at 4,000°F.",
+    "category": "Space / What-If Scenarios",
+    "hook_style": "Second-Person Immersive Catastrophe Hook",
+    "concept": "What would happen to the human body within 1,000 miles of a Magnetar—the universe's deadliest magnetic monster.",
+    "opening_direction": "Show POV floating in deep space facing an ultra-dense glowing neutron star with cracking magnetic shockwaves: 'If you drifted within 1,000 miles of a magnetar, you wouldn't burn or freeze—your atoms would literally dissolve.'",
+    "twist_direction": "Explain how the magnetic field is so powerful it stretches electron orbits into needle-thin shapes, instantly dissolving your molecular bonds and turning your body into an invisible atomic mist in milliseconds.",
     "duration_seconds": 21,
-    "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Leverages the proven high-retention 'What If You Fell Into...' format applied to an unexploited cosmic phenomenon (LTT 9779 b) combining extreme visuals and planetary physics.",
+    "posting_window": "12:00 - 13:30 UTC",
+    "reason": "Leverages the proven high-engagement 'What If You Encountered...' formula in the 21-second sweet spot, exploring a brand-new celestial body not yet covered on the channel.",
     "fresh_topic_constraints": [
-      "Do not reuse TrES-2b, Gliese 436b (Burning Ice), 55 Cancri e (Diamond Planet), or WASP-76b (Molten Iron)",
-      "Focus exclusively on LTT 9779 b's titanium mirror clouds and thermal extremes"
+      "Do not cover TrES-2b, Gliese 436 b, 55 Cancri e, WASP-76b, or J1407b",
+      "Do not repeat diamond, glass, iron, or ruby rain",
+      "Focus exclusively on Magnetar SGR 1806-20 or general magnetar magnetic field distortion"
     ]
   },
-  "experiment": "Test whether introducing a sensory countdown (e.g., 'At 10,000 feet...', 'At 5,000 feet...') within the first 6 seconds increases average percentage viewed compared to single-statement setups.",
+  "experiment": "Test whether framing an extreme space object as an active lethal threat ('What If You Got Near a Magnetar') produces a higher like-per-view ratio (>4.0%) compared to observational titles ('The Deadliest Star in the Universe').",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-17T23:43:59.075897+00:00"
+  "generated_at": "2026-12-18T05:43:06.961203+00:00"
 }
