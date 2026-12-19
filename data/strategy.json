@@ -1,50 +1,49 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplicating 46 distinct videos reveals a stark performance divide: first-person hypothetical survival scenarios ('What If You Fell Into...') and extreme cosmic anomaly deep-dives lead channel performance (800–1,050+ views, 3.5%+ like-to-view ratios, active comment engagement). Conversely, generic psychology micro-facts ('Your Brain...') and repetitive space trivia ('Why Space Is Completely Silent') consistently stall under 100 views with near-zero engagement. Repeated uploads of identical titles dilute reach.",
+  "overall_summary": "Deduplication of 47 unique shorts reveals a stark performance bifurcation. Visceral 'What If You Fell Into...' extreme planetary survival scenarios and high-concept celestial extremes (19-21s duration) consistently dominate the channel with 700-1,050+ views and 16-38 likes. Conversely, repeated generic psychology facts ('Fake Memories', 'Song Stuck in Head') and duplicate uploads ('Space Silent', 'Octopus Hearts') collapse under 100 views with near-zero engagement. Growth requires leaning heavily into immersive, consequence-driven extreme physics and space/planetary storytelling while abandoning recycled trivia.",
   "winning_patterns": [
     {
-      "pattern": "First-Person Hazard 'What If You Fell Into...' Hooks",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments) and 'What If You Fell Into the Darkest Planet?' (833 views, 16 likes) outperform the catalog average by over 400%.",
-      "action": "Anchor scripts in visceral, second-person POV physical stakes ('What happens to your body if...') rather than passive encyclopedic trivia."
+      "pattern": "Visceral first-person survival hooks ('What If You Fell Into...') on extreme cosmic environments",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Darkest Planet?' (833 views, 16 likes), and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) deliver 5x-10x higher view velocity and engagement compared to baseline trivia.",
+      "action": "Adopt the visceral, bodily-consequence 'What If' framing for unexplored extreme cosmic environments and planetary anomalies."
     },
     {
-      "pattern": "High-Contrast Sensory Exoplanets & Cosmic Monsters",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) generate top-tier watch time and conversion.",
-      "action": "Select exotic celestial objects defined by extreme physical contrasts (lethal pressures, impossible weather, tangible physical hazards)."
+      "pattern": "21-Second sweet spot with progressive peril pacing",
+      "evidence": "Videos at 21 seconds average over 450+ views and represent 100% of top engagement videos with comments (e.g., IYuce8vaU3Y, v1rrcZLdp4U), whereas 15-16 second shorts often stagnate below 150 views unless carried by shock exoplanet concepts.",
+      "action": "Standardize runtime at 20-22 seconds to allow a 3-act escalation: immediate immersion, gruesome physics consequence, mind-bending final twist."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Over-saturated Generic Psychology Hooks",
-      "evidence": "Multiple variations of 'Your Brain Can Create Fake Memories' achieved between 5 and 53 views with 0 likes; 'Your Brain Is Hiding This From You' gained only 38 views.",
-      "action": "Retire generic 'Your Brain' psychology trivia unless grounded in a high-stakes clinical mystery or dark psychological paradox."
+      "pattern": "Repetitive neuro/psychology trivia and identical topic recycling",
+      "evidence": "'Your Brain Can Create Fake Memories' was posted across three separate IDs earning only 5, 10, and 53 views with 0 likes. Repeated re-uploads of octopus hearts and silent space similarly suffered immediate audience drop-off.",
+      "action": "Cease identical re-uploads immediately and pause static neuroscience trivia until audience base scales."
     },
     {
-      "pattern": "Topic Duplication & Identical Re-uploads",
-      "evidence": "'Why Space Is Completely Silent' uploaded 3 times (34, 87, 220 views) and 'Octopuses Have THREE Hearts' uploaded 3 times cannibalized audience interest.",
-      "action": "Enforce strict deduplication; never re-upload unchanged concepts. Pivot to fresh, untouched phenomena."
+      "pattern": "Passive observational facts lacking human stakes",
+      "evidence": "'The Star Colder Than Ice' (83 views) and 'The Eyeball Planet That Could Harbor Life' (48 views) underperformed drastically compared to dynamic disaster scenarios on similar cosmic topics.",
+      "action": "Eliminate textbook phrasing ('This Star Is...', 'The Planet Where...') in favor of direct second-person threat and kinetic verbs."
     }
   ],
   "next_video": {
     "category": "what-if scenarios",
-    "hook_style": "Visceral sensory stakes + immediate physical threat",
-    "concept": "What would happen to the human body within 1,000 miles of a Magnetar (the universe's deadliest magnetic star).",
-    "opening_direction": "Start directly on a close-up visual simulation of a spacesuit floating near an ultra-dense, vibrating dead star: 'If you drift within 1,000 kilometers of this dead star, you wouldn't crash—your body would dissolve.'",
-    "twist_direction": "Reveal that the magnetic field is so violently powerful that it pulls the electrons straight out of your atoms, turning your body into an unrecognizable smear of subatomic radiation before you even touch the surface.",
-    "duration_seconds": 20,
-    "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Leverages the proven high-engagement 'What If / Survival' hook format while introducing an entirely novel, terrifying celestial entity not yet featured in the channel's library.",
+    "hook_style": "Second-person visceral consequence",
+    "concept": "What would happen to your body if you stepped onto the surface of a Magnetar (the universe's strongest cosmic magnetic field)?",
+    "opening_direction": "Show immediate POV descent toward an intensely glowing, distorted stellar core with text: 'If you got within 1,000 kilometers of a Magnetar, you wouldn't be crushed by gravity—your atoms would dissolve.'",
+    "twist_direction": "Reveal that before you even touch the surface, the magnetic field stretches every single atom in your body into microscopic needle-like cylinders, instantly wiping your brain's bio-electric signals and unraveling your DNA in picoseconds.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 PM - 1:30 PM UTC",
+    "reason": "Leverages the validated 'What If / Survival' hook format that drove the channel's top performers (1,000+ views), but introduces a completely fresh, terrifying cosmic entity (Magnetar) never before featured on FACTVERSE.",
     "fresh_topic_constraints": [
-      "No diamond planets (55 Cancri e)",
-      "No burning ice (Gliese 436b)",
-      "No TrES-2b coal planet",
-      "No glass rain (HD 189733b)",
-      "No shark age or octopus heart trivia",
-      "No brain memory or music loop psychology"
+      "Do NOT use Gliese 436b (Burning Ice)",
+      "Do NOT use 55 Cancri e (Diamond Planet)",
+      "Do NOT use TrES-2b (Darkest Planet)",
+      "Do NOT use WASP-76b (Molten Iron) or HD 189733b (Glass Rain)",
+      "Do NOT use Octopus hearts, shark timelines, or brain memory trivia"
     ]
   },
-  "experiment": "Test whether introducing a terrifying microscopic physical breakdown (atomic disintegration from magnetic flux) yields higher like-to-view conversion (>4%) than standard planetary weather scenarios.",
+  "experiment": "Test sensory body-horror science hook ('Your atoms will be stretched into needles') against standard kinetic hook ('What happens if you fall into...') within a 21-second exoplanet/cosmic survival short to see if higher somatic tension increases comment discussion beyond the current 2-comment ceiling.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-19T01:30:39.266045+00:00"
+  "generated_at": "2026-12-19T06:44:57.426058+00:00"
 }
