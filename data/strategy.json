@@ -1,47 +1,46 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplicated analysis of 47 unique shorts reveals that immersive 'What If You Fell Into...' space/exoplanet scenarios and extreme astronomical anomalies dominate channel performance, generating the highest view counts (700 to 1,050+ views) and strongest engagement (likes-per-view up to 3.7%). In contrast, repeated psychology micro-facts (fake memories, earworms) and recycled animal trivia (octopus hearts, shark age comparisons) perform poorly, frequently failing to surpass 100 views due to audience fatigue and lack of narrative tension.",
+  "overall_summary": "Deduplicated analysis of 44 unique Shorts reveals a stark performance divergence. The clear breakout performer is the extreme exoplanet sub-genre, specifically utilizing the immersive 'What If You Fell Into...' POV/scenario hook (averaging 700-1,000+ views and 20-38 likes, e.g., liquid diamond, darkest planet, burning ice). In contrast, generic psychology facts ('Fake Memories', 'Earworms') and recycled animal trivia flopped under 100 views with near-zero engagement. Repeated identical uploads severely cannibalized reach.",
   "winning_patterns": [
     {
-      "pattern": "First-Person Hazard 'What If You Fell Into...' Hooks",
-      "evidence": "Videos using this exact phrasing consistently peaked at 800-1,030 views with high like counts (e.g., 'What If You Fell Into a Liquid Diamond Planet?' with 1,029 views and 38 likes; 'Burning Ice' with 974 views).",
-      "action": "Anchor space and extreme environment shorts around high-stakes, sensory, second-person survival journeys lasting 19-21 seconds."
+      "pattern": "First-Person Hazard Scenarios on Extreme Exoplanets ('What If You Fell Into...')",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Darkest Planet?' (833 views, 16 likes), and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) represent the channel's top tier.",
+      "action": "Double down on the visceral first-person survival journey into horrifying real cosmic bodies with high-contrast visual hazards."
     },
     {
-      "pattern": "Sensory Extreme Alien Environments (Bizarre Physics & Value Anchors)",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes), 'Supersonic Rubies' (725 views, 25 likes), and '$26 Nonillion Diamond Planet' (496 views, 24 likes) outperformed standard trivia by 4x-10x.",
-      "action": "Feature exoplanets or cosmic bodies with visceral, tangible physical extremes (e.g., plasma oceans, crushing exotic ice phases, hyper-gravity)."
+      "pattern": "High-Concept Atmospheric Extremes & Paradoxes",
+      "evidence": "'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) vastly outperformed abstract space questions.",
+      "action": "Focus hooks on tangible, mind-bending physical forces (pressure, supersonic winds, supercritical states) anchored to named cosmic anomalies."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Recycled / Repeated Micro-Psychology Facts",
-      "evidence": "Multiple iterations of 'Your Brain Can Create Fake Memories' bottomed out at 5-53 views; earworm and brain hiding facts stalled below 75 views with near-zero likes.",
-      "action": "Retire generic brain/psychology one-liners unless framed as a high-stakes psychological mystery or dark cognitive phenomenon."
+      "pattern": "Abstract Neuroscience & Psychology Shorts",
+      "evidence": "Titles like 'Your Brain Can Create Fake Memories' (5-10 views, 0 likes across multiple re-uploads) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) showed zero algorithmic traction.",
+      "action": "Pause the standalone psychology hook category until audience base expands; replace with visceral survival or space/what-if topics."
     },
     {
-      "pattern": "Duplicate Video Uploads with Identical Hooks",
-      "evidence": "Re-uploading identical hooks (e.g., multiple 'Octopuses Have THREE Hearts' and 'Why Space Is Completely Silent') produced steep diminishing returns (sub-40 views).",
-      "action": "Enforce strict deduplication; never reuse a hook or core premise within a 60-day window."
+      "pattern": "Duplicate & Re-uploaded Identical Concepts",
+      "evidence": "'Why Space Is Completely Silent' and 'Octopuses Have THREE Hearts' were re-posted multiple times, yielding diminished returns (drops to 34 views).",
+      "action": "Enforce strict fresh-topic hygiene; iterate only on structure and hook tension, never re-upload unchanged conceptual premises."
     }
   ],
   "next_video": {
     "category": "what-if scenarios",
-    "hook_style": "Second-person survival hazard hook",
-    "concept": "What would actually happen to the human body falling into GJ 1214b, a super-Earth covered in a planet-wide ocean hundreds of miles deep.",
-    "opening_direction": "Immediate visceral plunge: 'If you fell into GJ 1214b, you wouldn't drown in water—you would sink into boiling liquid ice.'",
-    "twist_direction": "Reveal that miles beneath the boiling superheated steam atmosphere, the pressure is so immense that water is violently crushed into a solid, burning mineral known as Ice VII.",
+    "hook_style": "Second-person visceral plunge ('What If You Dropped Into...')",
+    "concept": "What happens if a human falls into Gliese 1214b, a super-Earth enveloped in an endless ocean of boiling supercritical water and plasma ice with zero solid land.",
+    "opening_direction": "First 2 seconds: Crash through thick, suffocating steam clouds into an ocean that is 1,000 miles deep and hot enough to melt lead.",
+    "twist_direction": "Reveal that as you sink under crushing gravity, the boiling water doesn't turn into steam—it solidifies under extreme atmospheric pressure into scorching hot 'Ice VII'.",
     "duration_seconds": 21,
-    "posting_window": "12:00 PM - 02:00 PM UTC",
-    "reason": "Leverages the channel's single highest-performing formula ('What If You Fell Into...') while introducing a fresh, unexploited cosmic phenomenon (ocean megaworlds and Ice VII) that avoids all previously published planets.",
+    "posting_window": "12:30 - 13:30 UTC",
+    "reason": "Leverages the proven high-converting 'What If You Fell' framework while introducing an entirely novel, unexplored cosmic phenomenon (supercritical ocean planet / hot ice) to prevent creative fatigue.",
     "fresh_topic_constraints": [
-      "Do not mention TrES-2b, 55 Cancri e, WASP-76b, Gliese 436b, HD 189733b, or J1407b",
-      "Do not use generic diamond rain or ruby rain tropes",
-      "Must focus on the alien oceanic depth and exotic phase states of water under extreme planetary pressure"
+      "Do not cover TrES-2b, 55 Cancri e, WASP-76b, Gliese 436b, HD 189733b, or Venus",
+      "Must focus specifically on supercritical water ocean mechanics and Ice VII"
     ]
   },
-  "experiment": "Test whether introducing a specific scientific state of matter ('Ice VII') within an experiential 'What If' survival journey increases comments-per-view compared to standard exoplanet trivia.",
+  "experiment": "Test whether framing the exoplanet mystery as an oceanic depth plunge ('ocean world without a bottom') increases watch time and comment rate compared to molten/atmospheric exoplanet scenarios.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-19T13:28:17.532402+00:00"
+  "generated_at": "2026-12-19T17:46:33.131994+00:00"
 }
