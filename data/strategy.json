@@ -1,21 +1,43 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Analysis of the deduplicated performance data reveals clear audience preference for high-concept space curiosities, extreme planetary 'what-if' scenarios, and high engagement ratios on unique cosmic anomalies. Videos framed around hypothetical destruction, extreme planetary environments (diamonds, liquid metal, dark planets), and unusual cosmic comparisons generated significantly higher view velocity and engagement (likes-per-view) than standard informational psychology or minor biological facts. The highest traction is centered on space and planetary 'what-if' scenarios published recently or maintaining high daily velocity.",
+  "winning_patterns": [
+    {
+      "pattern": "Extreme Planetary 'What-If' Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Planet of Burning Ice?' (8KEl0_pJ_68) garnered over 1,000 and 974 views respectively with exceptionally high likes (up to 38).",
+      "action": "Double down on high-stakes, immersive planetary 'what-if' scenarios involving extreme physics, exotic materials, and vivid second-person visualization."
+    },
+    {
+      "pattern": "Bizarre Cosmic Extreme Facts",
+      "evidence": "Titles featuring extreme space anomalies like 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0) and 'The Planet Darker Than Coal: TrES-2b' (v1rrcZLdp4U) achieved top-tier view counts (981 and 1,035 views) and strong like-to-view ratios.",
+      "action": "Produce more short-form deep dives into counter-intuitive cosmic anomalies, paradoxes, and extreme stellar physics."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Low-Stakes Psychological or Biological Trivia",
+      "evidence": "Videos focusing on common psychological quirks or standard animal facts (e.g., 'Your Brain Can Create Fake Memories' with 5 views, 'Octopuses Have Three Hearts' older loops) stagnated heavily in daily views.",
+      "action": "Avoid straightforward trivia unless paired with a shocking, counter-intuitive evolutionary or psychological paradox and an aggressive visual hook."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
+    ":category": "Space & Astronomy",
+    "category": "Space & Astronomy",
+    "hook_style": "What-If Extreme Survival",
+    "concept": "Falling into a rogue black hole's photon sphere and experiencing time dilation firsthand",
+    "opening_direction": "Start inside total pitch-black void before a sudden blinding ring of distorted starlight bends reality.",
+    "twist_direction": "Reveal that looking down means seeing the back of your own head due to extreme gravitational lensing.",
     "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Leverages the proven high-performing 'What If' and extreme cosmic physics formats while introducing a completely fresh celestial phenomenon not present in the published history.",
+    "fresh_topic_constraints": [
+      "Must not mention diamonds, liquid iron, rain, or sharks",
+      "Must focus strictly on gravitational lensing and time distortion around a rogue black hole",
+      "Must use fresh visual metaphors for spacetime curvature"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-20T18:40:45.569238+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-20T18:40:45.569262+00:00"
+  "experiment": "Test a 15-second hyper-paced visual hook focusing purely on a physics paradox (time distortion) rather than planetary weather extremes to check if engagement ratios outpace current planetary 'what-if' benchmarks.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-20T22:38:06.050911+00:00"
 }
