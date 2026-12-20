@@ -1,42 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of deduplicated YouTube Shorts data reveals clear audience preference for space exoplanet 'What If' scenarios and extreme cosmic facts, heavily outperforming psychological and standard trivia formats in views-per-day and engagement (likes-per-view). Videos focusing on immersive speculative physics ('What If You Fell Into...') and rare planetary anomalies drive the highest engagement.",
-  "winning_patterns": [
-    {
-      "pattern": "Speculative Exoplanet Immersion ('What If You Fell Into...')",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views) generated exceptionally high view counts and engagement ratios compared to older static facts.",
-      "action": "Produce more high-concept speculative physics Shorts focusing on extreme alien worlds and bizarre planetary environments."
-    },
-    {
-      "pattern": "Bizarre Cosmic Extreme Statistics",
-      "evidence": "Titles featuring counter-intuitive space stats, such as 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) and 'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes), achieve rapid traction.",
-      "action": "Leverage extreme space anomalies and paradoxes with strong visual contrast for the primary hook."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Standard Psychological Fact Micro-Shorts",
-      "evidence": "Topics like 'Your Brain Can Create Fake Memories' and psychological memory tricks received negligible views (<60 views) and zero engagement over extended periods.",
-      "action": "Deprioritize psychological trivia and internal brain-hack formats unless paired with a dramatic narrative micro-story."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "space",
-    "hook_style": "What-If Scenario",
-    "concept": "What If You Fell Into the Coldest Known Object in the Universe (Boomerang Nebula)?",
-    "opening_direction": "Start inside absolute zero, where atoms completely stop moving and heat ceases to exist.",
-    "twist_direction": "Reveal that this freezing void is actually colder than deep space background radiation because it's devouring its own star.",
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
     "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high-performing 'What If' space format and extreme temperature hook style, while exploring a completely fresh subject (Boomerang Nebula) not present in the channel history.",
-    "fresh_topic_constraints": [
-      "Must not use previously covered planets (Venus, TrES-2b, diamond planets, burning ice)",
-      "Must not reuse space silence or time dilation concepts",
-      "Must feature the Boomerang Nebula explicitly as a unique astronomical entity"
-    ]
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test a 15-second speculative space 'What If' scenario utilizing a sensory deprivation hook ('Imagine freezing instantly before you can even feel cold') to measure impact on initial viewer retention.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-20T13:36:51.862272+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-20T18:40:45.569238+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-20T18:40:45.569262+00:00"
 }
