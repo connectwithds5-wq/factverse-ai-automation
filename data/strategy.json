@@ -1,42 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance data reveals clear audience preference for high-stakes cosmic anomalies, extreme planetary physics, and immersive 'What If' hypothetical scenarios (such as falling into exotic planets or extreme celestial bodies). Space and high-concept planetary physics dominate the top performers by views and engagement velocity, specifically titles featuring vivid sensory contrasts ('burning ice', 'liquid diamond', 'darker than coal'). Conversely, standard psychological facts and older static trivia show lower immediate traction. The winning formula relies on combining scale, paradox, and immersive second-person framing ('What If You Fell Into...').",
-  "winning_patterns": [
-    {
-      "pattern": "Extreme Planetary 'What If' Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Planet of Burning Ice?' (8KEl0_pJ_68) achieved massive view counts (1,029 and 974 views respectively) with strong like-to-view ratios compared to older static facts.",
-      "action": "Produce more high-stakes hypothetical survival scenarios set on newly discovered or bizarre exoplanets, focusing on sensory destruction or bizarre physical laws."
-    },
-    {
-      "pattern": "Cosmic Anomaly & Paradox Hooks",
-      "evidence": "Titles like 'The Planet Darker Than Coal: TrES-2b' (v1rrcZLdp4U) and 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0) consistently pull over 900-1000 views with strong engagement (36+ likes).",
-      "action": "Continue leveraging counter-intuitive cosmic facts that challenge common-sense physics or time perception."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Static Psychological Trivia",
-      "evidence": "Content focusing on standard brain/psychology facts ('Your Brain Can Create Fake Memories', 'Your Brain Is Hiding This From You') underperformed significantly, frequently stalling under 60 views and 0 likes.",
-      "action": "Deprioritize standalone psychological facts unless paired with a high-stakes thriller micro-narrative or an extreme biological mystery."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "Space & Extreme Physics",
-    "hook_style": "Hypothetical Sensory Danger ('What If')",
-    "concept": "Stepping onto the hottest known exoplanet where winds blow glass sideways at supersonic speeds and molecules are literally torn apart by starlight.",
-    "opening_direction": "Start mid-action inside the scorching atmosphere of the ultra-hot Jupiter WASP-12b as it gets devoured by its host star.",
-    "twist_direction": "Reveal that the air you are breathing isn't gas—it's vaporized heavy metals condensing instantly into a storm of molten rubies.",
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
     "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high performance of extreme exoplanet 'What If' scenarios and metal/gemstone weather hooks while introducing a completely fresh celestial body (WASP-12b).",
-    "fresh_topic_constraints": [
-      "Must not use WASP-76b (already covered glass sideways rain or similar previously), use WASP-12b or Kepler-70b",
-      "Avoid repeating the words 'Diamond', 'Ice', or 'Molten Iron' in the primary hook",
-      "Ensure all physical properties cited are scientifically verified for the target exoplanet"
-    ]
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test whether framing extreme exoplanet weather around sound ('Supersonic shockwaves') yields higher retention than visual descriptions alone.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-21T09:18:46.263993+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-21T19:16:28.838870+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-21T19:16:28.838897+00:00"
 }
