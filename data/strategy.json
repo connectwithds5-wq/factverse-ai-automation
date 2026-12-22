@@ -1,21 +1,47 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Deduplicated analysis across 47 unique uploads reveals that first-person hypothetical space survival hooks ('What If You Fell Into...') and extreme cosmic anomaly breakdowns drive 5x-10x higher view velocity and like ratios (e.g., TrES-2b, 55 Cancri e diamond planet, and Gliese 436b burning ice clearing 800-1,050+ views with 20-38 likes). Conversely, repeated psychology micro-facts ('Fake Memories', earworms) and over-recycled biological trivia ('Octopus hearts', 'Silent space') suffer from audience fatigue, often stalling below 100 views. Videos timed at 19-21 seconds significantly outperform 12-16 second clips in both algorithmic pickup and engagement.",
+  "winning_patterns": [
+    {
+      "pattern": "First-Person Hazard 'What If You Fell Into...' Hook",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) led all format types.",
+      "action": "Use visceral second-person sensory framing ('If you stepped foot on...', 'What happens to your body if you fall into...') rather than static declarative facts."
+    },
+    {
+      "pattern": "Extreme Physical Contrast / Cosmic Anomaly",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) dramatically outpaced generic space facts.",
+      "action": "Select entities characterized by lethal, counterintuitive extremes (e.g., magnetic fields that dissolve atomic bonds, perpetual lightning storms, liquid methane oceans)."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Repetitive Psychological Trivia Without Narrative Stakes",
+      "evidence": "Multiple variations of 'Your Brain Can Create Fake Memories' achieved only 5-53 views, and earworm videos peaked under 75 views with 0 comments.",
+      "action": "Retire isolated brain/memory factoids unless anchored in an intense psychological mystery or true medical horror micro-story."
+    },
+    {
+      "pattern": "Duplicate Concept Reposting",
+      "evidence": "Duplicate uploads of 'Why Space Is Completely Silent' dropped from 220 views to 34 views on subsequent tries.",
+      "action": "Enforce strict uniqueness checks; re-uploading identical concepts rapidly dilutes algorithmic push."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
-    "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "category": "Space / What-If Scenario",
+    "hook_style": "Visceral Physical Consequence (Sensory First-Person)",
+    "concept": "What happens to the human body if you approach a Magnetar (the universe's most dangerous magnetic monster)",
+    "opening_direction": "Instant micro-action: 'If you ever got within 700 miles of a magnetar, you wouldn't be crushed or burned—your actual atoms would dissolve.'",
+    "twist_direction": "Reveal that its magnetic field is so violent that even a 'starquake' on its surface thousands of light-years away warped Earth's satellites in 2004.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 PM - 01:30 PM UTC",
+    "reason": "Leverages the dominant 'What-If / Extreme Cosmic Hazard' hook that powers the channel's 1,000+ view tier while introducing an entirely unused cosmic threat outside the saturated exoplanet diamond/ice topics.",
+    "fresh_topic_constraints": [
+      "Do not feature diamond planets (55 Cancri e), burning ice (Gliese 436b), or coal-dark planets (TrES-2b)",
+      "Avoid ruby rain (HAT-P-7b), glass rain (HD 189733b), or molten iron rain (WASP-76b)",
+      "Avoid shark age comparisons, octopus anatomy, and audio earworm psychology"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-22T17:01:32.297532+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-22T17:01:32.297554+00:00"
+  "experiment": "Test a lethal physical transformation hook ('what happens to human atoms') instead of planetary weather to measure whether body-horror physics increases comments-per-view above the current 0.2% baseline.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-22T22:15:53.481486+00:00"
 }
