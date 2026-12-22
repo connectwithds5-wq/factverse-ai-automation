@@ -1,42 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance metrics shows clear viewer preference for extreme space phenomenons, specifically 'What If' scenarios and bizarre planetary conditions (e.g., liquid diamond planets, extreme dark worlds, and orbital anomalies). These formats consistently achieve the highest engagement velocity, likes-per-view, and comment ratios compared to standard static facts or historical/psychological trivia.",
-  "winning_patterns": [
-    {
-      "pattern": "Hypothetical 'What If' Space Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Darkest Planet?' (YlDuGu1vzAg) drove top-tier views and engagement within the space niche.",
-      "action": "Double down on immersive, high-stakes physical hypothetical scenarios involving extreme cosmic environments."
-    },
-    {
-      "pattern": "Bizarre Planetary Extremes",
-      "evidence": "Titles detailing impossible weather or material conditions on distant worlds (e.g., TrES-2b, Venus day-length anomalies) outperform standard educational space facts.",
-      "action": "Focus future space concepts on sensory-shock planetary anomalies, such as extreme pressure, weird precipitation, or extreme physics."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Low-Engagement Psychological Tricks & Static Facts",
-      "evidence": "Topics centered around earworms, fake memories, and simple biological facts (e.g., octopuses having three hearts) yielded minimal view counts and stagnant engagement.",
-      "action": "Deprioritize standard psychological listicles and basic animal trivia in favor of cinematic narrative-driven or high-spectacle concepts."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "Space / What-If Scenarios",
-    "hook_style": "Sensory shock & high-stakes survival question",
-    "concept": "What If You Stepped Foot on the Hottest Planet in the Universe?",
-    "opening_direction": "Start immediately with the intense visual and thermal reality of melting instantly.",
-    "twist_direction": "Reveal how the planet's winds whip metal vapor faster than a bullet.",
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
     "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high-performing 'What If' planetary survival format while introducing a completely fresh celestial body not yet covered in the channel history.",
-    "fresh_topic_constraints": [
-      "Must not feature diamond planets",
-      "Must not feature glass rain or iron rain",
-      "Must explore a completely new exoplanet extreme"
-    ]
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test a 15-second hyper-paced 'What If' space survival prompt against the standard 21-second planetary description format to measure completion rate impact on high-engagement hooks.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-22T09:17:47.011595+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-22T17:01:32.297532+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-22T17:01:32.297554+00:00"
 }
