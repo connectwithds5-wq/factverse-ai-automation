@@ -1,47 +1,42 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Extreme exoplanet anomalies and visceral 'What If You Fell Into...' survival scenarios dramatically outperform all other content, consistently generating 700-1,000+ views with high engagement (likes > 25, comments > 2). Conversely, low-stakes psychology facts (fake memories, earworms) and static passive space facts without physical jeopardy suffer severe viewer drop-off (<100 views).",
+  "overall_summary": "Analysis of the deduplicated performance metrics shows clear viewer preference for extreme space phenomenons, specifically 'What If' scenarios and bizarre planetary conditions (e.g., liquid diamond planets, extreme dark worlds, and orbital anomalies). These formats consistently achieve the highest engagement velocity, likes-per-view, and comment ratios compared to standard static facts or historical/psychological trivia.",
   "winning_patterns": [
     {
-      "pattern": "Second-Person Extreme Environment Simulation ('What If You Fell Into...')",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (974 views, 18 likes) led channel views.",
-      "action": "Structure hooks around direct physical immersion and escalating environmental lethality rather than passive trivia."
+      "pattern": "Hypothetical 'What If' Space Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Darkest Planet?' (YlDuGu1vzAg) drove top-tier views and engagement within the space niche.",
+      "action": "Double down on immersive, high-stakes physical hypothetical scenarios involving extreme cosmic environments."
     },
     {
-      "pattern": "Bizarre Physical Paradoxes in Deep Space",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'The Planet of Burning Ice' (1,057 views, 8 likes) achieved standout engagement.",
-      "action": "Pair a sensory or thermodynamic contradiction (e.g., solid heat, blinding darkness, magnetic atom-shredding) with hyper-visual imagery."
+      "pattern": "Bizarre Planetary Extremes",
+      "evidence": "Titles detailing impossible weather or material conditions on distant worlds (e.g., TrES-2b, Venus day-length anomalies) outperform standard educational space facts.",
+      "action": "Focus future space concepts on sensory-shock planetary anomalies, such as extreme pressure, weird precipitation, or extreme physics."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Cognitive Psychology & Mind Facts",
-      "evidence": "'Your Brain Can Create Fake Memories' received 5 to 10 views; 'The Real Reason Songs Get Stuck In Your Head' received 17 views.",
-      "action": "Deprioritize standalone psychology facts unless framed as high-stakes evolutionary survival or micro-horror."
-    },
-    {
-      "pattern": "Passive Auditory / Silence Facts Without Consequence",
-      "evidence": "Multiple uploads of 'Why Space Is Completely Silent' peaked at low double digits (34-87 views) without driving engagement.",
-      "action": "Eliminate static informational prompts; focus on kinetic forces and tangible dangers."
+      "pattern": "Low-Engagement Psychological Tricks & Static Facts",
+      "evidence": "Topics centered around earworms, fake memories, and simple biological facts (e.g., octopuses having three hearts) yielded minimal view counts and stagnant engagement.",
+      "action": "Deprioritize standard psychological listicles and basic animal trivia in favor of cinematic narrative-driven or high-spectacle concepts."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "Sensory Immediate Jeopardy",
-    "concept": "What would happen to the human body within 1,000 miles of a Magnetar (SGR 1806-20)?",
-    "opening_direction": "Start with a silhouette in a spacesuit warping: 'If you were within 1,000 miles of a magnetar, your body wouldn't just crush—your atoms would dissolve.'",
-    "twist_direction": "Reveal that the magnetic field is so violent it stretches all electron clouds into needle shapes, instantly breaking chemical bonds before you even touch the surface.",
-    "duration_seconds": 21,
-    "posting_window": "12:00 - 13:30 UTC",
-    "reason": "Leverages the proven 'What If / extreme cosmic peril' framework that drives 1,000+ views while exploring an entirely untouched, terrifying cosmic entity (magnetars).",
+    "category": "Space / What-If Scenarios",
+    "hook_style": "Sensory shock & high-stakes survival question",
+    "concept": "What If You Stepped Foot on the Hottest Planet in the Universe?",
+    "opening_direction": "Start immediately with the intense visual and thermal reality of melting instantly.",
+    "twist_direction": "Reveal how the planet's winds whip metal vapor faster than a bullet.",
+    "duration_seconds": 15,
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Capitalizes on the proven high-performing 'What If' planetary survival format while introducing a completely fresh celestial body not yet covered in the channel history.",
     "fresh_topic_constraints": [
-      "Do not feature diamond planets (55 Cancri e), burning ice (Gliese 436 b), or coal planet (TrES-2b).",
-      "Do not repeat raining molten iron, glass, or supersonic rubies.",
-      "Must focus on molecular destruction from ultra-intense magnetic fields."
+      "Must not feature diamond planets",
+      "Must not feature glass rain or iron rain",
+      "Must explore a completely new exoplanet extreme"
     ]
   },
-  "experiment": "Test whether an extreme cosmic threat based on invisible physics (magnetic atomization) matches the retention and comment velocity of physical weather extremes (raining glass/rubies).",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-22T01:43:50.754314+00:00"
+  "experiment": "Test a 15-second hyper-paced 'What If' space survival prompt against the standard 21-second planetary description format to measure completion rate impact on high-engagement hooks.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-22T09:17:47.011595+00:00"
 }
