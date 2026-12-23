@@ -1,21 +1,47 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Deduplicated performance analysis shows that space and planetary 'what-if' extreme scenario hooks dominate recent high-velocity engagement. Videos centered around strange planetary conditions (e.g., liquid diamond planets, extreme weather like burning ice and Supersonic rubies, and unconventional cosmic comparisons) achieve significantly higher view counts and engagement ratios (likes-per-view) than abstract psychology or standard animal facts within the dataset. Recent content published in late September and October (e.g., A9Qa-RmuOr0, IYuce8vaU3Y) consistently outperforms older cohorts, proving that high-stakes cosmic curiosity paired with speculative 'What If' framing is the primary engine for audience retention and growth.",
+  "winning_patterns": [
+    {
+      "pattern": "Extreme Planetary 'What If' Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Planet of Burning Ice?' (8KEl0_pJ_68) generated top-tier view counts (975 - 1029 views) with strong like conversion (up to 38 likes).",
+      "action": "Produce more hypothetical planetary survival and extreme environment exploration scenarios using cinematic space visuals."
+    },
+    {
+      "pattern": "Bizarre Cosmic Extreme Facts",
+      "evidence": "Titles featuring counter-intuitive astronomical extremes such as 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0) and 'This Planet Rains Supersonic Rubies!' (QXuqYERlqSo) drove high views (725 - 981) and rapid early traction.",
+      "action": "Leverage lesser-known, mind-bending astronomical anomalies focusing on bizarre physics, extreme weather, and time distortions on distant worlds."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Low-Stakes Psychological and Brain Trick Facts",
+      "evidence": "Videos like 'Your Brain Can Create Fake Memories' (2fqaGqfsR4A) and 'The Real Reason Songs Get Stuck In Your Head' (Jc04LVKNd2s) stalled below 20-50 views with near-zero engagement.",
+      "action": "Deprioritize standard psychological tricks unless they feature an extreme, high-tension cinematic hook or a dark psychological micro-story."
+    },
+    {
+      "pattern": "Repeated Standard Animal Facts",
+      "evidence": "Basic animal facts like 'Octopuses Have THREE Hearts' (when repeated or framed without a fresh narrative angle) show plateauing momentum compared to fresh cosmic or survival content.",
+      "action": "Pivot animal content strictly toward cinematic animal survival, extreme predator mechanics, or high-stakes environmental conflicts."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
-    "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "category": "Space / What-If Scenarios",
+    "hook_style": "Hypothetical catastrophe / sensory destruction question",
+    "concept": "What If You Fell Into the Coldest Known Planet in the Universe?",
+    "opening_direction": "Start inside absolute pitch-blackness where nitrogen freezes instantly into solid ground, posing the question of what happens to the human body in temperatures colder than deep space.",
+    "twist_direction": "Reveal that the planet creates a bizarre wind of liquid helium that screams faster than the speed of sound.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 PM - 3:00 PM UTC",
+    "reason": "Capitalizes directly on the proven high performance of the 'What If + Extreme Planet' winning cluster (IYuce8vaU3Y, 8KEl0_pJ_68), tapping into tactile, visceral curiosity.",
+    "fresh_topic_constraints": [
+      "Do not use diamond, burning ice, or glass rain planets.",
+      "Must focus on a distinct cryogenic exoplanet phenomenon not yet covered.",
+      "Ensure factual grounding in modern astrophysics while maintaining cinematic pacing."
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-23T18:01:25.143864+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-23T18:01:25.143890+00:00"
+  "experiment": "Test a 21-second 'What If' space scenario with a visceral tactile hazard (extreme cold/freezing mechanics) against standard planetary factoids to measure retention and like-per-view conversion.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-23T23:21:01.645993+00:00"
 }
