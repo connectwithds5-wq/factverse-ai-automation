@@ -1,46 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of deduplicated YouTube Shorts data reveals clear audience preference for high-stakes space exploration, extreme planetary physics, and immersive 'What If' scenarios. Videos featuring extreme exoplanets and hypothetical catastrophic scenarios (e.g., IYuce8vaU3Y 'What If You Fell Into a Liquid Diamond Planet?', 8KEl0_pJ_68, and v1rrcZLdp4U) generate significantly higher velocity, likes, and engagement per view compared to generalized biological facts or standard trivia. The winning narrative structure relies on extreme visual curiosity combined with sensory immersion ('What If You Fell Into...').",
-  "winning_patterns": [
-    {
-      "pattern": "Extreme Exoplanet Physics & 'What If' Catastrophic Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) outperform standard trivia by 3-5x.",
-      "action": "Double down on high-stakes hypothetical planetary exploration and bizarre exoplanet weather conditions."
-    },
-    {
-      "pattern": "High-Contrast Time/Scale Paradoxes",
-      "evidence": "Titles contrasting massive scales or weird timelines (e.g., 'Venus Has a Day Longer Than Its Year', 981 views) hook viewers instantly.",
-      "action": "Use counter-intuitive temporal or spatial comparisons in the opening hook."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Low-Stakes Biological Trivia without Visual Scale",
-      "evidence": "Videos like 'Your Brain Can Create Fake Memories' and simple psychological tricks (e.g., ef3ND4qiRHc, 5AN7LUgqarc) show low view counts (5-53 views) and zero engagement.",
-      "action": "Deprioritize standard psychological tricks and basic animal facts unless paired with an extreme survival or scale hook."
-    },
-    {
-      "pattern": "Stale Concept Repetition",
-      "evidence": "Multiple iterations of 'Space is Silent' and 'Octopuses Have Three Hearts' show diminishing returns on later uploads.",
-      "action": "Avoid repeating previously covered subjects; ensure every new upload explores a entirely fresh celestial body or physical phenomenon."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "Space & Extreme Physics",
-    "hook_style": "High-stakes sensory 'What If' scenario",
-    "concept": "What If You Fell Into a Rogue Planet Wandering Through Interstellar Space?",
-    "opening_direction": "Start in absolute pitch blackness with sub-zero freezing sounds, asking what happens when a world has no sun.",
-    "twist_direction": "Reveal that deep inside its core, crushing geothermal pressure creates oceans of liquid nitrogen and glowing neon glaciers.",
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
     "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high performance of 'What If' planetary scenarios (IYuce8vaU3Y) while introducing a completely fresh astronomical phenomenon (rogue planets).",
-    "fresh_topic_constraints": [
-      "Must not feature diamond planets, ice planets, or Saturn/Jupiter.",
-      "Must focus strictly on interstellar rogue planets without a host star."
-    ]
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test a 15-second pacing structure with a zero-second cold open (starting directly on the sensory danger visual) to measure average percentage viewed compared to previous 21-second formats.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-23T02:41:13.437361+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-23T10:36:39.309656+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-23T10:36:39.309682+00:00"
 }
