@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts reveals that first-person experiential space what-ifs ('What If You Fell Into...') and extreme cosmic anomaly breakdowns generate the channel's highest view counts (725 to 1,057 views) and strongest engagement (up to 3.8% like ratio). In contrast, generic psychology facts ('Your Brain Can Create Fake Memories') and repeated identical topics ('Why Space Is Completely Silent') suffer severe viewer fatigue, consistently stalling below 100 views.",
+  "overall_summary": "Deduplicated performance analysis indicates that space-themed curiosity hooks and hypothetical scenarios ('What If You Fell Into...') generate the highest views-per-day and engagement metrics (likes/comments per view). Recent 7-day uploads like Venus, dark planets, and liquid diamond worlds consistently outperform older psychology or basic animal factoids.",
   "winning_patterns": [
     {
-      "pattern": "Visceral first-person survival hooks on extreme celestial bodies ('What If You Fell Into...')",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' achieved 1,029 views and 38 likes; 'What If You Fell Into the Planet of Burning Ice?' gained 975 views; 'What If You Fell Into the Darkest Planet?' hit 833 views.",
-      "action": "Prioritize high-stakes, first-person hypothetical survival scenarios exploring catastrophic physical forces and alien atmospheres."
+      "pattern": "Hypothetical 'What If' Space Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' and 'What If You Fell Into the Darkest Planet?' achieved over 800-1000+ views rapidly with strong like ratios.",
+      "action": "Produce more high-concept spatial thought experiments featuring extreme planetary environments."
     },
     {
-      "pattern": "Paradoxical planetary and cosmic scale extremes",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' earned 1,035 views and 36 likes; 'Venus Has a Day Longer Than Its Year' hit 981 views; 'This Planet Rains Supersonic Rubies!' earned 725 views.",
-      "action": "Anchor titles and visual premises to sharp sensory paradoxes (e.g., supersonic gems, burning ice, complete sensory deprivation) within the first 2 seconds."
+      "pattern": "Bizarre Planetary Physics & Extreme Weather",
+      "evidence": "Titles detailing extreme conditions ('Venus Has a Day Longer Than Its Year', 'TrES-2b') secured top-tier velocity.",
+      "action": "Focus hooks on counter-intuitive universal extremes that challenge standard human intuition."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-stakes psychology and neurology factoids",
-      "evidence": "Titles like 'Your Brain Can Create Fake Memories' (5–53 views, 0 likes) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) fail to trigger Shorts feed retention.",
-      "action": "Retire low-friction brain trivia unless reframed as high-stakes evolutionary survival or dark psychological mystery micro-stories."
+      "pattern": "Low-Engagement Psychology & Brain Hacks",
+      "evidence": "Videos like 'Your Brain Can Create Fake Memories' and song-stuck tricks plateaued with single-digit or zero views.",
+      "action": "Deprioritize abstract internal psychology facts in favor of tangible, visually striking space and physics phenomena."
     },
     {
-      "pattern": "Direct topic recycling without fresh angle",
-      "evidence": "'Why Space Is Completely Silent' dropped from 220 views to 34 views across repeated iterations; Octopus heart facts stalled on retries.",
-      "action": "Enforce strict novelty checks; never re-upload or minimally tweak past subjects without a completely distinct narrative framework."
+      "pattern": "Static/Basic Animal Facts",
+      "evidence": "Simple statements like 'Octopuses Have THREE Hearts' underperformed compared to dynamic, scale-bending space comparisons.",
+      "action": "Pivot animal content toward cinematic survival or extreme evolutionary anomalies rather than basic trivia."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "Visceral lethal sensory countdown",
-    "concept": "What would happen to the human body if placed near a Magnetar",
-    "opening_direction": "Start with a soundless flash and macro visual of atomic bonds warping: 'If you teleported within 1,000 miles of a magnetar, you wouldn't be crushed or burned—you would instantly dissolve.'",
-    "twist_direction": "Reveal that its magnetic field is so extreme it stretches atomic electron clouds into microscopic needles, turning all organic matter into shredded atomic mist before you even touch the surface.",
-    "duration_seconds": 21,
-    "posting_window": "12:00 - 13:30 UTC",
-    "reason": "Leverages the proven high-performance 'What If You Fell / Visited' visceral format with a totally untouched, terrifying cosmic phenomenon (Magnetars / atomic distortion) that out-scales past exoplanet survival videos.",
+    "category": "space",
+    "hook_style": "Hypothetical Survival Challenge",
+    "concept": "Stepping onto the strangest rogue planet wandering through deep space with no host star",
+    "opening_direction": "Start with total pitch blackness and absolute freezing temperatures before revealing the rogue world.",
+    "twist_direction": "Reveal that despite being millions of miles from any sun, the planet's core runs hotter than a blowtorch due to radioactive decay.",
+    "duration_seconds": 15,
+    "posting_window": "12:00 UTC - 14:00 UTC",
+    "reason": "Capitalizes on the proven high performance of 'What If' planetary exploration formats while exploring an entirely fresh celestial phenomenon.",
     "fresh_topic_constraints": [
-      "Do not cover diamond planets, burning ice (Gliese 436b), TrES-2b, WASP-76b, or ruby rain",
-      "Do not reuse brain memory or song earworm topics",
-      "Ensure accurate physics regarding magnetic field distortion on atomic structures"
+      "Must not feature diamond planets",
+      "Must not feature black holes or standard gas giants",
+      "Focus exclusively on rogue interstellar planets"
     ]
   },
-  "experiment": "Test an abrupt micro-cliffhanger in the last 2 seconds posing a question about surviving the quantum vacuum vs magnetar radiation to drive comments above the current 2-3 comment ceiling.",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-24T11:55:52.566850+00:00"
+  "experiment": "Test a 15-second rogue planet 'What If' hook against the proven liquid diamond format to measure whether isolation/darkness hooks drive higher early retention than luxury/gemstone hooks.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-24T19:01:51.573970+00:00"
 }
