@@ -1,46 +1,46 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated data shows that high-velocity space and astronomy topics—specifically extreme planetary environments, 'what if' atmospheric scenarios, and bizarre cosmic anomalies—drastically outperform psychological, biological, and historical facts in both total views and engagement rate (likes-per-view). Videos published in late September (such as Venus's day/year anomaly, liquid diamond planet scenarios, and extreme planetary weather) gained traction significantly faster than older September uploads, indicating that audience appetite strongly favors immersive, high-stakes space exploration and counterfactual planetary physics.",
+  "overall_summary": "Analysis of the deduplicated performance metrics reveals that space-based 'What If' scenarios and extreme planetary physics are dramatically outperforming standard static facts. Specifically, speculative cosmic physics and bizarre planetary environments (e.g., liquid diamond planets, dark planets, extreme weather worlds) yield the highest view counts and strongest engagement ratios (likes-per-view). Conversely, older psychological tricks and generic animal facts are lagging in traction. The audience clearly responds to immersive, speculative second-person framing ('What If You Fell Into...') combined with extreme visual curiosity.",
   "winning_patterns": [
     {
-      "pattern": "Extreme Planetary & Space 'What If' Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Planet of Burning Ice?' (8KEl0_pJ_68) achieved over 970-1,020 views with strong like ratios, vastly outperforming standard informational space facts.",
-      "action": "Double down on high-concept 'What If' hypothetical destruction or survival scenarios involving extreme celestial bodies."
+      "pattern": "Speculative Cosmic 'What If' Scenarios",
+      "evidence": "Videos featuring immersive speculative space scenarios like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views) and 'What If You Fell Into the Planet of Burning Ice?' (975 views) achieve the highest view counts and robust likes-per-view.",
+      "action": "Shift production focus toward high-concept astronomical thought experiments and planetary survival simulations."
     },
     {
-      "pattern": "Bizarre Planetary Weather & Physics Anomalies",
-      "evidence": "Titles detailing extreme conditions like 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0) and 'The Planet Darker Than Coal: TrES-2b' (v1rrcZLdp4U) pulled 980+ to 1,035 views with high engagement.",
-      "action": "Focus hooks on counter-intuitive physical laws or extreme planetary environments that shatter conventional common sense."
+      "pattern": "Extreme Planetary Physics & Bizarre Weather",
+      "evidence": "Titles detailing extreme planetary environments such as 'The Planet Darker Than Coal' (1,035 views) and 'Venus Has a Day Longer Than Its Year' (981 views) heavily outperform traditional static trivia.",
+      "action": "Continue sourcing lesser-known exoplanet anomalies and extreme astrophysical phenomena with counter-intuitive properties."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Human Psychology and Earworm Tricks",
-      "evidence": "Content focusing on psychological tricks or songs stuck in your head (e.g., ef3ND4qiRHc, Jc04LVKNd2s) stalled between 17 and 71 views with minimal engagement.",
-      "action": "Deprioritize human psychology and internal behavioral hacks in favor of macro-scale physical and cosmic mysteries."
+      "pattern": "Static Psychological Micro-Tips",
+      "evidence": "Content focusing on psychological tricks or internal brain facts (e.g., 'The Psychological Trick to Stop Songs Stuck in Your Head', views: 71; 'Your Brain Can Create Fake Memories', views: 5-53) shows stagnant or minimal traction.",
+      "action": "Deprioritize psychological trivia and loop-based brain hacks unless tied to a major high-stakes mystery or narrative format."
     },
     {
-      "pattern": "Low-Stakes Biological Trivia",
-      "evidence": "Standard animal facts like octopuses having three hearts or general memory quirks (e.g., 5AN7LUgqarc, 2fqaGqfsR4A) showed weak velocity and low initial traction compared to space content.",
-      "action": "Avoid simple static animal trivia unless framed through cinematic survival or extreme evolutionary anomalies."
+      "pattern": "Low-Stakes Animal Trivia",
+      "evidence": "Simple declarative animal facts like 'Octopuses Have THREE Hearts' or basic longevity claims demonstrate low momentum compared to active cosmic survival hooks.",
+      "action": "Pivot animal content into cinematic animal survival or high-stakes predatory dynamics rather than static biology lists."
     }
   ],
   "next_video": {
-    "category": "Space / What-If Scenario",
-    "hook_style": "High-stakes sensory destruction counter-question",
-    "concept": "Surviving or witnessing the crushing gravity and acoustic shockwaves inside a supersonic helium rainstorm on a hot Jupiter exoplanet.",
-    "opening_direction": "Start mid-action plummeting through a neon-purple atmosphere with violent winds before revealing the bizarre chemical mechanics.",
-    "twist_direction": "Reveal that the storm travels faster than a speeding bullet, meaning you would be vaporized by sound waves before ever hitting a surface.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Leverages the proven high-performing 'What If' planetary exploration framework while introducing a fresh physical phenomenon (supersonic acoustic vaporization) not yet covered in previous space uploads.",
+    "category": "Space & Cosmic Mysteries",
+    "hook_style": "Second-person existential thought experiment",
+    "concept": "What happens if you fall into a rogue planet hurtling through interstellar space with no star to warm it?",
+    "opening_direction": "Start in total pitch-blackness with the sound of a rushing void, asking the viewer to imagine falling into a world that has never seen sunlight.",
+    "twist_direction": "Reveal that despite the extreme freezing temperatures, a subterranean ocean beneath miles of ice could harbor bizarre life forms completely blind to the universe.",
+    "duration_seconds": 18,
+    "posting_window": "12:00 PM - 2:00 PM EST",
+    "reason": "Capitalizes directly on the proven high performance of the 'What If' and extreme dark/cold planetary formats while introducing a completely fresh astronomical phenomenon (rogue planets with subsurface oceans).",
     "fresh_topic_constraints": [
-      "Do not mention diamonds, glass rain, molten iron, or TrES-2b.",
-      "Ensure the physical phenomenon is strictly distinct from previous planetary weather videos."
+      "Do not mention diamonds, liquid metal, glass rain, or burning ice.",
+      "Must feature a rogue interstellar planet, a completely new astronomical concept not present in the historical data."
     ]
   },
-  "experiment": "Test a 15-second high-tempo 'What If' space destruction scenario featuring an undiscovered exoplanet phenomenon to verify if retention matches or exceeds the liquid diamond and burning ice performance benchmarks.",
+  "experiment": "Test a 20-second cinematic space survival narrative focusing on rogue interstellar planets to determine if existential dread combined with speculative astrobiology drives higher comment engagement than planetary weather facts.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-25T06:37:47.380252+00:00"
+  "generated_at": "2026-12-25T15:01:12.529526+00:00"
 }
