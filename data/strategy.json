@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance dataset clearly shows that high-concept 'What If' space scenarios and extreme planetary facts (specifically involving rare materials, extreme environments, or unusual physical dimensions) massively outperform standard informational shorts. Videos featuring speculative or extreme planetary mechanics—such as liquid diamond planets, dark planets, and extreme time dilation—drive the highest absolute views and exceptionally strong engagement ratios (likes-per-view up to ~3.7% and healthy comment interaction). Conversely, standard biological facts or psychological tips exhibit lower velocity in comparison.",
+  "overall_summary": "Analysis of deduplicated YouTube Shorts performance reveals a clear dominance in space, planetary anomalies, and extreme 'What If' scenarios published within the last 3 to 4 months. Specifically, content exploring unusual planetary physics (e.g., liquid diamond planets, extreme weather like diamond/ruby rain, dark planets) generates significantly higher views-per-day and engagement (likes-per-view) compared to standard biological or psychological facts. Recent 7-day performance metrics show that high-stakes speculative space framing combined with high-curiosity hooks outperforms standard descriptive titles.",
   "winning_patterns": [
     {
-      "pattern": "Speculative 'What If' Space Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Darkest Planet?' (YlDuGu1vzAg) generated strong view counts (1029 and 833 views respectively) with high engagement (38 likes, 2 comments).",
-      "action": "Produce more high-stakes speculative cosmic scenarios ('What If') that place the viewer directly into unimaginable or extreme physical environments."
+      "pattern": "Speculative 'What If' Planetary Immersion",
+      "evidence": "Videos featuring 'What If You Fell Into...' formats (e.g., IYuce8vaU3Y with 1,029 views, 8KEl0_pJ_68 with 975 views, YlDuGu1vzAg with 833 views) consistently drive top-tier view velocity and strong like ratios.",
+      "action": "Produce more high-stakes speculative physics scenarios where the viewer is placed directly into an extreme alien environment."
     },
     {
-      "pattern": "Extreme Planetary & Cosmic Anomalies",
-      "evidence": "Titles detailing bizarre planetary conditions—such as TrES-2b ('The Planet Darker Than Coal', v1rrcZLdp4U) with 1035 views/36 likes, and Venus's day/year anomaly (A9Qa-RmuOr0) with 981 views/21 likes—consistently dominate top-tier performance.",
-      "action": "Focus future space content on bizarre exoplanets with extreme meteorological or physical properties (e.g., extreme pressure, dark matter interaction, or unusual orbits)."
+      "pattern": "Bizarre Alien Weather and Composition Extremes",
+      "evidence": "Titles detailing extreme planetary phenomena like supersonic rubies (QXuqYERlqSo), dark coal-like reflectivity (v1rrcZLdp4U), or burning ice (vWd0uYcEGh4) attract over 1,000 views with strong engagement.",
+      "action": "Focus future scripts on rare, counterintuitive cosmic materials and bizarre meteorological phenomena on newly discovered exoplanets."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-Stakes Psychological Tips",
-      "evidence": "Content focusing on minor psychological hacks or common brain trivia (e.g., 'The Psychological Trick to Stop Songs Stuck in Your Head', ef3ND4qiRHc) yielded lower views (71) and lower overall momentum.",
-      "action": "Deprioritize minor everyday psychological tips in favor of high-impact, mind-bending cosmic and physical phenomena."
+      "pattern": "Generic Psychological or Self-Help Facts",
+      "evidence": "Videos focusing on internal human experiences like songs stuck in the head (ef3ND4qiRHc, Jc04LVKNd2s) or fake memories (2fqaGqfsR4A, r43-7nSn8SQ) exhibit low view counts (<100 views) and near-zero engagement.",
+      "action": "Deprioritize psychological trivia shorts unless tied to high-production AI micro-dramas or high-concept mysteries."
     },
     {
-      "pattern": "Repetitive Common Animal Facts",
-      "evidence": "Standard animal facts (e.g., 'Octopuses Have THREE Hearts', AXAfwrzzEdU) show flattening or lower relative engagement compared to the booming space and exoplanet categories.",
-      "action": "If exploring animals, pivot strictly toward cinematic animal survival or prehistoric apex predators rather than basic trivia."
+      "pattern": "Flat Declarative Statements Without Curiosity Openers",
+      "evidence": "Simple declarative titles like 'Octopuses Have THREE Hearts' (AXAfwrzzEdU) plateau quickly compared to question-based or shocking contrast hooks.",
+      "action": "Ensure every title utilizes an active curiosity gap, paradox, or direct immersive challenge ('What If...') rather than a static textbook fact."
     }
   ],
   "next_video": {
-    "category": "Space & Astronomy",
-    "hook_style": "What If Speculative Scenario",
-    "concept": "What If You Fell Into the Coldest Place in the Universe (The Boomerang Nebula)",
-    "opening_direction": "Start with an immediate sensory shock about absolute zero, instantly freezing anything in milliseconds.",
-    "twist_direction": "Reveal that this nebula is actually colder than the background radiation of the expanding universe itself, defying thermodynamic expectations.",
-    "duration_seconds": 21,
+    "category": "space",
+    "hook_style": "What If immersion challenge",
+    "concept": "What happens to the human body if you stood on a rogue planet wandering through interstellar space with no star?",
+    "opening_direction": "Start with total pitch blackness and absolute sub-zero temperature, challenging the viewer to imagine being completely untethered from any solar system.",
+    "twist_direction": "Reveal that billions of these dark, starless worlds drift through the galaxy in complete isolation, outnumbering stars.",
+    "duration_seconds": 15,
     "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high-performing 'What If' space format and extreme temperature hook styles seen in top hits like 'The Star Colder Than Ice' and liquid diamond planet scenarios.",
+    "reason": "Capitalizes on the proven high performance of dark planet / extreme cosmic survival formats while introducing a completely fresh celestial phenomenon (rogue nomad planets) not yet covered in the channel history.",
     "fresh_topic_constraints": [
-      "Must not feature diamond planets, TrES-2b, Venus, or space silence.",
-      "Must introduce a completely unique cosmic location (Boomerang Nebula / cosmic microwave background extremes).",
-      "Must maintain factual scientific accuracy while maximizing cinematic tension."
+      "Must not feature black holes, gas giants previously mentioned, diamond planets, or standard terrestrial planets.",
+      "Must focus strictly on interstellar rogue planets / nomad worlds.",
+      "Must avoid any reuse of phrasing from past titles."
     ]
   },
-  "experiment": "Test a 21-second 'What If' space survival scenario featuring an extreme physical environment against a standard static fact video to confirm if immersive second-person perspective drives higher 7-day velocity.",
+  "experiment": "Test a 15-second high-pacing rogue planet narrative featuring rapid visual transitions from a sunlit Earth to absolute interstellar darkness, measuring whether the drop in runtime increases audience retention compared to 21-second planetary shorts.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-26T19:31:08.129155+00:00"
+  "generated_at": "2026-12-26T23:50:37.714239+00:00"
 }
