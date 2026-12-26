@@ -1,47 +1,49 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplication of the observational data reveals that extreme cosmic anomalies and 'What If' planetary immersion scenarios drive the highest view counts and strongest engagement ratios (likes-per-view), specifically for recent late September releases. Space and astronomy topics significantly outperform general psychology or standard animal facts in velocity.",
+  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a massive performance divide: extreme exoplanetary survival and 'What If You Fell Into...' scenarios consistently lead the channel, generating 700 to 1,050+ views and 20 to 38 likes per video (e.g., Liquid Diamond, TrES-2b, Burning Ice). Conversely, generic psychology facts ('Fake Memories', earworm loops) and repetitive low-stakes science trivia struggle severely to break 50 views. High engagement correlates strongly with 19-21 second immersive exoplanet hazards.",
   "winning_patterns": [
     {
-      "pattern": "What If Planetary Immersion / Extreme Space Environments",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Planet of Burning Ice?' (8KEl0_pJ_68) generated top-tier views (~1,029 and ~975) with high like counts (38 and 18) within a short timeframe.",
-      "action": "Produce more hypothetical sensory immersion scenarios dealing with extreme, bizarre planetary physics (e.g., extreme pressure, weird states of matter, exotic astronomical bodies)."
+      "pattern": "First-Person Hazard & 'What If You Fell Into...' Hooks",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Darkest Planet?' (833 views, 16 likes) dominate both view counts and engagement ratios.",
+      "action": "Center script framing around direct second-person immersion ('What happens the second your suit touches down on...') paired with extreme planetary conditions."
     },
     {
-      "pattern": "Counter-Intuitive Cosmic Trivia & Superlatives",
-      "evidence": "Titles featuring paradoxes or extreme records such as 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0) and 'The Planet Darker Than Coal: TrES-2b' (v1rrcZLdp4U) pulled over 980-1,035 views with exceptional engagement.",
-      "action": "Focus hooks on bizarre astronomical facts that defy standard human intuition or scale expectations."
+      "pattern": "Lethal & Exotic Celestial Extremes (Exoplanet Exploration)",
+      "evidence": "Videos covering extreme astronomical phenomena (TrES-2b at 1,035 views, Planet of Burning Ice at 1,057 views, Supersonic Rubies at 725 views) consistently achieve 5-10x higher volume than Earth-bound trivia.",
+      "action": "Target bizarre, verified exoplanets featuring lethal visual anomalies (radiation, rogue drift, atmospheric violence) rather than standard planetary facts."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-Engagement Psychology & Brain Hacks",
-      "evidence": "Topics like 'Your Brain Can Create Fake Memories' (2fqaGqfsR4A, r43-7nSn8SQ) and 'The Real Reason Songs Get Stuck In Your Head' (Jc04LVKNd2s) stalled heavily with single-digit to low double-digit views and zero engagement.",
-      "action": " Deprioritize standard internal psychology/brain-hack micro-stories unless framed through a high-stakes, cinematic mystery or extreme 'what-if' lens."
+      "pattern": "Generic Brain & Psychology Trivia",
+      "evidence": "Titles like 'Your Brain Can Create Fake Memories' (5 to 10 views across multiple re-posts) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) showed near-zero traction.",
+      "action": "Retire passive psychological trivia hooks; replace with visceral, high-stakes science or mystery narratives."
     },
     {
-      "pattern": "Stale Animal / Basic Fact Repetition",
-      "evidence": "Repeated standard facts about animals (e.g., 'Octopuses Have THREE Hearts') have lower daily velocity compared to high-concept space phenomena.",
-      "action": "Shift animal and science concepts away from basic trivia toward cinematic survival or extreme evolutionary adaptations."
+      "pattern": "Repeated Uploads of Unaltered Concepts",
+      "evidence": "Multiple identical concepts ('Why Space Is Completely Silent', 'Your Brain Can Create Fake Memories') experienced diminishing or flat performance on repeated attempts.",
+      "action": "Ensure 100% topic freshness on every release and avoid reposting variations of previously covered subjects."
     }
   ],
   "next_video": {
-    "category": "Space",
-    "hook_style": "What If sensory immersion / extreme physics",
-    "concept": "What If You Fell Into a Star Made Entirely of Liquid Neon?",
-    "opening_direction": "Start mid-action falling through a blinding neon-glow atmosphere with a visceral description of crushing invisible pressure.",
-    "twist_direction": "Reveal that you aren't burning up from heat, but instantly freezing and dissolving as the neon acts as a bizarre quantum fluid.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 2:00 PM EST",
-    "reason": "Capitalizes on the proven high-performing 'What If' planetary/substance immersion format while introducing a completely fresh astronomical entity (liquid neon star) not present in the published history.",
+    "category": "what-if scenarios",
+    "hook_style": "Second-Person Visceral Immersion",
+    "concept": "What happens if an astronaut gets stranded on a rogue 'zombie planet' orbiting a pulsar (PSR B1257+12 / Draugr), surviving in perpetual darkness bathed in lethal radiation and ghost auroras.",
+    "opening_direction": "High-contrast visual of a dark, frozen world illuminated only by violent ultraviolet strobes from a dead star, opening with: 'If you stepped out on Draugr, the zombie planet, death wouldn't come from the cold.'",
+    "twist_direction": "Reveal that the pulsar's lethal gamma-ray pulses would turn your retinas into blinding flashbulbs before your electronics fry and the ground vaporizes beneath your boots.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 PM - 02:00 PM UTC",
+    "reason": "Leverages the proven 'What If / Survival' hook format on an untouched, verified cosmic nightmare topic that aligns directly with Factverse's highest-converting audience segment.",
     "fresh_topic_constraints": [
-      "Do not use diamonds, burning ice, dark planets, or molten iron.",
-      "Must feature a newly introduced astronomical concept.",
-      "Keep pacing under 16 seconds with a hard visual hook in the first 2 seconds."
+      "No diamond planets (55 Cancri e)",
+      "No burning ice (Gliese 436b)",
+      "No TrES-2b or coal/darkest planet",
+      "No ruby rain (HAT-P-7b) or glass rain (HD 189733b)",
+      "No molten iron (WASP-76b) or Saturn ring comparisons"
     ]
   },
-  "experiment": "A/B test a 'What If' extreme space immersion hook against a direct cosmic superlative hook ('The Universe's Deadliest Zone') to determine if second-person hypothetical scenarios continue to out-convert direct factual statements.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-25T20:44:33.644875+00:00"
+  "experiment": "Test pairing the winning 'What If You Fell Into...' framing with a cinematic cosmic horror tone (pulsar zombie planet) at precisely 21 seconds to evaluate if visual tension lifts completion rate past 80%.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-26T01:27:07.485200+00:00"
 }
