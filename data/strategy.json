@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplicated performance data clearly highlights that space and planetary 'What If' scenarios are dominating audience interest and engagement for FACTVERSE. Videos utilizing immersive hypothetical planetary scenarios (e.g., liquid diamond, burning ice, extreme weather like ruby rain and dark planets) achieve significantly higher views-per-day and like-to-view ratios compared to older or standard fact formats. Conversely, dry psychological trick or historical mystery formats from early September underperformed in relative velocity.",
+  "overall_summary": "Analysis of the deduplicated performance dataset clearly shows that high-concept 'What If' space scenarios and extreme planetary facts (specifically involving rare materials, extreme environments, or unusual physical dimensions) massively outperform standard informational shorts. Videos featuring speculative or extreme planetary mechanics—such as liquid diamond planets, dark planets, and extreme time dilation—drive the highest absolute views and exceptionally strong engagement ratios (likes-per-view up to ~3.7% and healthy comment interaction). Conversely, standard biological facts or psychological tips exhibit lower velocity in comparison.",
   "winning_patterns": [
     {
-      "pattern": "Hypothetical Planetary 'What If' Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Planet of Burning Ice?' (8KEl0_pJ_68) achieved massive traction with over 1,000 and 975 views respectively, combined with strong like counts (38 and 18 likes).",
-      "action": "Double down on high-stakes, experiential space scenarios ('What If You Fell Into...') focusing on surreal cosmic environments."
+      "pattern": "Speculative 'What If' Space Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Darkest Planet?' (YlDuGu1vzAg) generated strong view counts (1029 and 833 views respectively) with high engagement (38 likes, 2 comments).",
+      "action": "Produce more high-stakes speculative cosmic scenarios ('What If') that place the viewer directly into unimaginable or extreme physical environments."
     },
     {
-      "pattern": "Extreme Cosmic Weather and Rare Planet Physics",
-      "evidence": "Titles detailing bizarre planetary conditions such as 'The Planet Darker Than Coal' (v1rrcZLdp4U) and 'This Planet Rains Supersonic Rubies!' (QXuqYERlqSo) generated rapid traction (>700-1000 views) and strong engagement.",
-      "action": "Produce more short-form explorations of bizarre exoplanets with extreme atmospheric phenomena using vivid sensory language."
+      "pattern": "Extreme Planetary & Cosmic Anomalies",
+      "evidence": "Titles detailing bizarre planetary conditions—such as TrES-2b ('The Planet Darker Than Coal', v1rrcZLdp4U) with 1035 views/36 likes, and Venus's day/year anomaly (A9Qa-RmuOr0) with 981 views/21 likes—consistently dominate top-tier performance.",
+      "action": "Focus future space content on bizarre exoplanets with extreme meteorological or physical properties (e.g., extreme pressure, dark matter interaction, or unusual orbits)."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Static Psychological Tricks & Earworms",
-      "evidence": "Content like 'The Psychological Trick to Stop Songs Stuck in Your Head' (ef3ND4qiRHc) and brain-related micro-facts stalled below 80 views and minimal interaction.",
-      "action": "Deprioritize standard psychological tips unless framed through a high-stakes, bizarre neurological or sci-fi survival lens."
+      "pattern": "Low-Stakes Psychological Tips",
+      "evidence": "Content focusing on minor psychological hacks or common brain trivia (e.g., 'The Psychological Trick to Stop Songs Stuck in Your Head', ef3ND4qiRHc) yielded lower views (71) and lower overall momentum.",
+      "action": "Deprioritize minor everyday psychological tips in favor of high-impact, mind-bending cosmic and physical phenomena."
     },
     {
-      "pattern": "Low-Stakes Historical/Biological Trivia",
-      "evidence": "Older history and basic animal trivia formats (e.g., general octopus facts or 2000-year-old mysteries without visual spectacles) saw flat view velocity (<150 views).",
-      "action": "Pivot animal and history content toward cinematic survival or extreme evolutionary anomalies rather than simple educational trivia."
+      "pattern": "Repetitive Common Animal Facts",
+      "evidence": "Standard animal facts (e.g., 'Octopuses Have THREE Hearts', AXAfwrzzEdU) show flattening or lower relative engagement compared to the booming space and exoplanet categories.",
+      "action": "If exploring animals, pivot strictly toward cinematic animal survival or prehistoric apex predators rather than basic trivia."
     }
   ],
   "next_video": {
-    "category": "Space & Science",
-    "hook_style": "Hypothetical Survival Scenario",
-    "concept": "What If You Fell Into the Coldest Known Planet in the Universe (OGLE-2005-BLG-390Lb)?",
-    "opening_direction": "Start instantly with the terrifying sensation of dropping into a world colder than liquid nitrogen where your breath freezes solid in milliseconds.",
-    "twist_direction": "Reveal that the planet's core is so frozen it defies normal planetary heat physics, turning the ground into solid, jagged glass-nitrogen mountains.",
+    "category": "Space & Astronomy",
+    "hook_style": "What If Speculative Scenario",
+    "concept": "What If You Fell Into the Coldest Place in the Universe (The Boomerang Nebula)",
+    "opening_direction": "Start with an immediate sensory shock about absolute zero, instantly freezing anything in milliseconds.",
+    "twist_direction": "Reveal that this nebula is actually colder than the background radiation of the expanding universe itself, defying thermodynamic expectations.",
     "duration_seconds": 21,
-    "posting_window": "12:00 UTC - 14:00 UTC",
-    "reason": "Capitalizes on the proven high-performing 'What If You Fell Into...' and extreme cold/planet physics formats that drove top engagement in the latest dataset.",
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Capitalizes on the proven high-performing 'What If' space format and extreme temperature hook styles seen in top hits like 'The Star Colder Than Ice' and liquid diamond planet scenarios.",
     "fresh_topic_constraints": [
-      "Must not use diamond, burning ice, dark planet, glass rain, or ruby rain topics.",
-      "Must feature a newly introduced exoplanet (OGLE-2005-BLG-390Lb) not previously covered.",
-      "Must maintain high visual descriptive pacing optimized for a 21-second YouTube Short."
+      "Must not feature diamond planets, TrES-2b, Venus, or space silence.",
+      "Must introduce a completely unique cosmic location (Boomerang Nebula / cosmic microwave background extremes).",
+      "Must maintain factual scientific accuracy while maximizing cinematic tension."
     ]
   },
-  "experiment": "Test a high-stakes space 'What If' scenario focusing on extreme sub-zero planetary environments against our baseline high-performing diamond/ice planet formats to see if freeze-survival hooks outperform melting/heat hooks.",
+  "experiment": "Test a 21-second 'What If' space survival scenario featuring an extreme physical environment against a standard static fact video to confirm if immersive second-person perspective drives higher 7-day velocity.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-26T15:01:21.145583+00:00"
+  "generated_at": "2026-12-26T19:31:08.129155+00:00"
 }
