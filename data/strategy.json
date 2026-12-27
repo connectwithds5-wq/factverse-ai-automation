@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of deduplicated YouTube Shorts performance reveals a clear dominance in space, planetary anomalies, and extreme 'What If' scenarios published within the last 3 to 4 months. Specifically, content exploring unusual planetary physics (e.g., liquid diamond planets, extreme weather like diamond/ruby rain, dark planets) generates significantly higher views-per-day and engagement (likes-per-view) compared to standard biological or psychological facts. Recent 7-day performance metrics show that high-stakes speculative space framing combined with high-curiosity hooks outperforms standard descriptive titles.",
+  "overall_summary": "Analysis of the deduplicated performance data reveals that extreme cosmic scenarios ('What If You Fell Into...' format) and bizarre planetary extremes (liquid diamond, burning ice, dark planets) significantly outperform standard psychological tricks or minor biology facts, driving higher view velocity and engagement (likes-per-view).",
   "winning_patterns": [
     {
-      "pattern": "Speculative 'What If' Planetary Immersion",
-      "evidence": "Videos featuring 'What If You Fell Into...' formats (e.g., IYuce8vaU3Y with 1,029 views, 8KEl0_pJ_68 with 975 views, YlDuGu1vzAg with 833 views) consistently drive top-tier view velocity and strong like ratios.",
-      "action": "Produce more high-stakes speculative physics scenarios where the viewer is placed directly into an extreme alien environment."
+      "pattern": "Hypothetical Cosmic Disaster Scenarios ('What If You Fell Into...')",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Planet of Burning Ice?' (8KEl0_pJ_68) generated over 970-1000+ views and high engagement relative to channel averages.",
+      "action": "Double down on hypothetical immersive space scenarios involving extreme physics, utilizing second-person peril to immediately hook viewers."
     },
     {
-      "pattern": "Bizarre Alien Weather and Composition Extremes",
-      "evidence": "Titles detailing extreme planetary phenomena like supersonic rubies (QXuqYERlqSo), dark coal-like reflectivity (v1rrcZLdp4U), or burning ice (vWd0uYcEGh4) attract over 1,000 views with strong engagement.",
-      "action": "Focus future scripts on rare, counterintuitive cosmic materials and bizarre meteorological phenomena on newly discovered exoplanets."
+      "pattern": "Bizarre Planetary Extremes & Rare Weather",
+      "evidence": "Titles detailing extreme planetary conditions such as 'The Planet Darker Than Coal: TrES-2b' (v1rrcZLdp4U) and 'This Planet Rains Supersonic Rubies!' (QXuqYERlqSo) captured top-tier view counts.",
+      "action": "Focus on lesser-known exoplanets with terrifying or mesmerizing weather and surface properties."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Psychological or Self-Help Facts",
-      "evidence": "Videos focusing on internal human experiences like songs stuck in the head (ef3ND4qiRHc, Jc04LVKNd2s) or fake memories (2fqaGqfsR4A, r43-7nSn8SQ) exhibit low view counts (<100 views) and near-zero engagement.",
-      "action": "Deprioritize psychological trivia shorts unless tied to high-production AI micro-dramas or high-concept mysteries."
+      "pattern": "Abstract Psychological & Cognitive Trivia",
+      "evidence": "Videos focusing on internal brain phenomena and psychological tricks (e.g., 'Your Brain Can Create Fake Memories', 'The Psychological Trick to Stop Songs Stuck in Your Head') showed severely lagging view counts (5 to 71 views).",
+      "action": "Deprioritize internal psychology micro-facts unless framed as a high-stakes survival or physical mystery."
     },
     {
-      "pattern": "Flat Declarative Statements Without Curiosity Openers",
-      "evidence": "Simple declarative titles like 'Octopuses Have THREE Hearts' (AXAfwrzzEdU) plateau quickly compared to question-based or shocking contrast hooks.",
-      "action": "Ensure every title utilizes an active curiosity gap, paradox, or direct immersive challenge ('What If...') rather than a static textbook fact."
+      "pattern": "Low-Stakes Common Biology Facts",
+      "evidence": "Standard animal facts like octopuses having three hearts or general longevity facts achieved weak momentum compared to cosmic content.",
+      "action": "Avoid standard textbook biology facts; shift animal content toward cinematic survival or extreme evolutionary anomalies."
     }
   ],
   "next_video": {
-    "category": "space",
-    "hook_style": "What If immersion challenge",
-    "concept": "What happens to the human body if you stood on a rogue planet wandering through interstellar space with no star?",
-    "opening_direction": "Start with total pitch blackness and absolute sub-zero temperature, challenging the viewer to imagine being completely untethered from any solar system.",
-    "twist_direction": "Reveal that billions of these dark, starless worlds drift through the galaxy in complete isolation, outnumbering stars.",
+    "category": "Space",
+    "hook_style": "Hypothetical Peril / Extreme Physics",
+    "concept": "What happens if you fall into a rogue planet hurtling through interstellar space with no star?",
+    "opening_direction": "Start in absolute pitch blackness with a sudden freezing sensation as core gravity pulls you downward.",
+    "twist_direction": "Reveal that the planet has no core warmth, encasing falling matter in perpetual liquid nitrogen ice.",
     "duration_seconds": 15,
     "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high performance of dark planet / extreme cosmic survival formats while introducing a completely fresh celestial phenomenon (rogue nomad planets) not yet covered in the channel history.",
+    "reason": "Leverages the proven high-performing 'What If You Fell Into...' cosmic extreme formula that consistently outperforms standard space facts.",
     "fresh_topic_constraints": [
-      "Must not feature black holes, gas giants previously mentioned, diamond planets, or standard terrestrial planets.",
-      "Must focus strictly on interstellar rogue planets / nomad worlds.",
-      "Must avoid any reuse of phrasing from past titles."
+      "Must not mention diamond planets, burning ice, TrES-2b, or J1407b",
+      "Must feature a completely new rogue exoplanet scenario",
+      "Keep duration tight under 20 seconds for optimal loop retention"
     ]
   },
-  "experiment": "Test a 15-second high-pacing rogue planet narrative featuring rapid visual transitions from a sunlit Earth to absolute interstellar darkness, measuring whether the drop in runtime increases audience retention compared to 21-second planetary shorts.",
+  "experiment": "Test a space scenario featuring an entirely undiscovered class of exoplanet (Rogue Planet) against the proven 'Liquid Diamond' format to see if extreme isolation drives higher retention than extreme material wealth.",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-26T23:50:37.714239+00:00"
+  "generated_at": "2026-12-27T06:11:34.663027+00:00"
 }
