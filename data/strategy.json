@@ -1,47 +1,46 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a stark performance bifurcation. First-person sensory 'What If You Fell Into...' extreme space scenarios and dramatic exoplanet anomalies dominate the channel, averaging 700-1,000+ views with high like ratios (3.5%+) and comment engagement. Conversely, generic psychology trivia ('Fake Memories', 'Earworms') and recycled biology facts ('Octopuses Have Three Hearts') consistently stall under 100 views.",
+  "overall_summary": "Analysis of the recent observation windows reveals that space and planetary extreme scenarios ('What If' / bizarre exoplanets) significantly outperform other categories in views-per-day, likes-per-view, and engagement. Specifically, high-performing videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'The Planet Darker Than Coal: TrES-2b' (v1rrcZLdp4U) demonstrate that hypothetical interactive hooks combined with extreme astrophysical facts drive the highest retention and engagement. Older psychology and animal facts show lower velocity.",
   "winning_patterns": [
     {
-      "pattern": "First-Person Immersion & Cosmic Danger ('What If You Fell Into...')",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice' (975 views, 18 likes) dramatically outperform third-person trivia.",
-      "action": "Frame extreme astrophysical phenomena through direct second-person survival lenses, focusing on the sensory physics of extreme environments."
+      "pattern": "Hypothetical Extreme Scenario ('What If You Fell Into...')",
+      "evidence": "Videos featuring 'What If You Fell Into...' format on exotic planets (e.g., IYuce8vaU3Y, 8KEl0_pJ_68) achieved the highest view counts (975–1029 views) and strongest like-per-view ratios among recent uploads.",
+      "action": "Double down on hypothetical immersive space scenarios involving extreme planetary physics."
     },
     {
-      "pattern": "20–21 Second Pacing for High-Stakes Storytelling",
-      "evidence": "Top 5 performers ('TrES-2b', 'Liquid Diamond Planet', 'Burning Ice', 'Venus', 'Darkest Planet') all sit between 19 and 21 seconds, allowing narrative tension to build compared to sub-16-second clips.",
-      "action": "Lock duration to 19–21 seconds, pacing the script with an instant hook, 2 escalation beats, and a mind-bending twist at second 17."
+      "pattern": "Bizarre Exoplanet Extremes ('The Planet That...')",
+      "evidence": "Exoplanet spotlights such as TrES-2b (v1rrcZLdp4U with 1035 views) and Supersonic Ruby Rain (QXuqYERlqSo) consistently outperform generic space facts.",
+      "action": "Focus future space content on extreme, visually distinct exoplanets with bizarre physical phenomena."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Psychology & Overused Brain Facts",
-      "evidence": "'Your Brain Can Create Fake Memories' (5–53 views), 'Songs Stuck In Your Head' (17–71 views), and 'Your Brain Is Hiding This' (38 views) represent the channel's worst retention and zero comment activity.",
-      "action": "Halt standalone psychological trivia unless integrated into high-stakes historical or survival micro-dramas."
+      "pattern": "Psychology and Memory Tricks",
+      "evidence": "Videos focusing on psychological tricks and brain memory (e.g., 5AN7LUgqarc, ef3ND4qiRHc) stagnated with low view counts (53–71 views) and minimal engagement.",
+      "action": "Deprioritize psychology micro-facts and shift production bandwidth entirely toward winning space and planet formats."
     },
     {
-      "pattern": "Direct Topic Repetition without New Angles",
-      "evidence": "Publishing multiple variants of 'Why Space Is Completely Silent' (34 to 220 views) and 'Octopuses Have THREE Hearts' (118 to 363 views) yielded diminishing returns.",
-      "action": "Strictly enforce topic cooldowns; never republish identical fact premises within 60 days."
+      "pattern": "Static Biological Trivia",
+      "evidence": "Simple animal anatomy facts (e.g., AXAfwrzzEdU, 1Bm0zw_qAAg) generated lower engagement velocities compared to dynamic space scenarios.",
+      "action": "Avoid standard animal trivia unless framed within a high-stakes cinematic survival or extreme environment context."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "Visceral Sensory Jeopardy",
-    "concept": "What would happen to the human body if you stood within 1,000 miles of a Magnetar.",
-    "opening_direction": "Instant visual of a pitch-black cosmic entity pulsating with visible magnetic distortion waves, paired with the hook: 'If you were 1,000 miles away from a Magnetar, you wouldn't get crushed—your atoms would literally dissolve.'",
-    "twist_direction": "Reveal that before the radiation even hits, the magnetic field is so violent that every bioelectric signal in your nervous system instantly scrambles, wiping your consciousness before your body disintegrates.",
+    "category": "space",
+    "hook_style": "Hypothetical immersive danger hook ('What if you...')",
+    "concept": "Stepping onto the hottest known exoplanet where metal vaporizes and condenses into mirrors",
+    "opening_direction": "Start mid-action on a blindingly reflective alien world where the ground is literally liquid-to-solid mirrored glass.",
+    "twist_direction": "Reveal that the planet's extreme winds push clouds of vaporized titanium faster than a fighter jet, stripping anything on the surface down to atoms.",
     "duration_seconds": 21,
-    "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Leverages the proven high-converting 'What If' cosmic danger mechanic while targeting an untouched, terrifying astronomical entity (Magnetar SGR 1806-20) instead of repeated exoplanets.",
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Capitalizes on the proven high performance of extreme exoplanet 'What If' scenarios while introducing a fresh scientific phenomenon not yet covered.",
     "fresh_topic_constraints": [
-      "No mention of diamond rain, burning ice, TrES-2b, Venus, or WASP-76b",
-      "Focus entirely on extreme magnetic destruction and atomic physics",
-      "Keep pacing under 21 seconds with second-person sensory immersion"
+      "Must not feature diamonds, coal, black planets, or burning ice.",
+      "Must introduce a newly researched exoplanet with unique atmospheric physics."
     ]
   },
-  "experiment": "Test whether framing extreme cosmic physics as sensory body horror ('your atoms dissolving') yields a higher like-to-view ratio (>4%) and sparks comment debates compared to exoplanet travel narratives.",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-27T19:02:55.784154+00:00"
+  "experiment": "A/B test a hypothetical immersive space scenario ('What if you...') against a straight documentary-style exoplanet fact to measure retention impact on the 21-second format.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-27T23:03:21.685070+00:00"
 }
