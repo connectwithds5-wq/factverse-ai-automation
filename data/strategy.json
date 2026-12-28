@@ -1,47 +1,49 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplicated analysis of the FACTVERSE data reveals that space-based 'What If' scenarios and extreme planetary facts (specifically focusing on exotic environments like liquid diamond worlds, dark planets, and unusual weather phenomena) consistently drive the highest engagement velocity, likes-per-view, and recent 7-day retention traction compared to biology or psychology micro-facts.",
+  "overall_summary": "Deduplicating 94 observation records yielded 47 distinct Shorts. Extreme space anomalies combined with the 'What If You Fell Into...' second-person speculative framing dominate channel engagement, routinely driving 800-1,050+ views and 3.5%+ like ratios. Conversely, cognitive psychology/brain trivia and low-effort direct re-uploads suffer from severe audience fatigue and fail to break 100 views.",
   "winning_patterns": [
     {
-      "pattern": "Extreme Planetary & 'What If' Space Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Darkest Planet?' (YlDuGu1vzAg) generated over 1,000 and 800 views respectively with exceptionally high like ratios (e.g., 38 likes on 1,029 views), outperforming older static space facts.",
-      "action": "Double down on hypothetical space scenarios involving extreme planetary survival or bizarre physics (e.g., 'What If' formats) rather than standard encyclopedic facts."
+      "pattern": "Second-Person 'What If You Fell Into...' Extreme Planetary Scenarios",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) deliver 5x-10x the median channel view count.",
+      "action": "Maintain the visceral second-person survival immersion while expanding into unvisited, visually striking astronomical environments."
     },
     {
-      "pattern": "Bizarre Weather and Material Phenomenon on Exoplanets",
-      "evidence": "Titles detailing surreal conditions such as 'The Planet Darker Than Coal' (v1rrcZLdp4U) and 'This Planet Rains Supersonic Rubies!' (QXuqYERlqSo) captured high view counts (725+ to 1,035 views) and strong viewer interaction.",
-      "action": "Produce more short-form content highlighting extreme cosmic weather and physics anomalies that challenge common human perception."
+      "pattern": "Exoplanet Extreme Physics with Tangible Sensory Hooks",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) outperform static science trivia by anchoring abstract astrophysics to tangible sensations (pure pitch black, razor-sharp gems).",
+      "action": "Select extreme celestial bodies with evocative, visceral environmental hazards (vaporizing metals, radioactive radiation belts, supersonic winds)."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Psychology & General Fact Micro-shorts",
-      "evidence": "Topics centered around memory, songs stuck in the head, and basic human brain tricks (e.g., ef3ND4qiRHc, 5AN7LUgqarc, Jc04LVKNd2s) stagnated significantly in the sub-50 to 150 view range with zero to minimal likes.",
-      "action": "Deprioritize standard psychological tricks and general human biology facts unless framed through an extreme, high-stakes cinematic narrative."
+      "pattern": "Repetitive Static Psychology & Brain Trivia",
+      "evidence": "Multiple uploads of 'Your Brain Can Create Fake Memories' achieved only 5, 10, and 53 views with 0 likes. 'Your Brain Is Hiding This From You' plateaued at 38 views.",
+      "action": "Retire passive cognitive psychology trivia Shorts unless paired with an interactive sensory hook or visual mystery narrative."
     },
     {
-      "pattern": "Stale Animal Facts Without Extreme Survival Hooks",
-      "evidence": "Standard animal facts such as 'Octopuses Have THREE Hearts' (AXAfwrzzEdU) plateaued quickly despite repeated publishing windows, showing lower engagement velocity than space scenarios.",
-      "action": "Pivot animal content strictly toward cinematic animal survival or prehistoric scale comparisons rather than basic trivia."
+      "pattern": "Identical Topic Re-uploading Without Visual or Narrative Variation",
+      "evidence": "'Why Space Is Completely Silent' was uploaded three times with declining impact (220 -> 87 -> 34 views); 'Octopuses Have THREE Hearts' repeated with flat returns.",
+      "action": "Enforce strict fresh-topic filters; never re-upload verbatim facts across short time horizons."
     }
   ],
   "next_video": {
-    "category": "Space & Astronomy",
-    "hook_style": "What If / Extreme Physics Scenario",
-    "concept": "What If You Stepped Onto a Planet Made Entirely of Boiling Ice?",
-    "opening_direction": "Start mid-action inside a blinding, pressurized blizzard of superheated ice crystals.",
-    "twist_direction": "Reveal that the ice isn't cold; it's locked in a solid state entirely due to crushing core gravity despite temperatures hotter than an oven.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 2:00 PM UTC",
-    "reason": "Capitalizes on the proven high-performing 'What If' planet format while introducing a fresh physical paradox (hot ice under pressure) that drives 15-second loop retention.",
+    "category": "what-if scenarios",
+    "hook_style": "Visceral sensory second-person speculative hook",
+    "concept": "What would happen to the human body falling through the atmosphere of KELT-9b, an ultra-hot Jupiter where surface heat rips atomic molecules apart and creates a vaporized iron comet tail.",
+    "opening_direction": "Visual: Rapid plunge from dark vacuum into an blinding ultraviolet furnace. Hook line: 'If you fell into KELT-9b, you wouldn't just burn—your molecules would literally be torn apart into raw atoms.'",
+    "twist_direction": "Reveal that despite being a planet, it burns hotter than 80% of all stars in the galaxy, leaving a glowing comet-like tail millions of miles long as its own atmosphere boils into space.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 PM - 02:00 PM UTC",
+    "reason": "Leverages the proven 'What If You Fell Into...' framing that generated the channel's top two performers (1,029 and 975 views) while introducing a completely fresh astronomical phenomenon (KELT-9b's molecular dissociation) that avoids duplicate topics.",
     "fresh_topic_constraints": [
-      "Must not reuse diamond planets, glass rain, dark planets (TrES-2b), or molten iron rain.",
-      "Must feature an entirely new exoplanet or astrophysical phenomenon not present in the published history.",
-      "Strictly factual astrophysical science with no fictional framing."
+      "Do NOT use TrES-2b / darkest planet",
+      "Do NOT use 55 Cancri e / diamond planets",
+      "Do NOT use Gliese 436b / burning ice",
+      "Do NOT reuse raining glass, rubies, or molten iron exoplanets",
+      "Do NOT reuse octopus hearts, silent space, fake memories, or head aging faster than feet"
     ]
   },
-  "experiment": "Test a 15-second high-velocity space 'What If' scenario using rapid-fire visual scaling in the first 2 seconds compared to a standard slow-reveal narrative to measure immediate audience retention drop-off.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-28T03:00:39.879406+00:00"
+  "experiment": "A/B test audio soundscape: compare deep cinematic bass drops with roaring solar wind FX against traditional upbeat voiceover background music to measure 3-second retention on high-intensity exoplanet hooks.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-28T12:02:16.997408+00:00"
 }
