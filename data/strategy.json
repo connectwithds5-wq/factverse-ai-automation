@@ -1,47 +1,47 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a distinct performance divide. The channel's strongest drivers are extreme exoplanetary what-if scenarios and high-concept cosmic physics (averaging 700-1,000+ views with healthy like ratios and organic comments). Conversely, generic psychology trivia (e.g., earworms, false memories) and repetitive re-uploads consistently bottom out below 100 views and near-zero engagement. High-stakes experiential hooks ('What If You Fell Into...') radically outperform passive statements of fact.",
+  "overall_summary": "Analysis of 42 deduplicated Shorts reveals that second-person immersive space survival hooks ('What If You Fell Into...') and extreme planetary environments represent FACTVERSE's top-performing cluster, consistently pulling 800-1,050+ views and 25-38 likes. In contrast, abstract psychology facts ('Your Brain Can Create Fake Memories') and repeated generic space trivia ('Why Space Is Completely Silent') collapse below 60 views and produce near-zero engagement. High visual stakes and visceral sensory consequences drive both algorithmic distribution and engagement.",
   "winning_patterns": [
     {
-      "pattern": "First-Person Survival / 'What If You Fell Into...' Extreme Space Scenarios",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) lead channel engagement.",
-      "action": "Anchor space content around immediate, visceral first-person survival stakes rather than encyclopedic summaries."
+      "pattern": "Second-Person 'What If You Fell Into...' Extreme Planetary Perils",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes), 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes), and 'What If You Fell Into the Darkest Planet?' (833 views, 16 likes) outperform the channel median views by over 400%.",
+      "action": "Standardize the second-person immersive exploration hook, placing the viewer directly into lethal, scientifically extreme cosmic environments with progressive sensory breakdown."
     },
     {
-      "pattern": "Mind-Bending Astronomical Extremes with Visceral Imagery",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) outperform broad trivia by 5x-10x.",
-      "action": "Select extreme cosmic bodies characterized by tactile sensory contrasts (shredding forces, impossible temperatures, deadly atmospheric quirks)."
+      "pattern": "High-Contrast Visually Paradoxical Worldbuilding",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) achieve top-quartile like-to-view ratios (>3.4%).",
+      "action": "Focus on singular, vivid physical extremes (materials, pressure, optical anomalies) rather than broad descriptive summaries."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-Stakes Psychology & Brain Trivia",
-      "evidence": "'Your Brain Can Create Fake Memories' (5 to 53 views across multiple uploads) and 'Your Brain Is Hiding This From You' (38 views) show virtually zero viewer pull.",
-      "action": "Pause generic psychology facts unless framed as high-stakes evolutionary survival or dark psychological micro-mysteries."
+      "pattern": "Repetitive Abstract Cognitive & Brain Facts",
+      "evidence": "Multiple iterations of 'Your Brain Can Create Fake Memories' achieved between 5 and 53 views with 0 likes across all uploads; 'Your Brain Is Hiding This From You' stalled at 38 views.",
+      "action": "Discontinue dry textbook neurobiology hooks lacking narrative tension or physical stakes."
     },
     {
-      "pattern": "Repetitive Topic Cycling Without Fresh Angles",
-      "evidence": "Duplicate uploads of 'Why Space Is Completely Silent' and 'Octopuses Have THREE Hearts' suffered severe viewer fatigue and flatlined retention.",
-      "action": "Strictly retire fatigued topics and enforce a deduplication barrier before greenlighting scripts."
+      "pattern": "Passive Trivia Explanations Without Stakes",
+      "evidence": "Three distinct uploads of 'Why Space Is Completely Silent' flatlined between 34 and 220 views with negligible viewer conversion.",
+      "action": "Replace static explanatory titles ('Why X is Y') with experiential, high-urgency framing."
     }
   ],
   "next_video": {
-    "category": "Space / What-If Scenario",
-    "hook_style": "Visceral High-Stakes Threat Hook",
-    "concept": "What Happens If You Step Onto a Magnetar?",
-    "opening_direction": "Open with an ultra-close cinematic shot of a shimmering, hyper-dense stellar core crackling with blue-white magnetic field lines, accompanied by a punchy audio sting: 'Get within 1,000 miles of this dead star, and your body dissolves before you even touch it.'",
-    "twist_direction": "Shift from the deadly gravity to the quantum horror: the magnetic field is so violent it stretches your atoms into needle-thin cylinders, instantly wiping your brain's bio-electric synapses and erasing physical matter into pure radiation.",
+    "category": "what-if scenarios",
+    "hook_style": "Second-Person Sensory Peril Hook",
+    "concept": "What happens to the human body when falling into Jupiter's supercritical metallic hydrogen ocean.",
+    "opening_direction": "POV dive into Jupiter's upper atmosphere: 'The moment you drop past Jupiter's clouds, your parachute instantly vaporizes into boiling acid.'",
+    "twist_direction": "Instead of hitting solid ground, you sink into an ocean of glowing liquid metallic hydrogen where pressure turns your spacesuit into microscopic dust, leaving you suspended forever as a synthetic diamond core.",
     "duration_seconds": 21,
-    "posting_window": "12:00 - 14:00 UTC",
-    "reason": "Leverages the proven 'What If / Fatal Cosmic Encounter' formula that drives FACTVERSE's top-performing cluster (800-1,000+ views), while introducing a totally novel cosmic threat (Magnetar SGR 1806-20) not yet covered on the channel.",
+    "posting_window": "12:30 - 13:30 UTC",
+    "reason": "Leverages the proven high-retention 'What If You Fell Into' framing on an unaddressed planetary extreme, combining planetary physics with visceral bodily stakes to maximize watch time and likes.",
     "fresh_topic_constraints": [
-      "Do not cover TrES-2b, diamond exoplanets, Gliese 436b/burning ice, or raining glass/iron/rubies",
-      "Do not use generic 'space is silent' or 'Venus year' trivia",
-      "Focus strictly on Magnetar atomic shredding and electromagnetic lethality"
+      "Must focus on Jupiter's interior metallic hydrogen sea, NOT general gas giant overview",
+      "Do NOT reuse exoplanets already published (e.g., 55 Cancri e, TrES-2b, WASP-76b, Gliese 436b, HAT-P-7b, J1407b)",
+      "Do NOT reuse shark longevity or octopus anatomy topics"
     ]
   },
-  "experiment": "Test a 21-second hyper-detailed physical breakdown hook ('At 1,000 miles... At 500 miles... At 10 miles...') versus single-statement shock hooks to measure impact on completion rate and comment debate.",
+  "experiment": "A/B test a high-intensity audio heartbeat/pressure build-up soundscape against standard cosmic ambient music within the first 3 seconds of a 'What If' descent short to measure impact on 5-second swipe-away rates.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-29T13:48:04.508942+00:00"
+  "generated_at": "2026-12-29T21:25:45.095298+00:00"
 }
