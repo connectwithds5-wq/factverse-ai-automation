@@ -1,51 +1,47 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Deduplicated analysis of the FACTVERSE channel performance reveals a dominant viewer preference for extreme space anomalies, bizarre planetary physics, and hypothetical 'what if you fell into' spatial scenarios. Content centered around exotic exoplanets (such as TrES-2b, diamond planets, and burning ice worlds) consistently drives the highest view counts and engagement rates (likes/comments), outperforming general biology, history, or internal psychology facts in velocity.",
+  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a distinct performance divide. The channel's strongest drivers are extreme exoplanetary what-if scenarios and high-concept cosmic physics (averaging 700-1,000+ views with healthy like ratios and organic comments). Conversely, generic psychology trivia (e.g., earworms, false memories) and repetitive re-uploads consistently bottom out below 100 views and near-zero engagement. High-stakes experiential hooks ('What If You Fell Into...') radically outperform passive statements of fact.",
   "winning_patterns": [
     {
-      "pattern": "Hypothetical 'What If' Space Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views) and 'What If You Fell Into the Planet of Burning Ice?' (975 views) achieve top-tier performance with exceptional engagement.",
-      "action": "Double down on immersive, second-person 'What If' scenarios involving extreme, visually arresting celestial bodies."
+      "pattern": "First-Person Survival / 'What If You Fell Into...' Extreme Space Scenarios",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) lead channel engagement.",
+      "action": "Anchor space content around immediate, visceral first-person survival stakes rather than encyclopedic summaries."
     },
     {
-      "pattern": "Extreme Exoplanet Anomalies",
-      "evidence": "Titles detailing impossible weather or physical states on distant worlds, such as 'The Planet Darker Than Coal: TrES-2b' (1,035 views) and 'This Planet Rains Supersonic Rubies!' (725 views), drive rapid view accumulation.",
-      "action": "Produce more micro-narratives focused on bizarre exoplanetary meteorology and extreme physical properties."
-    },
-    {
-      "pattern": "Mind-Bending Universal Scales",
-      "evidence": "Venus Has a Day Longer Than Its Year (981 views) and similar temporal/spatial paradoxes attract strong initial curiosity and high retention.",
-      "action": "Leverage counter-intuitive cosmic timescales and physics paradoxes for future hooks."
+      "pattern": "Mind-Bending Astronomical Extremes with Visceral Imagery",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) outperform broad trivia by 5x-10x.",
+      "action": "Select extreme cosmic bodies characterized by tactile sensory contrasts (shredding forces, impossible temperatures, deadly atmospheric quirks)."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Internal Psychology and Everyday Brain Facts",
-      "evidence": "Videos like 'Your Brain Can Create Fake Memories' (5-53 views) and song-stuck psychological tricks (71 views) show significantly lower velocity and engagement.",
-      "action": "Deprioritize psychological trivia shorts unless tied to high-stakes scientific mysteries or extreme sensory phenomena."
+      "pattern": "Low-Stakes Psychology & Brain Trivia",
+      "evidence": "'Your Brain Can Create Fake Memories' (5 to 53 views across multiple uploads) and 'Your Brain Is Hiding This From You' (38 views) show virtually zero viewer pull.",
+      "action": "Pause generic psychology facts unless framed as high-stakes evolutionary survival or dark psychological micro-mysteries."
     },
     {
-      "pattern": "Standard Biological Trivia",
-      "evidence": "Basic animal facts like 'Octopuses Have THREE Hearts' yield mediocre performance compared to space topics.",
-      "action": "Pivot animal content toward cinematic survival or extreme evolutionary adaptations rather than simple static facts."
+      "pattern": "Repetitive Topic Cycling Without Fresh Angles",
+      "evidence": "Duplicate uploads of 'Why Space Is Completely Silent' and 'Octopuses Have THREE Hearts' suffered severe viewer fatigue and flatlined retention.",
+      "action": "Strictly retire fatigued topics and enforce a deduplication barrier before greenlighting scripts."
     }
   ],
   "next_video": {
     "category": "Space / What-If Scenario",
-    "hook_style": "Second-person immersive peril with a staggering visual paradox",
-    "concept": "What If You Stepped Onto a Planet Made Entirely of Boiling Ice?",
-    "opening_direction": "Start directly with the physical impossibility: water that burns at thousands of degrees under crushing cosmic pressure.",
-    "twist_direction": "Reveal that this bizarre form of matter (Ice VII) isn't cold at all, and stepping onto it would instantly fuse your atoms to the surface.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 2:00 PM UTC",
-    "reason": "Capitalizes on the proven high performance of the 'burning ice' and 'liquid diamond' planet formats while introducing a completely fresh exoplanet physical state (superionic ice).",
+    "hook_style": "Visceral High-Stakes Threat Hook",
+    "concept": "What Happens If You Step Onto a Magnetar?",
+    "opening_direction": "Open with an ultra-close cinematic shot of a shimmering, hyper-dense stellar core crackling with blue-white magnetic field lines, accompanied by a punchy audio sting: 'Get within 1,000 miles of this dead star, and your body dissolves before you even touch it.'",
+    "twist_direction": "Shift from the deadly gravity to the quantum horror: the magnetic field is so violent it stretches your atoms into needle-thin cylinders, instantly wiping your brain's bio-electric synapses and erasing physical matter into pure radiation.",
+    "duration_seconds": 21,
+    "posting_window": "12:00 - 14:00 UTC",
+    "reason": "Leverages the proven 'What If / Fatal Cosmic Encounter' formula that drives FACTVERSE's top-performing cluster (800-1,000+ views), while introducing a totally novel cosmic threat (Magnetar SGR 1806-20) not yet covered on the channel.",
     "fresh_topic_constraints": [
-      "Must not use previously covered planets like TrES-2b, Venus, or standard diamond/glass rain worlds",
-      "Focus strictly on newly introduced astrophysical phenomena regarding exotic states of matter"
+      "Do not cover TrES-2b, diamond exoplanets, Gliese 436b/burning ice, or raining glass/iron/rubies",
+      "Do not use generic 'space is silent' or 'Venus year' trivia",
+      "Focus strictly on Magnetar atomic shredding and electromagnetic lethality"
     ]
   },
-  "experiment": "Test a 15-second duration pacing threshold specifically on a brand-new exoplanet 'What If' concept to measure whether tighter editing increases the average percentage viewed compared to 21-second variants.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-29T04:47:15.616313+00:00"
+  "experiment": "Test a 21-second hyper-detailed physical breakdown hook ('At 1,000 miles... At 500 miles... At 10 miles...') versus single-statement shock hooks to measure impact on completion rate and comment debate.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-29T13:48:04.508942+00:00"
 }
