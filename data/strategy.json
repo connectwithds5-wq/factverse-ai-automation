@@ -1,47 +1,55 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of 44 deduplicated Shorts reveals a clear divergence in channel traction: first-person hypothetical space survival concepts ('What If You Fell Into...') and extreme cosmic anomalies dominate view counts (800–1,050+ views) and drive peak engagement (up to 3.7% like rate). In contrast, generic psychology facts and repetitive brain trivia consistently stall under 100 views with negligible engagement.",
+  "overall_summary": "Analysis of 47 unique Shorts reveals an unmistakable bifurcation: first-person hypothetical survival hooks ('What If You Fell Into...') and extreme exoplanetary environments consistently lead the channel in both reach (800-1,050+ views) and engagement (up to 3.7% like ratio and comment activity). Conversely, recycled psychology hooks ('fake memories', 'songs stuck in head') and generic space questions without personal stakes flatline below 100 views.",
   "winning_patterns": [
     {
-      "pattern": "First-Person 'What If You Fell Into...' Extreme Planetary Scenarios",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) lead retention and engagement across recent uploads.",
-      "action": "Prioritize high-stakes, first-person sensory journeys navigating lethal extraterrestrial environments with vivid visual milestones."
+      "pattern": "First-Person Survival / 'What If You Fell Into...' Hook",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments), 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes), and 'What If You Fell Into the Darkest Planet?' (833 views, 16 likes) dominate channel metrics.",
+      "action": "Anchor future concepts in visceral, high-stakes first-person journey hooks rather than static third-person informational statements."
     },
     {
-      "pattern": "Paradoxical & Extreme Cosmic Phenomena",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) generated the highest organic reach.",
-      "action": "Lead hooks with mind-bending cosmic paradoxes that challenge basic physical intuition."
+      "pattern": "Bizarre, Extreme Cosmic Environments with Sensorial Contrast",
+      "evidence": "'The Planet of Burning Ice' (1,057 views), 'The Planet Darker Than Coal: TrES-2b' (1,035 views), and 'This Planet Rains Supersonic Rubies!' (725 views) far outpace general astronomy facts.",
+      "action": "Spotlight celestial objects that break intuitive earth physics using sensory triggers (crushing pressures, optical illusions, extreme velocities)."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Psychology & Cognitive Trivia",
-      "evidence": "'Your Brain Can Create Fake Memories' (5–53 views across re-uploads) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) yield bottom-tier views and near-zero engagement.",
-      "action": "Cease abstract brain trivia Shorts lacking high-stakes consequence or visceral narrative urgency."
+      "pattern": "Abstract Brain & Psychology Trivia",
+      "evidence": "Repeated uploads of 'Your Brain Can Create Fake Memories' (5 to 53 views) and 'Songs Stuck In Your Head' (17 to 71 views) consistently fail to trigger the Shorts recommendation feed.",
+      "action": "Pause generic psychology and trivia formats until the channel establishes authority around immersive high-retention concepts."
     },
     {
-      "pattern": "Exact Video Re-uploads Without Iteration",
-      "evidence": "Duplicate uploads of identical titles ('Why Space Is Completely Silent', 'Octopuses Have THREE Hearts') saw diminishing returns and split audience momentum.",
-      "action": "Deprecate identical re-uploads; require novel hooks, revised pacing, and fresh visual scripts for any revisited topic."
+      "pattern": "Topic Cannibalization via Identical Titles",
+      "evidence": "'Why Space Is Completely Silent' posted three separate times generated only 34, 87, and 220 views respectively with zero comments.",
+      "action": "Never re-upload identical concepts; test different narrative angles and distinct physical phenomena instead of republishing duplicate titles."
     }
   ],
   "next_video": {
     "category": "what-if scenarios",
-    "hook_style": "Visceral first-person survival dilemma",
-    "concept": "What If You Stepped Onto a Rogue Planet Drifting Between Galaxies?",
-    "opening_direction": "Instant plunge from absolute pitch-black silence onto an untethered world frozen at -240°C, wandering completely alone in deep space without a star.",
-    "twist_direction": "Reveal that despite eternal darkness and frozen atmospheric snow, miles beneath the solid nitrogen ice crust sits a boiling hydrothermal ocean capable of sheltering alien extremophiles.",
+    "hook_style": "Visceral first-person survival dilemma with immediate visual escalation",
+    "concept": "What would happen to the human body if you stepped onto a Magnetar—the universe's deadliest magnetic star.",
+    "opening_direction": "Start with a direct sensory shock: 'If you teleported within 1,000 kilometers of a Magnetar, you wouldn't burn—your atoms would literally dissolve.'",
+    "twist_direction": "Reveal that before you could even hit the crust, the magnetic field stretches the electrons in your DNA into microscopic needle-thin cylinders, instantly erasing your physical form.",
     "duration_seconds": 21,
-    "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Leverages the proven high-engagement 'What If You Fell Into...' narrative frame while exploring an entirely untouched, eerie astronomical subject (rogue planets like PSO J318.5-22) rather than retreading previous gas giants or diamond worlds.",
+    "posting_window": "12:00 PM - 01:30 PM UTC",
+    "reason": "Leverages the proven 'What If You Fell Into / Stepped Onto' format while exploring a completely untouched, scientifically staggering entity (Magnetar SGR 1806-20) that delivers extreme visual and existential hook value.",
     "fresh_topic_constraints": [
-      "Do not cover TrES-2b, 55 Cancri e, Gliese 436b, HAT-P-7b, WASP-76b, or Kepler-13Ab",
-      "Do not reuse brain/memory or octopus heart facts",
-      "Maintain scientifically accurate physics within a dramatized cinematic survival narrative"
+      "TrES-2b coal planet",
+      "55 Cancri e diamond planet",
+      "Gliese 436b burning ice",
+      "HD 189733b raining glass",
+      "WASP-76b iron rain",
+      "HAT-P-7b ruby rain",
+      "J1407b mega-rings",
+      "Venus day vs year",
+      "Octopus hearts",
+      "Sharks older than Saturn/trees",
+      "Fake memories / earworms"
     ]
   },
-  "experiment": "Test adding an interactive comment-forcing dilemma in the final 3 seconds ('Would you stay in the subsurface ocean or freeze on the surface?') to increase comments-per-view beyond the current channel benchmark.",
+  "experiment": "Compare average view percentage (AVP) between a 21-second exoplanet survival scenario and a historical micro-mystery by testing if direct second-person address ('What would happen to you...') increases completion rate past 80%.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-30T09:42:02.996652+00:00"
+  "generated_at": "2026-12-30T17:53:36.160966+00:00"
 }
