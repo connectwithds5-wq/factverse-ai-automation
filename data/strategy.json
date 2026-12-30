@@ -1,42 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of the deduplicated performance metrics highlights a dominant preference for high-concept, existential space anomalies and extreme planetary 'what-if' scenarios. Videos focusing on bizarre planetary conditions (e.g., liquid diamond planets, extreme dark worlds, and supersonic gem rains) and counter-intuitive space facts consistently outperform standard psychological or biological trivia in both views and engagement (likes/comments-per-view).",
+  "overall_summary": "Analysis of 44 deduplicated Shorts reveals a clear divergence in channel traction: first-person hypothetical space survival concepts ('What If You Fell Into...') and extreme cosmic anomalies dominate view counts (800–1,050+ views) and drive peak engagement (up to 3.7% like rate). In contrast, generic psychology facts and repetitive brain trivia consistently stall under 100 views with negligible engagement.",
   "winning_patterns": [
     {
-      "pattern": "Extreme Planetary 'What-If' Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' and 'What If You Fell Into the Planet of Burning Ice?' generated over 1,000 and 975 views respectively with significantly higher like ratios (up to 38 likes).",
-      "action": "Double down on hypothetical immersive space scenarios involving extreme planetary physics or hazardous environments."
+      "pattern": "First-Person 'What If You Fell Into...' Extreme Planetary Scenarios",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) lead retention and engagement across recent uploads.",
+      "action": "Prioritize high-stakes, first-person sensory journeys navigating lethal extraterrestrial environments with vivid visual milestones."
     },
     {
-      "pattern": "Mind-Bending Space Anomalies",
-      "evidence": "Titles featuring rare cosmic phenomena, such as 'The Planet Darker Than Coal: TrES-2b' (1,035 views) and 'This Planet Rains Supersonic Rubies!' (725 views), drive rapid engagement.",
-      "action": "Continue producing short, fast-paced deep dives into bizarre, lesser-known exoplanets and cosmic anomalies."
+      "pattern": "Paradoxical & Extreme Cosmic Phenomena",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'Venus Has a Day Longer Than Its Year' (981 views, 21 likes) generated the highest organic reach.",
+      "action": "Lead hooks with mind-bending cosmic paradoxes that challenge basic physical intuition."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-Stakes Psychological or Biological Micro-Facts",
-      "evidence": "Topics like song memory loops and basic biological facts ('Your Brain Can Create Fake Memories', 'Octopuses Have THREE Hearts') showed low velocity and low engagement across multiple older uploads.",
-      "action": "Deprioritize standard psychological tricks and recycled animal facts unless paired with a highly cinematic, high-stakes narrative twist."
+      "pattern": "Generic Psychology & Cognitive Trivia",
+      "evidence": "'Your Brain Can Create Fake Memories' (5–53 views across re-uploads) and 'The Real Reason Songs Get Stuck In Your Head' (17 views) yield bottom-tier views and near-zero engagement.",
+      "action": "Cease abstract brain trivia Shorts lacking high-stakes consequence or visceral narrative urgency."
+    },
+    {
+      "pattern": "Exact Video Re-uploads Without Iteration",
+      "evidence": "Duplicate uploads of identical titles ('Why Space Is Completely Silent', 'Octopuses Have THREE Hearts') saw diminishing returns and split audience momentum.",
+      "action": "Deprecate identical re-uploads; require novel hooks, revised pacing, and fresh visual scripts for any revisited topic."
     }
   ],
   "next_video": {
-    "category": "space",
-    "hook_style": "immersive_hypothetical",
-    "concept": "What If You Fell Into the Coldest Known Planet in the Universe (OGLE-TR-56b or similar extreme rogue world)?",
-    "opening_direction": "Start inside total darkness where nitrogen freezes solid instantly.",
-    "twist_direction": "Reveal that the ground you are standing on isn't rock, but a shifting glacier of neon frost.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Leverages the proven high-performing 'What If You Fell Into...' planetary destruction hook structure while exploring a fresh astrophysical subject not yet covered in the channel.",
+    "category": "what-if scenarios",
+    "hook_style": "Visceral first-person survival dilemma",
+    "concept": "What If You Stepped Onto a Rogue Planet Drifting Between Galaxies?",
+    "opening_direction": "Instant plunge from absolute pitch-black silence onto an untethered world frozen at -240°C, wandering completely alone in deep space without a star.",
+    "twist_direction": "Reveal that despite eternal darkness and frozen atmospheric snow, miles beneath the solid nitrogen ice crust sits a boiling hydrothermal ocean capable of sheltering alien extremophiles.",
+    "duration_seconds": 21,
+    "posting_window": "12:30 - 13:30 UTC",
+    "reason": "Leverages the proven high-engagement 'What If You Fell Into...' narrative frame while exploring an entirely untouched, eerie astronomical subject (rogue planets like PSO J318.5-22) rather than retreading previous gas giants or diamond worlds.",
     "fresh_topic_constraints": [
-      "Must not use diamond, glass, iron, or burning ice planets",
-      "Must feature a unique rogue planet or extreme temperature anomaly",
-      "Ensure distinct physical mechanics from previous planet videos"
+      "Do not cover TrES-2b, 55 Cancri e, Gliese 436b, HAT-P-7b, WASP-76b, or Kepler-13Ab",
+      "Do not reuse brain/memory or octopus heart facts",
+      "Maintain scientifically accurate physics within a dramatized cinematic survival narrative"
     ]
   },
-  "experiment": "Test a 15-second pacing structure with an instant audio-visual drop (cracking ice sound effect combined with extreme low-frequency bass) in the first 2 seconds to optimize viewer retention on space survival scenarios.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-30T02:00:20.612738+00:00"
+  "experiment": "Test adding an interactive comment-forcing dilemma in the final 3 seconds ('Would you stay in the subsurface ocean or freeze on the surface?') to increase comments-per-view beyond the current channel benchmark.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-30T09:42:02.996652+00:00"
 }
