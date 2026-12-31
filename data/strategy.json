@@ -1,21 +1,42 @@
 {
-  "confidence": "MEDIUM",
+  "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
-  "winning_patterns": [],
-  "weak_patterns": [],
+  "overall_summary": "Analysis of deduplicated YouTube Shorts performance shows that space and planetary 'what-if' or extreme environments scenarios (e.g., liquid diamond planets, dark planets, supersonic ruby rain, and time/physics paradoxes) generate significantly higher view velocity and engagement (likes-per-view) compared to general psychology or static animal facts. Recent 7-day outperformers heavily lean toward high-concept, visually distinct cosmic extremes with strong curiosity loops.",
+  "winning_patterns": [
+    {
+      "pattern": "Extreme Planetary & Cosmic 'What If' Scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'The Planet Darker Than Coal' (v1rrcZLdp4U) achieved top-tier view counts (1,000+ views) and strong like ratios compared to older static facts.",
+      "action": "Double down on extreme space simulation and surreal planetary environments with high visual contrast."
+    },
+    {
+      "pattern": "Mind-Bending Physics / Time Paradox Hooks",
+      "evidence": "Titles challenging conventional reality like 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0) and head-vs-feet aging concepts drove rapid audience retention and engagement.",
+      "action": "Frame factual science concepts as counterintuitive paradoxes that break standard human intuition."
+    }
+  ],
+  "weak_patterns": [
+    {
+      "pattern": "Low-Visual Psychological / Earworm Tricks",
+      "evidence": "Topics like song memory loops and basic psychological tricks (e.g., ef3ND4qiRHc, 5AN7LUgqarc) stalled out under 100 views with minimal comment velocity.",
+      "action": "Deprioritize abstract psychological micro-facts unless paired with extreme, visceral real-world horror or dramatic stakes."
+    }
+  ],
   "next_video": {
-    "category": "mind blowing science facts",
-    "hook_style": "unexpected question",
-    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
-    "opening_direction": "Start with the surprising result, not the explanation.",
-    "twist_direction": "End with the detail that changes how viewers see the fact.",
+    "category": "Space & Astronomy",
+    "hook_style": "Surreal Extraterrestrial Physics",
+    "concept": "What happens to your body when standing on a rogue planet drifting through interstellar space with zero suns",
+    "opening_direction": "Start in absolute pitch blackness with absolute zero temperature, contrasting human body warmth against a frozen wasteland.",
+    "twist_direction": "Reveal that millions of these invisible worlds are hurtling between stars right now, completely untethered from any solar system.",
     "duration_seconds": 15,
-    "posting_window": "18:00 - 22:00 IST",
-    "reason": "Use broad-interest science while the channel establishes a performance baseline."
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Capitalizes on the proven high performance of dark/extreme planetary scenarios while exploring a completely fresh subject (rogue planets) not yet used in the channel history.",
+    "fresh_topic_constraints": [
+      "Must not mention diamonds, glass rain, black holes, or Saturn",
+      "Must focus strictly on rogue interstellar planetary physics",
+      "Keep visual descriptions vivid for AI rendering"
+    ]
   },
-  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
-  "updated_at": "2026-12-31T15:32:41.873690+00:00",
-  "model_used": "deterministic-fallback",
-  "generated_at": "2026-12-31T15:32:41.873710+00:00"
+  "experiment": "A/B test a pure cosmic physics paradox against an exotic planetary 'what-if' scenario to determine whether abstract time dilation or tangible surface survival drives higher 24-hour viewer retention.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-31T22:00:31.358125+00:00"
 }
