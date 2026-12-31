@@ -1,47 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts shows extreme stratification: exoplanet extremes and first-person 'What If You Fell Into...' cosmic scenarios consistently dominate the channel, driving 700 to 1,050+ views and 2-4% like engagement rates. Conversely, recycled psychology trivia and biological factoids suffer severe algorithmic fatigue, frequently failing to surpass 100 views. Videos timed at 19-21 seconds drastically outperform shorter 12-16 second uploads.",
-  "winning_patterns": [
-    {
-      "pattern": "First-Person 'What If You Fell Into...' Extreme Space Scenarios",
-      "evidence": "IYuce8vaU3Y ('Liquid Diamond Planet') achieved 1,029 views, 38 likes, and 2 comments; 8KEl0_pJ_68 ('Planet of Burning Ice') hit 975 views; YlDuGu1vzAg ('Darkest Planet') reached 833 views.",
-      "action": "Standardize the high-stakes speculative immersion format featuring real, terrifying astrophysical environments."
-    },
-    {
-      "pattern": "19–21 Second Pacing with High Information Density",
-      "evidence": "Every video exceeding 700 views (v1rrcZLdp4U, QXuqYERlqSo, IYuce8vaU3Y, A9Qa-RmuOr0, 8KEl0_pJ_68) is 19 to 21 seconds long, whereas 12–15 second clips average under 150 views.",
-      "action": "Lock future short scripting strictly between 19 and 21 seconds to optimize watch-time and completion rate algorithms."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Repeated Uploads of Generic Brain & Psychology Trivia",
-      "evidence": "'Your Brain Can Create Fake Memories' was published three times, yielding 5, 10, and 53 views with 0 total likes; music earworm shorts averaged under 45 views.",
-      "action": "Cease duplicate re-uploads and pivot away from text-book psychology facts lacking visceral visual stakes."
-    },
-    {
-      "pattern": "Sub-16 Second Basic Animal Trivia",
-      "evidence": "Three uploads of 'Octopuses Have THREE Hearts' (12s) yielded 0 likes across early uploads and capped at modest views, underperforming narrative space content by over 60%.",
-      "action": "Eliminate low-effort trivia; if covering biology/animals, shift to cinematic high-stakes survival micro-stories."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "Visceral sensory question placing the viewer directly into lethal physics",
-    "concept": "What If You Stepped Onto a Neutron Star?",
-    "opening_direction": "Instantly show a human boot hovering over an ultra-dense pulsar surface with the audio of catastrophic gravitational distortion and the hook: 'If you fell onto a neutron star, you wouldn’t just hit the ground—you’d be pulverized before your shadow caught up.'",
-    "twist_direction": "Reveal that its gravitational tidal forces pull so violently that the difference in gravity between your head and your feet rips you into a stream of subatomic particles, releasing an explosion equivalent to 100 nuclear warheads upon impact.",
-    "duration_seconds": 21,
-    "posting_window": "12:00 PM – 01:30 PM UTC",
-    "reason": "Leverages the proven 'What If You Fell Into...' curiosity engine while introducing an entirely new celestial entity (Neutron Star / Pulsar) with higher tension, cinematic visual potential, and scientific accuracy.",
-    "fresh_topic_constraints": [
-      "Do not cover previously used exoplanets (TrES-2b, 55 Cancri e, Gliese 436b, HD 189733b, WASP-76b, HAT-P-7b, J1407b).",
-      "Avoid general brain/memory illusions and repetitive shark/octopus trivia.",
-      "Must feature a celestial or physics body never before featured on FACTVERSE."
-    ]
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
+    "duration_seconds": 15,
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "A/B test opening text typography: compare a high-contrast yellow question overlay ('WHAT IF YOU FELL HERE?') against an immediate kinetic statement ('GRAVITY WILL LIQUEFY YOU') in the first 1.2 seconds to measure swipe-away rate reduction.",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2026-12-31T06:59:35.388313+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2026-12-31T15:32:41.873690+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2026-12-31T15:32:41.873710+00:00"
 }
