@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Deduplication of the observational data reveals that high-concept Space and Extreme Planet 'What If' scenarios (published late September/early October) are massively outperforming older biology and general psychology facts in velocity, views-per-day, and engagement rate (likes/comments per view). Specifically, hypothetical planetary destruction, extreme physical conditions (liquid diamond, dark planets, burning ice), and celestial oddities are driving superior viewer retention and algorithmic push compared to standard trivia.",
+  "overall_summary": "Analysis of 47 deduplicated Shorts shows extreme stratification: exoplanet extremes and first-person 'What If You Fell Into...' cosmic scenarios consistently dominate the channel, driving 700 to 1,050+ views and 2-4% like engagement rates. Conversely, recycled psychology trivia and biological factoids suffer severe algorithmic fatigue, frequently failing to surpass 100 views. Videos timed at 19-21 seconds drastically outperform shorter 12-16 second uploads.",
   "winning_patterns": [
     {
-      "pattern": "Hypothetical 'What If' Extreme Planet Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'What If You Fell Into the Darkest Planet?' (YlDuGu1vzAg) generated over 1,000 and 833 views respectively within a shorter operational window compared to older static facts.",
-      "action": "Double down on immersive, second-person hypothetical space survival narratives ('What If You Fell Into...') combined with extreme physical environments."
+      "pattern": "First-Person 'What If You Fell Into...' Extreme Space Scenarios",
+      "evidence": "IYuce8vaU3Y ('Liquid Diamond Planet') achieved 1,029 views, 38 likes, and 2 comments; 8KEl0_pJ_68 ('Planet of Burning Ice') hit 975 views; YlDuGu1vzAg ('Darkest Planet') reached 833 views.",
+      "action": "Standardize the high-stakes speculative immersion format featuring real, terrifying astrophysical environments."
     },
     {
-      "pattern": "Cosmic Anomaly & Extreme Physics Superlatives",
-      "evidence": "Titles featuring extreme planetary phenomena ('Venus Has a Day Longer Than Its Year', A9Qa-RmuOr0) rapidly accumulate high view velocity and strong like-to-view ratios.",
-      "action": "Focus future space concepts on bizarre temporal or physical contradictions in the universe (e.g., planets melting, freezing, or defying standard physics)."
+      "pattern": "19–21 Second Pacing with High Information Density",
+      "evidence": "Every video exceeding 700 views (v1rrcZLdp4U, QXuqYERlqSo, IYuce8vaU3Y, A9Qa-RmuOr0, 8KEl0_pJ_68) is 19 to 21 seconds long, whereas 12–15 second clips average under 150 views.",
+      "action": "Lock future short scripting strictly between 19 and 21 seconds to optimize watch-time and completion rate algorithms."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Static Psychological & Brain Trivia",
-      "evidence": "Videos regarding memory or songs stuck in the head (e.g., 'Your Brain Can Create Fake Memories', 'The Real Reason Songs Get Stuck In Your Head') stagnated in the double digits or single digits of views.",
-      "action": "Deprioritize standard psychological trivia shorts unless framed as an extreme, high-stakes psychological thriller or micro-story."
+      "pattern": "Repeated Uploads of Generic Brain & Psychology Trivia",
+      "evidence": "'Your Brain Can Create Fake Memories' was published three times, yielding 5, 10, and 53 views with 0 total likes; music earworm shorts averaged under 45 views.",
+      "action": "Cease duplicate re-uploads and pivot away from text-book psychology facts lacking visceral visual stakes."
     },
     {
-      "pattern": "Low-Stakes Animal Facts",
-      "evidence": "Simple animal anatomy facts ('Octopuses Have THREE Hearts') demonstrated lower sustained algorithmic velocity post-initial launch compared to space cataclysms.",
-      "action": "Shift animal content away from simple textbook facts toward cinematic animal survival or extreme prehistoric comparisons."
+      "pattern": "Sub-16 Second Basic Animal Trivia",
+      "evidence": "Three uploads of 'Octopuses Have THREE Hearts' (12s) yielded 0 likes across early uploads and capped at modest views, underperforming narrative space content by over 60%.",
+      "action": "Eliminate low-effort trivia; if covering biology/animals, shift to cinematic high-stakes survival micro-stories."
     }
   ],
   "next_video": {
-    "category": "Space & Astronomy What-If",
-    "hook_style": "Hypothetical Second-Person Catastrophe",
-    "concept": "Surviving inside a rogue planet flying through interstellar space with no star.",
-    "opening_direction": "Start with total darkness and absolute zero temperatures closing in on the viewer in seconds.",
-    "twist_direction": "Reveal that the planet's core is actually burning hotter than the sun due to intense gravitational friction.",
+    "category": "what-if scenarios",
+    "hook_style": "Visceral sensory question placing the viewer directly into lethal physics",
+    "concept": "What If You Stepped Onto a Neutron Star?",
+    "opening_direction": "Instantly show a human boot hovering over an ultra-dense pulsar surface with the audio of catastrophic gravitational distortion and the hook: 'If you fell onto a neutron star, you wouldn’t just hit the ground—you’d be pulverized before your shadow caught up.'",
+    "twist_direction": "Reveal that its gravitational tidal forces pull so violently that the difference in gravity between your head and your feet rips you into a stream of subatomic particles, releasing an explosion equivalent to 100 nuclear warheads upon impact.",
     "duration_seconds": 21,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Leverages the proven high-performing 'What If' and extreme cosmic environment patterns while exploring a completely fresh astronomical phenomenon (rogue nomad planets).",
+    "posting_window": "12:00 PM – 01:30 PM UTC",
+    "reason": "Leverages the proven 'What If You Fell Into...' curiosity engine while introducing an entirely new celestial entity (Neutron Star / Pulsar) with higher tension, cinematic visual potential, and scientific accuracy.",
     "fresh_topic_constraints": [
-      "Must not feature diamond planets, burning ice planets, or Saturn/J1407b",
-      "Must feature a newly introduced celestial anomaly not present in the historical dataset",
-      "Avoid simple factual statements; frame entirely as an immersive survival scenario"
+      "Do not cover previously used exoplanets (TrES-2b, 55 Cancri e, Gliese 436b, HD 189733b, WASP-76b, HAT-P-7b, J1407b).",
+      "Avoid general brain/memory illusions and repetitive shark/octopus trivia.",
+      "Must feature a celestial or physics body never before featured on FACTVERSE."
     ]
   },
-  "experiment": "Test a 21-second Space 'What If' narrative with a direct audio countdown in the first 3 seconds to measure audience retention impact against standard visual-only hooks.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-30T23:51:39.863139+00:00"
+  "experiment": "A/B test opening text typography: compare a high-contrast yellow question overlay ('WHAT IF YOU FELL HERE?') against an immediate kinetic statement ('GRAVITY WILL LIQUEFY YOU') in the first 1.2 seconds to measure swipe-away rate reduction.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2026-12-31T06:59:35.388313+00:00"
 }
