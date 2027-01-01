@@ -1,42 +1,47 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of deduplicated YouTube Shorts performance shows that space and planetary 'what-if' or extreme environments scenarios (e.g., liquid diamond planets, dark planets, supersonic ruby rain, and time/physics paradoxes) generate significantly higher view velocity and engagement (likes-per-view) compared to general psychology or static animal facts. Recent 7-day outperformers heavily lean toward high-concept, visually distinct cosmic extremes with strong curiosity loops.",
+  "overall_summary": "Analysis of 47 deduplicated Shorts shows extreme exoplanetary what-if survival scenarios consistently outperform all other formats, generating the channel's highest view counts (700-1,050+ views) and engagement rates (~3.5% like-per-view). Conversely, abstract psychology facts, passive trivia, and repetitive concepts (fake memories, earworms, silent space) stall below 100 views with negligible engagement.",
   "winning_patterns": [
     {
-      "pattern": "Extreme Planetary & Cosmic 'What If' Scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (IYuce8vaU3Y) and 'The Planet Darker Than Coal' (v1rrcZLdp4U) achieved top-tier view counts (1,000+ views) and strong like ratios compared to older static facts.",
-      "action": "Double down on extreme space simulation and surreal planetary environments with high visual contrast."
+      "pattern": "First-Person 'What If You Fell Into...' Extreme Planetary Scenarios",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' hit 1,029 views and 38 likes; 'What If You Fell Into the Planet of Burning Ice?' reached 975 views and 18 likes.",
+      "action": "Anchor scripts in immediate, sensory, first-person bodily survival against extreme cosmic environments rather than detached academic trivia."
     },
     {
-      "pattern": "Mind-Bending Physics / Time Paradox Hooks",
-      "evidence": "Titles challenging conventional reality like 'Venus Has a Day Longer Than Its Year' (A9Qa-RmuOr0) and head-vs-feet aging concepts drove rapid audience retention and engagement.",
-      "action": "Frame factual science concepts as counterintuitive paradoxes that break standard human intuition."
+      "pattern": "Lethal Atmospheric Contrast & Planetary Superlatives",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) sharply outperform baseline space facts.",
+      "action": "Spotlight singular extreme celestial objects defined by surreal physical paradoxes and visceral environmental hazards."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Low-Visual Psychological / Earworm Tricks",
-      "evidence": "Topics like song memory loops and basic psychological tricks (e.g., ef3ND4qiRHc, 5AN7LUgqarc) stalled out under 100 views with minimal comment velocity.",
-      "action": "Deprioritize abstract psychological micro-facts unless paired with extreme, visceral real-world horror or dramatic stakes."
+      "pattern": "Abstract Neurological & Psychological Facts",
+      "evidence": "'Your Brain Can Create Fake Memories' logged as low as 5-10 views across multiple uploads; 'Your Brain Is Hiding This From You' stalled at 38 views.",
+      "action": "Avoid generic psychology statements that lack immediate narrative stakes or cinematic visual demonstrations."
+    },
+    {
+      "pattern": "Direct Repetitions of Low-Energy Static Trivia",
+      "evidence": "Repeated uploads of 'Why Space Is Completely Silent' peaked at 220 views and crashed to 34 views; 'Octopuses Have THREE Hearts' repeated with flat engagement.",
+      "action": "Cease recycling textbook trivia; pivot strictly toward dynamic, narrative-driven physical phenomena."
     }
   ],
   "next_video": {
-    "category": "Space & Astronomy",
-    "hook_style": "Surreal Extraterrestrial Physics",
-    "concept": "What happens to your body when standing on a rogue planet drifting through interstellar space with zero suns",
-    "opening_direction": "Start in absolute pitch blackness with absolute zero temperature, contrasting human body warmth against a frozen wasteland.",
-    "twist_direction": "Reveal that millions of these invisible worlds are hurtling between stars right now, completely untethered from any solar system.",
-    "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high performance of dark/extreme planetary scenarios while exploring a completely fresh subject (rogue planets) not yet used in the channel history.",
+    "category": "what-if scenarios",
+    "hook_style": "Visceral sensory danger with immediate physiological stakes",
+    "concept": "What happens to the human body when entering the lethal magnetic perimeter of a Magnetar.",
+    "opening_direction": "Instantly establish the premise within 2 seconds: 'If you fell toward a magnetar, you would be dead before you even touched its surface.'",
+    "twist_direction": "Reveal that from 1,000 kilometers away, the magnetic field is so violent it shears the electrons from your atoms, literally vaporizing your biology into a stream of radiation.",
+    "duration_seconds": 21,
+    "posting_window": "12:30 - 13:30 UTC",
+    "reason": "Leverages the proven high-performing 21-second 'What If You Fell Into' visceral survival framework while introducing a fresh, unexploited cosmic phenomenon (a magnetar) that avoids all previous exoplanet repeats.",
     "fresh_topic_constraints": [
-      "Must not mention diamonds, glass rain, black holes, or Saturn",
-      "Must focus strictly on rogue interstellar planetary physics",
-      "Keep visual descriptions vivid for AI rendering"
+      "Do not cover TrES-2b, 55 Cancri e, Gliese 436b, WASP-76b, or J1407b",
+      "Focus on quantum magnetic destruction of the human body rather than atmospheric heat or diamond rain",
+      "Keep duration strictly around 20-21 seconds to match top retention benchmarks"
     ]
   },
-  "experiment": "A/B test a pure cosmic physics paradox against an exotic planetary 'what-if' scenario to determine whether abstract time dilation or tangible surface survival drives higher 24-hour viewer retention.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-31T22:00:31.358125+00:00"
+  "experiment": "Test whether first-person physical destruction around extreme stellar remnants (magnetars/neutron stars) maintains the 1,000+ view baseline while improving comment engagement through physiological shock value.",
+  "model_used": "gemini-3.8-flash",
+  "generated_at": "2027-01-01T02:59:11.071422+00:00"
 }
