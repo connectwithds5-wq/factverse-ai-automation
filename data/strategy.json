@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Exoplanet extremes and first-person hypothetical survival hooks ('What If You Fell Into...') massively outperform all other niches, consistently generating 700 to 1,050+ views and superior engagement rates (3.5%-3.8% like ratios and active comments). In contrast, generic psychology facts ('fake memories', 'earworms') and repeated animal trivia heavily underperform, averaging under 100 views with negligible engagement.",
+  "overall_summary": "Analysis of deduplicated YouTube Shorts data reveals that extreme, visual space concepts—specifically extreme worlds, hypothetical planetary fates, and bizarre cosmic rain phenomena—significantly outperform general psychology, standard biology facts, or generic historical trivia in views-per-day, likes-per-view, and comments-per-view. The top-performing content utilizes high-curiosity 'What If' framing or startling planetary attributes ('Liquid Diamond Planet', 'Planet Darker Than Coal', 'Venus Year vs Day').",
   "winning_patterns": [
     {
-      "pattern": "First-person extreme planetary survival ('What If You Fell Into...')",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) rank among the top earners.",
-      "action": "Adopt immersive second-person perspective hooks placing the viewer inside extreme alien environments."
+      "pattern": "Hypothetical 'What If' planetary immersion or survival scenarios",
+      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) drive high engagement relative to channel average.",
+      "action": "Produce more high-stakes 'What If' scenarios focusing on extreme astrophysical environments."
     },
     {
-      "pattern": "High-contrast visual exoplanet extremes (supersonic weather / lethal physical paradoxes)",
-      "evidence": "Titles detailing extreme atmospheric physics like 'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) drive top-tier retention and views.",
-      "action": "Spotlight visually striking cosmic phenomena featuring hostile, paradoxical environmental conditions."
+      "pattern": "Bizarre exoplanet extreme weather/composition hooks",
+      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) show strong pull for visual, counter-intuitive planetary physics.",
+      "action": "Focus on newly discovered or lesser-known exoplanets with extreme properties (e.g., glass rain, extreme pressure, extreme orbits)."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Passive psychology and brain trivia hooks",
-      "evidence": "'Your Brain Can Create Fake Memories' posted across 3 iterations garnered only 5, 10, and 53 views; 'Your Brain Is Hiding This From You' stalled at 38 views.",
-      "action": "Cease low-stakes brain trivia and passive psychology explainers completely."
+      "pattern": "Standard psychological fact loops without high-stakes framing",
+      "evidence": "'Your Brain Can Create Fake Memories' and related psychology clips plateaued under 60 views and 0 engagement.",
+      "action": "Deprioritize low-visual psychology facts unless paired with a high-stakes neurological mystery or visual narrative."
     },
     {
-      "pattern": "Repetitive generic animal fact re-uploads",
-      "evidence": "Duplicate posts of 'Octopuses Have THREE Hearts' plateaued with flat engagement, showing diminishing returns.",
-      "action": "Retire standard biology trivia unless framed as high-stakes animal survival drama."
+      "pattern": "Repeated standard biology trivia",
+      "evidence": "Repeated clips about octopuses having three hearts or general animal longevity generated low likes-per-view after initial publication runs.",
+      "action": "Avoid standard textbook biology facts in favor of cinematic animal survival or deep-sea mysteries."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios / space",
-    "hook_style": "Second-person existential survival hook",
-    "concept": "What happens if a human falls toward a Magnetar—the cosmos's most intense magnetic object that dissolves atomic structures at thousands of miles away.",
-    "opening_direction": "Start with immediate sensory dread: 'If you drifted within 1,000 miles of a magnetar, you wouldn't get crushed—your atoms would literally unravel.'",
-    "twist_direction": "Reveal that before physical impact occurs, the magnetic field twists your electron clouds into ultra-thin needles, wiping your bio-electrical synapses instantaneously.",
-    "duration_seconds": 21,
-    "posting_window": "12:00 PM - 02:00 PM UTC",
-    "reason": "Combines the proven 900+ view 'What If' planetary/cosmic immersion format with an untouched, terrifying celestial body (Magnetar SGR 1806-20) to satisfy exoplanet/space demand without repeating covered planets.",
+    "category": "Space & Astronomy",
+    "hook_style": "Hypothetical immersive danger with shocking physical scale",
+    "concept": "What If You Fell Into a Star Made Entirely of Diamonds?",
+    "opening_direction": "Start with a direct sensory simulation: falling through a suffocating vacuum toward a blinding, crystalline white dwarf star.",
+    "twist_direction": "Reveal that the entire core is a multi-trillion-carat crystallized carbon mega-diamond that would instantly compress human matter into atomic carbon sheets.",
+    "duration_seconds": 15,
+    "posting_window": "12:00 PM - 3:00 PM EST",
+    "reason": "Capitalizes on the proven high performance of diamond/exoplanet 'What If' hooks while introducing a completely fresh astronomical object (a diamond white dwarf star like BPM 37093) not yet covered in previous uploads.",
     "fresh_topic_constraints": [
-      "Do NOT use TrES-2b, 55 Cancri e, Gliese 436b, WASP-76b, Corot-7b, J1407b, or Venus",
-      "Do NOT frame as generic trivia; maintain visceral second-person survival narrative",
-      "Keep pacing tight under 22 seconds to maximize completion percentage"
+      "Must not feature gas giants, regular ice planets, or previously used exoplanets (TrES-2b, Venus, J1407b).",
+      "Must be strictly factual based on stellar astrophysics.",
+      "Avoid words used in previous titles like 'molten iron', 'burning ice', or 'nonillion'."
     ]
   },
-  "experiment": "Test whether introducing micro-horror sound design and atomic disintegration visual cues to extreme cosmic survival increases comment-rate above the current 0.25% average.",
-  "model_used": "gemini-3.8-flash",
-  "generated_at": "2027-01-02T01:27:51.421418+00:00"
+  "experiment": "Test a 15-second hyper-paced structural edit where the core scientific paradox is introduced in the first 2 seconds, entirely skipping introductory channel branding to maximize early audience retention.",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2027-01-02T07:58:09.319851+00:00"
 }
