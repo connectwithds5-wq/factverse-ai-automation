@@ -1,47 +1,21 @@
 {
-  "confidence": "HIGH",
+  "confidence": "MEDIUM",
   "data_points": 1500,
-  "overall_summary": "Analysis of deduplicated YouTube Shorts data reveals that extreme, visual space concepts—specifically extreme worlds, hypothetical planetary fates, and bizarre cosmic rain phenomena—significantly outperform general psychology, standard biology facts, or generic historical trivia in views-per-day, likes-per-view, and comments-per-view. The top-performing content utilizes high-curiosity 'What If' framing or startling planetary attributes ('Liquid Diamond Planet', 'Planet Darker Than Coal', 'Venus Year vs Day').",
-  "winning_patterns": [
-    {
-      "pattern": "Hypothetical 'What If' planetary immersion or survival scenarios",
-      "evidence": "Videos like 'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) drive high engagement relative to channel average.",
-      "action": "Produce more high-stakes 'What If' scenarios focusing on extreme astrophysical environments."
-    },
-    {
-      "pattern": "Bizarre exoplanet extreme weather/composition hooks",
-      "evidence": "'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) show strong pull for visual, counter-intuitive planetary physics.",
-      "action": "Focus on newly discovered or lesser-known exoplanets with extreme properties (e.g., glass rain, extreme pressure, extreme orbits)."
-    }
-  ],
-  "weak_patterns": [
-    {
-      "pattern": "Standard psychological fact loops without high-stakes framing",
-      "evidence": "'Your Brain Can Create Fake Memories' and related psychology clips plateaued under 60 views and 0 engagement.",
-      "action": "Deprioritize low-visual psychology facts unless paired with a high-stakes neurological mystery or visual narrative."
-    },
-    {
-      "pattern": "Repeated standard biology trivia",
-      "evidence": "Repeated clips about octopuses having three hearts or general animal longevity generated low likes-per-view after initial publication runs.",
-      "action": "Avoid standard textbook biology facts in favor of cinematic animal survival or deep-sea mysteries."
-    }
-  ],
+  "overall_summary": "FACTVERSE is still collecting baseline data. Test distinct fact categories, story formats and hooks before making strong conclusions.",
+  "winning_patterns": [],
+  "weak_patterns": [],
   "next_video": {
-    "category": "Space & Astronomy",
-    "hook_style": "Hypothetical immersive danger with shocking physical scale",
-    "concept": "What If You Fell Into a Star Made Entirely of Diamonds?",
-    "opening_direction": "Start with a direct sensory simulation: falling through a suffocating vacuum toward a blinding, crystalline white dwarf star.",
-    "twist_direction": "Reveal that the entire core is a multi-trillion-carat crystallized carbon mega-diamond that would instantly compress human matter into atomic carbon sheets.",
+    "category": "mind blowing science facts",
+    "hook_style": "unexpected question",
+    "concept": "A surprising, well-established science fact with a curiosity-gap opening and a strong final reveal.",
+    "opening_direction": "Start with the surprising result, not the explanation.",
+    "twist_direction": "End with the detail that changes how viewers see the fact.",
     "duration_seconds": 15,
-    "posting_window": "12:00 PM - 3:00 PM EST",
-    "reason": "Capitalizes on the proven high performance of diamond/exoplanet 'What If' hooks while introducing a completely fresh astronomical object (a diamond white dwarf star like BPM 37093) not yet covered in previous uploads.",
-    "fresh_topic_constraints": [
-      "Must not feature gas giants, regular ice planets, or previously used exoplanets (TrES-2b, Venus, J1407b).",
-      "Must be strictly factual based on stellar astrophysics.",
-      "Avoid words used in previous titles like 'molten iron', 'burning ice', or 'nonillion'."
-    ]
+    "posting_window": "18:00 - 22:00 IST",
+    "reason": "Use broad-interest science while the channel establishes a performance baseline."
   },
-  "experiment": "Test a 15-second hyper-paced structural edit where the core scientific paradox is introduced in the first 2 seconds, entirely skipping introductory channel branding to maximize early audience retention.",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2027-01-02T07:58:09.319851+00:00"
+  "experiment": "Test a non-generic science hook against the previous category and compare views and engagement.",
+  "updated_at": "2027-01-02T15:36:08.061201+00:00",
+  "model_used": "deterministic-fallback",
+  "generated_at": "2027-01-02T15:36:08.061231+00:00"
 }
