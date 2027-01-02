@@ -1,47 +1,47 @@
 {
   "confidence": "HIGH",
   "data_points": 1500,
-  "overall_summary": "Analysis of 47 deduplicated Shorts reveals a distinct performance divide. The channel's strongest growth drivers are space-themed extreme hypothetical survival scenarios ('What If You Fell Into...') and exotic exoplanet physics, generating 800 to 1,050+ views and 20-38 likes per video. Conversely, psychology trivia ('Fake Memories', 'Songs Stuck in Your Head') and abstract brain/biology facts severely underperform, frequently languishing below 100 views and generating near-zero engagement. Repeatedly re-uploading identical concepts ('Space Is Completely Silent', 'Octopuses Have Three Hearts') further cannibalized view velocity.",
+  "overall_summary": "Exoplanet extremes and first-person hypothetical survival hooks ('What If You Fell Into...') massively outperform all other niches, consistently generating 700 to 1,050+ views and superior engagement rates (3.5%-3.8% like ratios and active comments). In contrast, generic psychology facts ('fake memories', 'earworms') and repeated animal trivia heavily underperform, averaging under 100 views with negligible engagement.",
   "winning_patterns": [
     {
-      "pattern": "First-Person 'What If You Fell Into...' Extreme Planetary Dilemmas",
-      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) outperformed the channel baseline by over 500%.",
-      "action": "Standardize the immersive, high-stakes first-person scenario hook structure across cosmic hazards and hostile environments."
+      "pattern": "First-person extreme planetary survival ('What If You Fell Into...')",
+      "evidence": "'What If You Fell Into a Liquid Diamond Planet?' (1,029 views, 38 likes, 2 comments) and 'What If You Fell Into the Planet of Burning Ice?' (975 views, 18 likes) rank among the top earners.",
+      "action": "Adopt immersive second-person perspective hooks placing the viewer inside extreme alien environments."
     },
     {
-      "pattern": "Paradoxical Sensory & Value Contrasts in Exoplanets",
-      "evidence": "Titles contrasting sensory impossibilities or extreme value like 'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) yield top-tier engagement.",
-      "action": "Frame astronomical phenomena around tangible earthly superlatives (darker than coal, worth nonillions, raining gems/metal)."
+      "pattern": "High-contrast visual exoplanet extremes (supersonic weather / lethal physical paradoxes)",
+      "evidence": "Titles detailing extreme atmospheric physics like 'The Planet Darker Than Coal: TrES-2b' (1,035 views, 36 likes) and 'This Planet Rains Supersonic Rubies!' (725 views, 25 likes) drive top-tier retention and views.",
+      "action": "Spotlight visually striking cosmic phenomena featuring hostile, paradoxical environmental conditions."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Psychology & Cognitive Trivia",
-      "evidence": "'Your Brain Can Create Fake Memories' (multiple iterations below 55 views, 0 likes) and 'The Real Reason Songs Get Stuck In Your Head' (17 views).",
-      "action": "Retire passive cognitive factoids unless framed as high-stakes psychological horror or survival micro-dramas."
+      "pattern": "Passive psychology and brain trivia hooks",
+      "evidence": "'Your Brain Can Create Fake Memories' posted across 3 iterations garnered only 5, 10, and 53 views; 'Your Brain Is Hiding This From You' stalled at 38 views.",
+      "action": "Cease low-stakes brain trivia and passive psychology explainers completely."
     },
     {
-      "pattern": "Duplicative / Low-Effort Topic Recycling",
-      "evidence": "Duplicate posts of 'Why Space Is Completely Silent' (34 to 220 views) and 'Octopuses Have THREE Hearts' (118 to 363 views) delivered diminishing returns and stagnant viewer retention.",
-      "action": "Enforce strict deduplication; do not re-publish identical hooks without a fundamentally new narrative angle or visual hook."
+      "pattern": "Repetitive generic animal fact re-uploads",
+      "evidence": "Duplicate posts of 'Octopuses Have THREE Hearts' plateaued with flat engagement, showing diminishing returns.",
+      "action": "Retire standard biology trivia unless framed as high-stakes animal survival drama."
     }
   ],
   "next_video": {
-    "category": "what-if scenarios",
-    "hook_style": "High-Stakes Immersive Survival Dilemma",
-    "concept": "What happens to the human body when crossing within 1,000 miles of a Magnetar—the universe's strongest magnetic monster.",
-    "opening_direction": "Open immediately at second 0 with a visual descent toward a pulsating neutron star: 'If you drifted within 1,000 miles of this dead star, you wouldn't be crushed by gravity—your atoms would dissolve first.'",
-    "twist_direction": "Reveal that the magnetic field is so violently strong (a quadrillion Gauss) that it warps your electron clouds into needle-thin cylinders, instantly erasing the chemistry of your nervous system before you even feel heat.",
+    "category": "what-if scenarios / space",
+    "hook_style": "Second-person existential survival hook",
+    "concept": "What happens if a human falls toward a Magnetar—the cosmos's most intense magnetic object that dissolves atomic structures at thousands of miles away.",
+    "opening_direction": "Start with immediate sensory dread: 'If you drifted within 1,000 miles of a magnetar, you wouldn't get crushed—your atoms would literally unravel.'",
+    "twist_direction": "Reveal that before physical impact occurs, the magnetic field twists your electron clouds into ultra-thin needles, wiping your bio-electrical synapses instantaneously.",
     "duration_seconds": 21,
-    "posting_window": "12:30 - 13:30 UTC",
-    "reason": "Leverages the proven high-retention 'What If' cosmic survival framework that drives peak channel views (1,000+ views), while introducing a completely fresh astronomical entity (Magnetar SGR 1806-20) never featured on the channel.",
+    "posting_window": "12:00 PM - 02:00 PM UTC",
+    "reason": "Combines the proven 900+ view 'What If' planetary/cosmic immersion format with an untouched, terrifying celestial body (Magnetar SGR 1806-20) to satisfy exoplanet/space demand without repeating covered planets.",
     "fresh_topic_constraints": [
-      "Do not mention exoplanet rain (iron, glass, rubies, diamonds)",
-      "Do not reuse burning ice (Gliese 436b) or TrES-2b",
-      "Do not frame as generic space trivia; maintain visceral bodily stakes"
+      "Do NOT use TrES-2b, 55 Cancri e, Gliese 436b, WASP-76b, Corot-7b, J1407b, or Venus",
+      "Do NOT frame as generic trivia; maintain visceral second-person survival narrative",
+      "Keep pacing tight under 22 seconds to maximize completion percentage"
     ]
   },
-  "experiment": "Test whether introducing extreme cosmic survival biology (how cosmic environments rip apart human anatomy) sustains the 3.5%+ like-to-view ratio while boosting comment debate regarding terrifying ways to die in deep space.",
+  "experiment": "Test whether introducing micro-horror sound design and atomic disintegration visual cues to extreme cosmic survival increases comment-rate above the current 0.25% average.",
   "model_used": "gemini-3.8-flash",
-  "generated_at": "2027-01-01T20:13:29.844212+00:00"
+  "generated_at": "2027-01-02T01:27:51.421418+00:00"
 }
